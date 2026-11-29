@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "handle": "@tito.aiph",
   "base": "https://jeffd1130.github.io/TitoAi/",
   "weeks": [
@@ -1140,9 +1140,9 @@
           "day": "SUN",
           "title": "Behind the Scenes: Paano Ginagawa ang Tito AI",
           "tag": "Reel 49 s · BTS · Jeff's voice",
-          "note": "Brief: content/2026-W49/bts-ai-posts/brief.md. Animated workflow + real Studio/TikTok/Meta captures, Jeff's voice (denoised, -14 LUFS). v5 Nov 27: no live mention at all; the 'AI mistake' example is the real v2 draft where the PLANO CTA covered the chibi's face, fixed in v3: docs/media/w49-bts-reel/bts-reel-v5.mp4. v5 approved by Jeff Nov 27 and swapped in for v4; scheduled by Claude Code for Sun Nov 29, 7:00 PM PHT (Sun 3:00 AM PST) on TikTok (AI label on), FB reel and IG reel. CTA: Comment PLANO. Seed comment after posting; Jeff pins on phone.",
+          "note": "Brief: content/2026-W49/bts-ai-posts/brief.md. Animated workflow + real Studio/TikTok/Meta captures, Jeff's voice (denoised, -14 LUFS). v5 Nov 27: no live mention at all; the 'AI mistake' example is the real v2 draft where the PLANO CTA covered the chibi's face, fixed in v3: docs/media/w49-bts-reel/bts-reel-v5.mp4. v5 approved by Jeff Nov 27 and swapped in for v4; scheduled by Claude Code for Sun Nov 29, 7:00 PM PHT (Sun 3:00 AM PST) on TikTok (AI label on), FB reel and IG reel. CTA: Comment PLANO. Seed comment after posting; Jeff pins on phone. Live Sun Nov 29, 7:00 PM PHT (Sun 3:00 AM PST); seed comment posted by Claude Code on TikTok, IG and FB at ~8:35 PM PHT (Sun 4:35 AM PST).",
           "date": "Nov 29",
-          "status": "scheduled",
+          "status": "posted",
           "url": null,
           "boost": null
         },
