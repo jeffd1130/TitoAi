@@ -1,35 +1,38 @@
 # EP5 captions: "13th Month? Huwag Muna Gastusin" (Claude), Wed Dec 2, 7 PM PHT
 
-**Revision note:** no `captions.md` existed in this slot, so these are new (series draft caption in `episodes.md` was the starting point). Changes vs that draft: leads with the win (the plan), save line added, one CTA (Comment PROMPT), five hashtags, sample numbers labeled, seed comment added.
+## What changed (Lola Suri QA, Nov 29)
+1. All three captions now open with "Sample na plano para sa ₱18,000 na 13th month (fictional)…" so it never reads as Jeff's real money.
+2. One CTA only: "Comment PROMPT". Removed every "I-save" / "i-share" ask and the reusable save line.
+3. Added "Sample lang ito, hindi financial advice." and kept "calculator pa rin ang final". This replaces the "ikaw pa rin ang mag-check" sentence.
+4. Facebook trimmed to 4 sentences (TikTok 4, Instagram 4). Max 2 emoji each.
+5. No free-tier wording anywhere. Tool mention is "kasama si Claude", which is true whether the recording is free or paid.
+6. Frame-0 overlay and closing overlay are in `overlays.md`; video edit instructions are in `edit-notes.md`.
+
 **Voice:** Jeff's own, so there is no "(AI voice ang gamit dito.)" line.
-**"Libre":** left out. The voice never says it, and I don't know if the Claude recording is a free account. [add "libre" only if recording is a free account]
 
 ---
 
 ## TikTok
-Ito ang plano ko sa ₱18,000 na 13th month, kasama ang ₱5,000 na utang sa credit card: utang muna, tapos ipon, tapos pang-Pasko. Isang prompt lang kay Claude, at may table na. Sample numbers lang ito (fictional), kaya ikaw pa rin ang mag-check, at calculator pa rin ang final. 💡 I-save mo 'to bago ka mag-shopping. Comment PROMPT para sa buong prompt 👇
+Sample na plano para sa ₱18,000 na 13th month (fictional), kasama ang ₱5,000 na utang sa credit card: utang muna, tapos ipon, tapos pang-Pasko. Isang prompt lang kasama si Claude, at may table na. Sample lang ito, hindi financial advice, at calculator pa rin ang final. 💡 Comment PROMPT para sa buong prompt 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #13thMonthPay #IponTips
 
 ## Instagram
-Paano i-budget ang 13th month pay? Ito ang plano para sa ₱18,000 na 13th month at ₱5,000 na utang sa credit card: utang muna, ipon, tapos pang-Pasko, sa isang table. Sample numbers lang ito (fictional); i-check mo pa rin gamit ang calculator mo. 💡 I-save mo 'to bago dumating ang sahod. Comment PROMPT para sa prompt 👇
+Sample na plano para sa ₱18,000 na 13th month (fictional): paano i-budget ang 13th month pay kung may ₱5,000 na utang sa credit card? Utang muna, ipon, tapos pang-Pasko, sa isang table kasama si Claude. Sample lang ito, hindi financial advice, at calculator pa rin ang final. 💡 Comment PROMPT para sa prompt 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #13thMonthPay #BudgetTips
 
 ## Facebook
-13th month mo, ubos na pagdating ng Enero? Ito ang plano para sa ₱18,000 na 13th month at ₱5,000 na utang sa credit card: utang muna, tapos ipon, tapos pang-Pasko, ipinakita sa table gamit si Claude. Sample numbers lang po ito (fictional). Ikaw pa rin ang mag-check ng numbers; calculator pa rin ang final. 💡 I-save o i-share mo sa kapamilyang malapit nang tumanggap ng 13th month. Comment PROMPT para sa prompt 👇
+Sample na plano para sa ₱18,000 na 13th month (fictional), kasama ang ₱5,000 na utang sa credit card: utang muna, tapos ipon, tapos pang-Pasko. Ipinakita sa isang table kasama si Claude. Sample lang po ito, hindi financial advice, at calculator pa rin ang final. 💡 Comment PROMPT para sa prompt 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #13thMonthPay #OFWFamily
 
 ---
 
-## Save line (one line, reuse anywhere)
-"I-save mo 'to bago mo gastusin ang 13th month mo."
-
 ## Seed comment (Jeff posts within 5 minutes)
 "Ano ang uunahin mo sa 13th month mo: utang, ipon, o pang-Pasko? Sample numbers lang ang nasa video. Ilagay mo ang sarili mong numbers."
 
 ## Notes for Jeff
-- Every number in the captions (₱18,000, ₱5,000) is lifted from your voice and is labeled as sample/fictional. No results or savings figures are claimed. [confirm vs recording] that the table shows these same figures.
-- The report also noted that the keyword CTAs have drawn 0 comments so far. The save line is the measurable job here (target: at least 1 save on Meta or TikTok).
-- If Jeff wants "libre" for the search phrase on Facebook, add it only after confirming the account.
+- Every number in the captions (₱18,000, ₱5,000) is lifted from your voice and labeled sample/fictional. No results or savings figures are claimed. [confirm vs recording] that the table shows these same figures.
+- Measurable job: at least 1 "PROMPT" comment (keyword CTAs have drawn 0 comments so far). The save ask is gone from captions and from the closing overlay, on purpose: one ask per post.
+- The "Bonus… sargalo" line is cut in the edit, so it is not in any caption. If you confirm the words and keep it, tell me and I'll add it.
