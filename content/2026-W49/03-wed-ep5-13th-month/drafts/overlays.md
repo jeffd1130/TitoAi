@@ -11,7 +11,7 @@
 | **0:00–2:00 (frame 0)** | **₱18,000 13TH MONTH: MAY PLANO NA** (6 words) | Result first. Behind it: the finished budget table (utang / ipon / pang-Pasko) filling the frame. |
 | **2:00–6:00** | Utang muna → Ipon → Pang-Pasko | Supporting line: what the table does. Pairs with "Bago mo gastusin... panorin mo muna to" (1.7–6.2 s). |
 | **0:00–end (small tag, bottom corner)** | Sample numbers lang (fictional) | Label for the practice numbers. |
-| **47:7–51:2 → written as 0:47.7–0:51.2** | **I-SAVE MO 'TO** + smaller: Comment PROMPT | Closing. Starts on "Gusto mo ng PROMPT?" (47.76 s). |
+| **0:47.7–0:51.2** | **I-SAVE MO 'TO** + smaller: Comment PROMPT | Closing. Starts on "Gusto mo ng PROMPT?" (47.76 s). |
 
 Closing overlay holds to the last frame (voice ends 51.22 s).
 
