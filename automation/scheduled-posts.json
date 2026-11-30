@@ -115,19 +115,26 @@
   },
   "w49-mon-ep4-caption-paninda": {
     "tiktok": {
-      "status": "scheduled",
-      "at": "2026-11-30T19:00+08:00"
+      "status": "posted",
+      "at": "2026-11-30T19:00+08:00",
+      "link": "https://www.tiktok.com/@tito.aiph/video/7712745202879941940"
     },
     "facebook": {
-      "status": "scheduled",
-      "at": "2026-11-30T19:00+08:00"
+      "status": "posted",
+      "at": "2026-11-30T19:00+08:00",
+      "link": ""
     },
     "instagram": {
-      "status": "scheduled",
-      "at": "2026-11-30T19:00+08:00"
+      "status": "posted",
+      "at": "2026-11-30T19:00+08:00",
+      "link": "https://www.instagram.com/tito.aiph/reel/DgXP5hSwDJH/"
     },
     "version": "ep4-reel-v2.mp4 (Jeff's phone recording)",
-    "seed_comment": "pending: tito-approval-scheduler posts it after 7:00 PM Mon Nov 30 (text in content/2026-W49/01-mon-ep4-caption-paninda/drafts/captions.md)"
+    "seed_comment": {
+      "tiktok": "2026-11-30T20:12+08:00",
+      "instagram": "2026-11-30T20:14+08:00",
+      "facebook": "2026-11-30T20:16+08:00"
+    }
   },
   "w47-fri-claude-plan": {
     "tiktok": {
