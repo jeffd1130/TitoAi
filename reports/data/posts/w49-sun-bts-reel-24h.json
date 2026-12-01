@@ -1,0 +1,111 @@
+{
+  "post_id": "w49-sun-bts-reel",
+  "title": "Behind the Scenes: Paano Ginagawa ang Tito AI",
+  "checkpoint": "24h",
+  "posted": {
+    "tiktok": "2026-11-29T19:00+08:00",
+    "facebook": "2026-11-29T19:00+08:00",
+    "instagram": "2026-11-29T19:00+08:00"
+  },
+  "pulled": "2026-12-01T19:50+08:00",
+  "hours_live": 49,
+  "note": "Pulled at ~49 h (just past the 18-48 h window) so the 24 h checkpoint was not skipped.",
+  "tiktok": {
+    "url": "https://www.tiktok.com/@tito.aiph/video/7712835153751543048",
+    "views": 118,
+    "likes": 1,
+    "comments": 1,
+    "comments_note": "our seed comment",
+    "shares": 0,
+    "saves": 1,
+    "total_play_time": "0h06m52s",
+    "avg_watch_s": 3.01,
+    "video_length_s": 49.5,
+    "watched_full_pct": 2.2,
+    "new_followers": 0,
+    "retention_pct": {
+      "0:00": 100,
+      "0:02": 28,
+      "0:06": 6,
+      "0:18": 2
+    },
+    "most_viewers_left_at": "0:01",
+    "traffic": {
+      "for_you": 95.6,
+      "profile": 2.2,
+      "other": 1.5,
+      "search": 0.7,
+      "following": "<0.1",
+      "direct_messages": "<0.1",
+      "sound": "<0.1"
+    },
+    "search_queries": {
+      "Tito ai": 100.0
+    },
+    "total_viewers": 85,
+    "viewer_types": {
+      "new": 65,
+      "returning": 35,
+      "non_followers": 99,
+      "followers": 1
+    },
+    "viewers": {
+      "age": {
+        "18-24": 35,
+        "25-34": 46,
+        "35-44": 9,
+        "45-54": 6,
+        "55+": 4
+      },
+      "gender": {
+        "male": 63,
+        "female": 37,
+        "other": 0
+      },
+      "location": {
+        "Philippines": 98.2
+      }
+    },
+    "earlier_syncs": {
+      "2026-11-30": 69
+    }
+  },
+  "facebook_reel": {
+    "views": 106,
+    "viewers": 97,
+    "interactions": 2,
+    "reactions": 1,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "watch_time_raw_ms": 297123,
+    "avg_play_s": 3,
+    "three_sec_views": 15,
+    "three_sec_pct": 14.2
+  },
+  "instagram_reel": {
+    "views": 8,
+    "reach": 7,
+    "interactions": 1,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "watch_time": "2m 34s",
+    "avg_play_s": 15,
+    "three_sec_views": null
+  },
+  "business": {
+    "cta": "Comment PLANO",
+    "plano_comments": 0,
+    "dms_sent": 0,
+    "waitlist": 0
+  },
+  "boost_gate": {
+    "rule": "300 TikTok views by 48 h",
+    "views_at_49h": 118,
+    "status": "not met"
+  }
+}

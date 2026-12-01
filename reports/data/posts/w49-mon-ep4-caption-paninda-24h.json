@@ -1,0 +1,78 @@
+{
+  "post_id": "w49-mon-ep4-caption-paninda",
+  "title": "EP4 · 3 Caption para sa Paninda",
+  "checkpoint": "24h",
+  "posted": {
+    "tiktok": "2026-11-30T19:00+08:00",
+    "facebook": "2026-11-30T19:00+08:00",
+    "instagram": "2026-11-30T19:01+08:00"
+  },
+  "pulled": "2026-12-01T19:50+08:00",
+  "hours_live": 25,
+  "tiktok": {
+    "url": "https://www.tiktok.com/@tito.aiph/video/7712745202879941940",
+    "views": 97,
+    "likes": 1,
+    "comments": 1,
+    "comments_note": "our seed comment",
+    "shares": 0,
+    "saves": 0,
+    "total_play_time": "0h06m55s",
+    "avg_watch_s": 3.12,
+    "video_length_s": 47.7,
+    "watched_full_pct": 0.8,
+    "new_followers": 0,
+    "retention_pct": {
+      "0:00": 100,
+      "0:02": 43,
+      "0:06": 10,
+      "0:18": 2
+    },
+    "most_viewers_left_at": "0:02",
+    "traffic": "no data (TikTok shows it from 100 views)",
+    "search_queries": "still processing",
+    "total_viewers": "still processing",
+    "viewers": "no data (shows from 100 views)",
+    "earlier_syncs": {
+      "2026-12-01": 58
+    }
+  },
+  "facebook_reel": {
+    "views": 21,
+    "viewers": 18,
+    "interactions": 1,
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "watch_time_raw_ms": 104418,
+    "avg_play_s": 5,
+    "three_sec_views": 10,
+    "three_sec_pct": 47.6
+  },
+  "instagram_reel": {
+    "views": 16,
+    "reach": 12,
+    "interactions": 1,
+    "likes": 0,
+    "comments": 1,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "watch_time": "1m 12s",
+    "avg_play_s": 5,
+    "three_sec_views": null
+  },
+  "business": {
+    "cta": "Comment PROMPT",
+    "prompt_comments": 0,
+    "dms_sent": 0,
+    "waitlist": 0
+  },
+  "boost_gate": {
+    "rule": "300 TikTok views by 48 h",
+    "views_at_25h": 97,
+    "status": "unlikely; 48 h mark is Wed Dec 2 ~7 PM PHT"
+  }
+}
