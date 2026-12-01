@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "handle": "@tito.aiph",
   "base": "https://jeffd1130.github.io/TitoAi/",
   "weeks": [
@@ -1170,7 +1170,7 @@
           "day": "WED",
           "title": "EP5 · 13th Month? Huwag Muna Gastusin",
           "tag": "Reel 30–45 s · employees (B) · Claude free",
-          "note": "Series: content/series/libre-ai-totoong-trabaho/episodes.md. CTA: comment PROMPT (free prompt pack + waitlist form). Replaces 'Sulit Ba ang Paid AI? Ganito Mo Malalaman.' (draft kept in its folder). Jeff screen-records the real free-tool run + voice. Nov 27: Jeff's voice in (raw/voice-jeff-clean.wav, denoised); all lines OK. Edit: cut the repeated 'ipakita at' (24.18–25.94 s). Waiting for the Claude screen recording.",
+          "note": "Series: content/series/libre-ai-totoong-trabaho/episodes.md. CTA: comment PROMPT (free prompt pack + waitlist form). Replaces 'Sulit Ba ang Paid AI? Ganito Mo Malalaman.' (draft kept in its folder). Jeff screen-records the real free-tool run + voice. Nov 27: Jeff's voice in (raw/voice-jeff-clean.wav, denoised); all lines OK. Edit: cut the repeated 'ipakita at' (24.18–25.94 s). Waiting for the Claude screen recording. Dec 1: added a scam safety card (0:44–0:47, OTP + 1326) and one caption line.",
           "date": "Dec 2",
           "status": "draft",
           "url": null,
@@ -1180,7 +1180,7 @@
           "day": "THU",
           "title": "Regalo List sa ₱3,000 (slides)",
           "tag": "Carousel 6 slides · employees + families · gift budget",
-          "note": "Companion to EP5. Sample budget, prompt not yet tested. Slides: content/2026-W49/04-thu-regalo-slides/. Draft in Studio Approve & Post (Nov 27), waiting for Jeff. Post Thu Dec 3, 7:00 AM PHT (Wed 3:00 PM PST). CTA: I-save.",
+          "note": "Companion to EP5. Sample budget, prompt not yet tested. Slides: content/2026-W49/04-thu-regalo-slides/. Draft in Studio Approve & Post (Nov 27), waiting for Jeff. Post Thu Dec 3, 7:00 AM PHT (Wed 3:00 PM PST). CTA: I-save. Dec 1: added slide 6 \"Ingat sa Scam\" (OTP red flags + CICC hotline 1326); now 7 slides.",
           "date": "Dec 3",
           "status": "draft",
           "url": null,
@@ -1216,9 +1216,9 @@
       "posts": [
         {
           "day": "MON",
-          "title": "Ano'ng Matututunan Mo sa Libre Muna Class",
-          "tag": "Carousel · class agenda",
-          "note": "To brief (Tito Benta + Kuya Sulat). CTA: reserve a seat. Business launch re-plan (Jeff, Nov 9): content/strategy/2026-11-09-business-launch-content-plan.md.",
+          "title": "Libre Pa Ba o Oras Na Mag-bayad?",
+          "tag": "Carousel · free vs paid · B/A",
+          "note": "Replaces the class-agenda carousel (Tito AI brief Dec 1, Jeff picked step 2). Draft slides in the Studio. Needs Jeff's free-account ChatGPT recording for the slide 1 proof, a ChatGPT Go price check in the app, and the Class #1 date confirmed. CTA: comment CLASS. Folder: content/2026-W50/01-mon-libre-o-bayad/.",
           "date": "Dec 7",
           "status": "draft",
           "url": null,

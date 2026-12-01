@@ -49,6 +49,18 @@
       "chibi": "teach"
     },
     {
+      "bg": "cream",
+      "kicker": "INGAT SA SCAM",
+      "headline": "Huwag ibigay ang OTP",
+      "list": [
+        "Walang totoong bangko o HR na hihingi ng OTP o PIN",
+        "Link na 'i-claim ang bonus mo'? Huwag i-click",
+        "Boses ng kakilala na humihingi ng pera? Tawagan muna sa number na alam mo"
+      ],
+      "body": "Kahina-hinala? Tawag sa 1326 (CICC hotline).",
+      "chibi": "surprised"
+    },
+    {
       "bg": "navy",
       "headline": "I-save mo ito",
       "highlight": "bago ka mamili",

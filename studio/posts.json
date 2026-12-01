@@ -44,7 +44,8 @@
       "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-3.png",
       "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-4.png",
       "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-5.png",
-      "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-6.png"
+      "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-6.png",
+      "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-7.png"
     ],
     "cover": "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-1.png",
     "captions": {
@@ -307,6 +308,25 @@
     "cover": "docs/media/w49-mon-ep4-caption-paninda/ep4-reel-v2-cover.jpg",
     "captions": {
       "file": "content/2026-W49/01-mon-ep4-caption-paninda/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w50-mon-libre-o-bayad",
+    "title": "W50 Mon · Libre Pa Ba o Oras Na Mag-bayad? (slides)",
+    "series": "W50 · Monday 8:00 PM PHT · carousel · Class #1 push",
+    "slot": "2026-12-07T20:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-1.png",
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-2.png",
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-3.png",
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-4.png",
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-5.png",
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W50/01-mon-libre-o-bayad/drafts/captions.md"
     }
   }
 ]

@@ -1,0 +1,65 @@
+{
+  "title": "W50 Mon · Libre Pa Ba o Oras Na Mag-bayad? (slides)",
+  "series": "W50 · Monday 8:00 PM PHT · carousel · Class #1 push",
+  "captions": "content/2026-W50/01-mon-libre-o-bayad/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "BAGO KA MAG-SUBSCRIBE",
+      "headline": "Libre pa ba",
+      "highlight": "o oras na mag-bayad?",
+      "chibi": "surprised",
+      "label": "ChatGPT · Gemini · Claude"
+    },
+    {
+      "bg": "cream",
+      "kicker": "DIRETSAHAN",
+      "headline": "Para sa karamihan: libre muna",
+      "list": [
+        "Nagsisimula ka pa lang",
+        "Paminsan-minsan ka lang gumagamit",
+        "Naubos sa isa? Lipat sa ibang libreng AI"
+      ],
+      "body": "May libreng version ang ChatGPT, Gemini at Claude.",
+      "chibi": "teach"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "COPY MO ITO",
+      "headline": "Itanong mo mismo sa AI",
+      "prompt": "Isa akong [trabaho o negosyo mo]. Gamit ko ang libreng AI para sa [3 task na madalas mong gawin]. Ano ang 3 palatandaan na kailangan ko nang mag-upgrade? Ibigay mo rin ang 3 bagay na kaya pa ng libre.",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "3 TANONG BAGO MAGBAYAD",
+      "headline": "Sagutin mo muna 'to",
+      "list": [
+        "Tinatamaan mo ba ang limit halos araw-araw, 2 linggo na?",
+        "Ilang oras ang matitipid mo kada linggo?",
+        "Kaya mo bang i-cancel kung hindi sulit?"
+      ],
+      "chibi": "teach"
+    },
+    {
+      "bg": "cream",
+      "kicker": "KUNG MAGBABAYAD KA",
+      "headline": "Isa lang muna",
+      "list": [
+        "'Yung pinaka-ginagamit mo lang",
+        "I-check ang presyo sa mismong app sa araw na bibili",
+        "May company data? Basahin muna ang data settings"
+      ],
+      "body": "Subukan ng isang buwan. Hindi ramdam? I-cancel.",
+      "chibi": "wave"
+    },
+    {
+      "bg": "navy",
+      "headline": "Libre muna,",
+      "highlight": "tapos matalino sa bayad",
+      "body": "Ito ang tuturo namin sa Google Meet class ng Tito AI.",
+      "cta": "Comment CLASS para sa detalye 👇",
+      "chibi": "wave"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 # EP5 Wed Dec 2: "13th Month? Huwag Muna Gastusin" (Claude): on-screen text
 
 **Scope:** overlays only. Jeff's voice (`raw/voice-jeff-clean.wav`) is unchanged. Timings below are on the **original voice timeline** (m:ss, from `raw/voice-jeff-words.json`). After the cuts in `edit-notes.md`, use the re-anchored times there.
+**Revision (Dec 1):** added the scam safety card at 0:44–0:47 (trend scan: scams using AI deepfakes and voice clones target 13th-month pay).
 **Revision (Lola Suri QA, Nov 29):** frame-0 headline now says SAMPLE; closing is one ask only; timestamps use the 0:02–0:06 format; no free-tier wording and no series title on screen.
 **Note:** there is no `brief.md` in this slot. This was built from the voice transcript, the series files and the W48 report.
 
@@ -11,6 +12,7 @@
 | **0:00–0:02 (frame 0)** | **SAMPLE: ₱18,000 NA 13TH MONTH, MAY PLANO NA** (8 words) | Result first, and it can't read as Jeff's real money. Behind it: the finished budget table (utang / ipon / pang-Pasko) filling the frame. |
 | **0:02–0:06** | Utang muna → Ipon → Pang-Pasko | Supporting line: what the table does. Pairs with "Bago mo gastusin... panorin mo muna to" (1.7–6.2 s). |
 | **0:00–end (small tag, bottom corner)** | Sample numbers lang (fictional) | Label for the practice numbers. Must stay on screen the whole video, same spot, readable (see rules below). |
+| **0:44–0:47 (silent gap)** | **INGAT SA 13TH MONTH SCAM** / Huwag ibigay ang OTP o PIN · Kahina-hinala? Tawag sa **1326** | Safety beat (brief step 1, Dec 1). Full-width card on the silent gap, no voice needed. 1326 = CICC Inter-Agency Response Center, toll-free 24/7. Not a CTA. |
 | **0:47–0:51** | **Comment PROMPT** | Closing, the only ask on screen. Starts on "Gusto mo ng PROMPT?" (47.76 s), holds to the last frame (voice ends 51.22 s). No save line (one ask max). |
 
 ### Corner tag rules
