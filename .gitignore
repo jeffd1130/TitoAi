@@ -60,6 +60,7 @@ studio/artifacts/out/
 
 # Private business files (Nov 9, 2026): plan, invoices, class scripts, sales and bizdev trackers
 content/business/
+business-growth/
 
 # Large loose videos at repo root (Nov 27)
 /*.mp4
