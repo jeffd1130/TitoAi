@@ -186,5 +186,18 @@
       "status": "scheduled",
       "at": "2026-12-03T07:00+08:00"
     }
+  },
+  "w49-wed-ep5-13th-month": {
+    "facebook": {
+      "status": "scheduled",
+      "at": "2026-12-02T19:00+08:00",
+      "note": "found already scheduled in Planner (post 1624480758985768), not by this task"
+    },
+    "instagram": {
+      "status": "scheduled",
+      "at": "2026-12-02T19:00+08:00",
+      "note": "found already scheduled in Planner (post 1027093600446599), not by this task"
+    },
+    "tiktok_pending": "not scheduled Dec 1 18:20 PHT: another Tito session was active and had just scheduled Meta; held to avoid a duplicate. Next run rechecks tiktokstudio/content."
   }
 }
