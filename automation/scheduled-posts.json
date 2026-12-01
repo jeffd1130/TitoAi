@@ -153,17 +153,38 @@
   },
   "w49-tue-legit-check-slides": {
     "tiktok": {
+      "status": "posted",
+      "at": "2026-12-01T07:00+08:00",
+      "link": "https://www.tiktok.com/@tito.aiph/photo/7713193895357730066"
+    },
+    "facebook": {
+      "status": "posted",
+      "at": "2026-12-01T07:00+08:00",
+      "link": ""
+    },
+    "instagram": {
+      "status": "posted",
+      "at": "2026-12-01T07:00+08:00",
+      "link": "https://www.instagram.com/p/DgYiOEEhfZe/"
+    },
+    "seed_comment": {
+      "tiktok": "2026-12-01T10:16+08:00",
+      "instagram": "2026-12-01T10:17+08:00",
+      "facebook": "2026-12-01T10:18+08:00"
+    }
+  },
+  "w49-thu-regalo-slides": {
+    "tiktok": {
       "status": "scheduled",
-      "at": "2026-12-01T07:00+08:00"
+      "at": "2026-12-03T07:00+08:00"
     },
     "facebook": {
       "status": "scheduled",
-      "at": "2026-12-01T07:00+08:00"
+      "at": "2026-12-03T07:00+08:00"
     },
     "instagram": {
       "status": "scheduled",
-      "at": "2026-12-01T07:00+08:00"
-    },
-    "seed_comment": "pending: tito-approval-scheduler posts it after 7:10 AM Tue Dec 1 (text in content/2026-W49/02-tue-legit-check-slides/drafts/captions.md)"
+      "at": "2026-12-03T07:00+08:00"
+    }
   }
 }
