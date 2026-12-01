@@ -670,7 +670,7 @@ function safePath(rel) {
   if (!abs.startsWith(ROOT + path.sep) || abs.includes(`${path.sep}.git${path.sep}`) || !fs.existsSync(abs)) return null;
   return abs;
 }
-const TYPES = {'.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
+const TYPES = {'.html': 'text/html', '.pdf': 'application/pdf', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
   '.mp4': 'video/mp4', '.md': 'text/plain; charset=utf-8', '.json': 'application/json', '.txt': 'text/plain; charset=utf-8', '.m4a': 'audio/mp4', '.svg': 'image/svg+xml'};
 function sendFile(req, res, abs) {
   const type = TYPES[path.extname(abs).toLowerCase()] || 'application/octet-stream';

@@ -168,7 +168,7 @@ function switchTab(id) {
   document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === id));
 }
 // Links like /#board, /#chat, /#approve open that tab (used by the Desktop shortcuts).
-const HASH_TABS = {board: 'canvas', canvas: 'canvas', chat: 'main', main: 'main', agents: 'board', approve: 'posting', posting: 'posting', posted: 'posted', video: 'video'};
+const HASH_TABS = {board: 'canvas', canvas: 'canvas', chat: 'main', main: 'main', agents: 'board', approve: 'posting', posting: 'posting', posted: 'posted', video: 'video', business: 'business', biz: 'business'};
 function routeHash() { const t = HASH_TABS[location.hash.slice(1)]; if (t) switchTab(t); }
 window.addEventListener('hashchange', routeHash);
 window.addEventListener('load', routeHash);
@@ -443,3 +443,22 @@ function connect() {
   if (window.boardInit) boardInit();
   setInterval(renderStatus, 30000);
 })();
+
+// ---------- Business tab ----------
+function bizShow(p, title) {
+  $('#bizFrame').src = fileUrl(p);
+  $('#bizViewTitle').textContent = title || p.split('/').pop();
+  $('#bizPdfTab').href = fileUrl(p);
+}
+async function bizText(p) { const r = await fetch(fileUrl(p)); if (!r.ok) throw new Error('File not found: ' + p); return (await r.text()).trim(); }
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-biz-load],[data-biz-copy],[data-biz-show],[data-biz-open]');
+  if (!b) return;
+  try {
+    if (b.dataset.bizLoad) { $('#mainInput').value = await bizText(b.dataset.bizLoad); switchTab('main'); $('#mainInput').focus(); toast('Prompt loaded. Review it, then press Send.'); }
+    if (b.dataset.bizCopy) { await navigator.clipboard.writeText(await bizText(b.dataset.bizCopy)); toast('Prompt copied'); }
+    if (b.dataset.bizShow) bizShow(b.dataset.bizShow, b.textContent);
+    if (b.dataset.bizOpen) openFile(b.dataset.bizOpen);
+  } catch (err) { toast(err.message); }
+});
+bizShow('business-growth/weekly-operating-plan-share.pdf', 'Plan (sharing)');

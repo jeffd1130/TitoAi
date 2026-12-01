@@ -9,8 +9,8 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="Tito AI">
-  <link rel="stylesheet" href="/style.css?v=20261119a">
-  <link rel="stylesheet" href="/board.css?v=20261119a">
+  <link rel="stylesheet" href="/style.css?v=20261201a">
+  <link rel="stylesheet" href="/board.css?v=20261201a">
 </head>
 <body>
   <header class="top">
@@ -22,6 +22,7 @@
       <button class="tab" data-tab="posting">Approve &amp; Post</button>
       <button class="tab" data-tab="posted">Posted</button>
       <button class="tab" data-tab="video">Video</button>
+      <button class="tab" data-tab="business">💼 Business</button>
     </nav>
     <div class="status" id="status"></div>
     <a class="btn ghost" id="hubBtn" href="https://jeffd1130.github.io/TitoAi/hub/" target="_blank" rel="noopener" title="Live hub (laptop + phone)">🌐 Hub</a>
@@ -105,6 +106,33 @@
         </div>
       </div>
     </section>
+
+    <section id="business" class="panel">
+      <p class="muted intro">Tito AI business growth. Files live in <code>business-growth/</code> (private, not on the hub). Use the buttons to load a prompt into the Tito AI chat, review it, then press Send.</p>
+      <div class="video-grid">
+        <div class="card pad">
+          <h3>Send to Tito AI</h3>
+          <p class="muted">Loads the prompt into the 💬 Tito AI chat. Nothing is sent until you press Send.</p>
+          <div class="biz-prompts">
+            <div class="biz-prompt"><b>📋 Run the weekly business plan</b><span class="muted">Scorecard, daily posts, LinkedIn, list building, Thursday meeting, Friday review.</span>
+              <div class="row"><button class="btn gold" data-biz-load="business-growth/tito-ai-prompt.md">Load in chat</button><button class="btn" data-biz-copy="business-growth/tito-ai-prompt.md">Copy</button></div></div>
+            <div class="biz-prompt"><b>🪪 Align social media profiles</b><span class="muted">TikTok, Instagram, Facebook, LinkedIn: before → after drafts, then changes after approval.</span>
+              <div class="row"><button class="btn gold" data-biz-load="business-growth/social-profiles-prompt.md">Load in chat</button><button class="btn" data-biz-copy="business-growth/social-profiles-prompt.md">Copy</button></div></div>
+          </div>
+          <h3 class="mt">Files</h3>
+          <div class="row wrap">
+            <button class="btn" data-biz-show="business-growth/weekly-operating-plan-share.pdf">Plan (sharing)</button>
+            <button class="btn" data-biz-show="business-growth/weekly-operating-plan.pdf">Plan (original)</button>
+            <button class="btn" data-biz-open="business-growth/scorecard.md">Scorecard</button>
+            <a class="btn ghost" id="bizPdfTab" href="/file?path=business-growth%2Fweekly-operating-plan-share.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+          </div>
+        </div>
+        <div class="card pad">
+          <h3 id="bizViewTitle">Plan (sharing)</h3>
+          <iframe id="bizFrame" class="biz-frame" title="Tito AI plan"></iframe>
+        </div>
+      </div>
+    </section>
   </main>
 
   <dialog id="newRun">
@@ -137,7 +165,7 @@
   </dialog>
 
   <div id="toast"></div>
-  <script src="/app.js?v=20261119a"></script>
-  <script src="/board.js?v=20261119a"></script>
+  <script src="/app.js?v=20261201a"></script>
+  <script src="/board.js?v=20261201a"></script>
 </body>
 </html>
