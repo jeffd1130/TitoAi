@@ -523,6 +523,8 @@ function listSchedule() {
     if (cands.length > 1 && !score(best)) continue;
     const st = (typeof postState !== 'undefined' && postState[best.id]) || {};
     e.postId = best.id;
+    const img = best.cover || (best.media || []).find((m) => /\.(png|jpe?g|webp)$/i.test(m));
+    if (img && fs.existsSync(path.join(ROOT, img))) e.thumb = img;
     e.posted = Object.fromEntries(Object.entries(st.posted || {}).filter(([k]) => k !== 'seed')
       .map(([k, v]) => [k, {at: v.at || null, link: v.link ? (/^https?:/.test(v.link) ? v.link : 'https://' + v.link) : ''}]));
     if (Object.keys(e.posted).length) e.status = 'posted';

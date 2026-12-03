@@ -14,7 +14,7 @@
     {id: 'flow', name: 'Workflow · live', x: 0, y: 1040, w: 1720, h: 720},
     {id: 'handoff', name: 'Flow clip inbox', x: 0, y: 1820, w: 840, h: 280},
     {id: 'approve', name: 'Your approvals · final only', x: 880, y: 1820, w: 840, h: 280},
-    {id: 'cal', name: 'Content calendar', x: 0, y: 2160, w: 1720, h: 800},
+    {id: 'cal', name: 'Content calendar', x: 0, y: 2160, w: 1720, h: 1450},
   ];
 
   // ---------- workflow nodes (inside the Workflow frame) ----------
@@ -280,7 +280,7 @@
       const items = B.schedule.filter((p) => p.date === k);
       html += `<div class="cal-day ${d.getMonth() !== m ? 'out' : ''} ${k === today ? 'today' : ''}"><span class="dn">${d.getDate()}</span>
         ${items.map((p) => `<div class="cal-post st-${esc(p.status || 'planned')} ${B.selected === 'post:' + p.week + p.day ? 'sel' : ''}" data-cal-post="${esc(p.week + '|' + p.day + '|' + p.date)}" title="${esc(p.title)}">
-          <span class="cal-tt"><b>${esc(p.week)} ${esc(p.day)}</b> ${esc(p.title)}</span>${calLinks(p)}</div>`).join('')}</div>`;
+          ${p.thumb ? `<img class="cal-th" src="${fileUrl(p.thumb)}" loading="lazy" alt="">` : ''}<span class="cal-tt"><b>${esc(p.week)} ${esc(p.day)}</b> ${esc(p.title)}</span>${calLinks(p)}</div>`).join('')}</div>`;
     }
     $('#calGrid').innerHTML = html;
   }
@@ -309,7 +309,7 @@
       const [wk, day, date] = id.split('|');
       const p = B.schedule.find((x) => x.week === wk && x.day === day && x.date === date);
       if (p) html = `<div class="fg-ph">${esc(p.week)} ${esc(p.day)} · ${esc(p.date)}</div><h4 class="ins-title">${esc(p.title)}</h4>
-        <span class="pill st-${esc(p.status)}">${esc(p.status)}</span><p class="fg-muted">${esc(p.tag || '')}</p><p class="ins-note">${esc(p.note || '')}</p>
+        ${p.thumb ? `<img class="ins-th" src="${fileUrl(p.thumb)}" alt="">` : ''}<span class="pill st-${esc(p.status)}">${esc(p.status)}</span><p class="fg-muted">${esc(p.tag || '')}</p><p class="ins-note">${esc(p.note || '')}</p>
         ${p.url ? `<a class="fg-btn" href="${/^https?:/.test(p.url) ? esc(p.url) : PAGES + esc(p.url)}" target="_blank">Open link</a>` : ''}
         ${postedBlock(p)}
         <button class="fg-btn primary mt" data-ask-cos="${esc(`Let's work on ${p.week} ${p.day} (${p.date}): "${p.title}". What's the status and what's next?`)}">Ask Tito AI</button>`;
