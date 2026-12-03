@@ -1283,6 +1283,220 @@
           "status": "ready",
           "url": null,
           "boost": null
+        },
+        {
+          "day": "SUN",
+          "title": "★ Pamaskong handa sa ₱1,500: menu + grocery list (+2 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Pamaskong handa sa ₱1,500: menu + grocery list · 2) 🖼 Slides: Simbang Gabi plan, 9 gabi nang hindi puyat · 3) 🖼 Slides: Prompt Pack preview, 5 prompts. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 13",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        }
+      ]
+    },
+    {
+      "id": "W51",
+      "range": "Dec 14–20",
+      "theme": "December: free prompt pack · comment PACK · topic options (pick 1 per day)",
+      "boost": null,
+      "posts": [
+        {
+          "day": "MON",
+          "title": "★ May link para sa 13th month mo? Hinay muna (payroll scam) (+2 options)",
+          "tag": "🎬 Reel · option ★ · 7–8 PM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: May link para sa 13th month mo? Hinay muna (payroll scam) · 2) 🎬 Reel: Noche Buena menu sa ₱2,000 para sa 6 · 3) 🎬 Reel: Year-end self review sa 10 minuto (B). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 14",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "TUE",
+          "title": "★ 5 red flags + CICC hotline 1326 (+2 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: 5 red flags + CICC hotline 1326 · 2) 🖼 Slides: Noche Buena grocery list + budget · 3) 🖼 Slides: 3 prompts para sa year-end accomplishments. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 15",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "WED",
+          "title": "★ Simbang Gabi + night shift: BPO sleep plan (+2 options)",
+          "tag": "🎬 Reel · option ★ · 7–8 PM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: Simbang Gabi + night shift: BPO sleep plan · 2) 🎬 Reel: OFW sa Pasko: video message script (B) · 3) 🎬 Reel: Christmas rush reply templates para sa seller. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 16",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "THU",
+          "title": "★ Companion slides ng Wed reel (+2 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Companion slides ng Wed reel · 2) 🖼 Slides: Thank-you message sa kliyente bago mag-Pasko (B/A) · 3) 🖼 Slides: Guro: Christmas break reading plan. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 17",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "FRI",
+          "title": "★ EP8: Christmas message ng boss sa staff (A) (+2 options)",
+          "tag": "🎬 Reel · option ★ · 7–8 PM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: EP8: Christmas message ng boss sa staff (A) · 2) 🎬 Reel: EP8: Card message sa regalo na hindi corny · 3) 🎬 Reel: Christmas break ng anak: schedule na walang away (B). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 18",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "SAT",
+          "title": "★ Companion slides ng EP8 (+2 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Companion slides ng EP8 · 2) 🖼 Slides: Out-of-office reply bago mag-leave (B) · 3) 🖼 Slides: 10 card messages (fictional samples). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 19",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "SUN",
+          "title": "★ Recap: 3 prompt ng linggong ito (+1 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Recap: 3 prompt ng linggong ito · 2) 🖼 Slides: Uwi sa probinsya: packing + budget list. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 20",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        }
+      ]
+    },
+    {
+      "id": "W52",
+      "range": "Dec 21–27",
+      "theme": "Christmas week · comment PACK · topic options (pick 1 per day)",
+      "boost": null,
+      "posts": [
+        {
+          "day": "MON",
+          "title": "★ Last-minute regalo: personal na sulat sa 1 prompt (+2 options)",
+          "tag": "🎬 Reel · option ★ · 7–8 PM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: Last-minute regalo: personal na sulat sa 1 prompt · 2) 🎬 Reel: Biyahe pauwi: packing + budget list · 3) 🎬 Reel: Sari-sari: holiday inventory count. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 21",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "TUE",
+          "title": "★ Companion slides ng Mon reel (+2 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Companion slides ng Mon reel · 2) 🖼 Slides: 5 bagay na HINDI dapat i-paste sa AI ngayong Pasko · 3) 🖼 Slides: Uwi checklist (bus/barko/eroplano). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 22",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "WED",
+          "title": "★ 'Kamag-anak' na humihingi ng pera? Deepfake voice check (+2 options)",
+          "tag": "🎬 Reel · option ★ · 7–8 PM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: 'Kamag-anak' na humihingi ng pera? Deepfake voice check · 2) 🎬 Reel: Christmas greeting ng negosyo sa FB page (A/B) · 3) 🎬 Reel: Noche Buena leftovers: 3 ulam. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 23",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "THU",
+          "title": "★ Tanong sa Noche Buena (hindi 'Kailan ka mag-aasawa?') (+2 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Tanong sa Noche Buena (hindi 'Kailan ka mag-aasawa?') · 2) 🖼 Slides: Noche Buena timeline: anong oras lulutuin · 3) 🖼 Slides: Merry Christmas mula kay Tito AI + PACK. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 24",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "FRI",
+          "title": "★ Chibi greeting: 'Salamat, mga Pamangkin' (15 s) (+2 options)",
+          "tag": "🎬 Reel · option ★ · 7–8 PM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: Chibi greeting: 'Salamat, mga Pamangkin' (15 s) · 2) 🎬 Reel: Tanong ng tita sa reunion, sinagot ng AI · 3) 🎬 Reel: Aguinaldo tracker ng ninong/ninang. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 25",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "SAT",
+          "title": "★ Leftover recipes: 3 ulam (+2 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Leftover recipes: 3 ulam · 2) 🖼 Slides: Message sa seller para sa exchange/return · 3) 🖼 Slides: Aguinaldo log para sa anak. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 26",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "SUN",
+          "title": "★ Top 5 saved prompts ng 2026 (real data only) (+1 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Top 5 saved prompts ng 2026 (real data only) · 2) 🖼 Slides: Tito AI year in review (real numbers only). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 27",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        }
+      ]
+    },
+    {
+      "id": "W53",
+      "range": "Dec 28–Jan 3",
+      "theme": "New Year · comment PACK · topic options (pick 1 per day)",
+      "boost": null,
+      "posts": [
+        {
+          "day": "MON",
+          "title": "★ New Year's resolution na kaya: 1-habit plan (+2 options)",
+          "tag": "🎬 Reel · option ★ · 7–8 PM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: New Year's resolution na kaya: 1-habit plan · 2) 🎬 Reel: 2027 budget plan sa 1 prompt (B) · 3) 🎬 Reel: Business owner: 2027 goals sa isang pahina (A). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 28",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "TUE",
+          "title": "★ Companion slides ng Mon reel (+2 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Companion slides ng Mon reel · 2) 🖼 Slides: 12 buwan, 12 maliit na goals · 3) 🖼 Slides: Fake New Year promo/raffle scams. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 29",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "WED",
+          "title": "★ Tito AI 2026: ano ang natutunan namin (real only) (+2 options)",
+          "tag": "🎬 Reel · option ★ · 7–8 PM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: Tito AI 2026: ano ang natutunan namin (real only) · 2) 🎬 Reel: Media Noche menu sa ₱1,500 · 3) 🎬 Reel: Ano ang matututunan mo sa January class (waitlist). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 30",
+          "status": "planned",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "THU",
+          "title": "★ 5 prompt para sa Bagong Taon + PACK (+2 options)",
+          "tag": "🖼 Slides · option ★ · 7 AM",
+          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: 5 prompt para sa Bagong Taon + PACK · 2) 🖼 Slides: Media Noche shopping list · 3) 🖼 Slides: Happy New Year mula kay Tito AI. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "date": "Dec 31",
+          "status": "planned",
+          "url": null,
+          "boost": null
         }
       ]
     }
