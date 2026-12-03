@@ -1292,7 +1292,12 @@
           "date": "Dec 13",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Pamaskong handa sa ₱1,500: menu + grocery list",
+            "Simbang Gabi plan, 9 gabi nang hindi puyat",
+            "Prompt Pack preview, 5 prompts"
+          ]
         }
       ]
     },
@@ -1310,7 +1315,12 @@
           "date": "Dec 14",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ May link para sa 13th month mo? Hinay muna (payroll scam)",
+            "Noche Buena menu sa ₱2,000 para sa 6",
+            "Year-end self review sa 10 minuto (B)"
+          ]
         },
         {
           "day": "TUE",
@@ -1320,7 +1330,12 @@
           "date": "Dec 15",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ 5 red flags + CICC hotline 1326",
+            "Noche Buena grocery list + budget",
+            "3 prompts para sa year-end accomplishments"
+          ]
         },
         {
           "day": "WED",
@@ -1330,7 +1345,12 @@
           "date": "Dec 16",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Simbang Gabi + night shift: BPO sleep plan",
+            "OFW sa Pasko: video message script (B)",
+            "Christmas rush reply templates para sa seller"
+          ]
         },
         {
           "day": "THU",
@@ -1340,7 +1360,12 @@
           "date": "Dec 17",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Companion slides ng Wed reel",
+            "Thank-you message sa kliyente bago mag-Pasko (B/A)",
+            "Guro: Christmas break reading plan"
+          ]
         },
         {
           "day": "FRI",
@@ -1350,7 +1375,12 @@
           "date": "Dec 18",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ EP8: Christmas message ng boss sa staff (A)",
+            "EP8: Card message sa regalo na hindi corny",
+            "Christmas break ng anak: schedule na walang away (B)"
+          ]
         },
         {
           "day": "SAT",
@@ -1360,7 +1390,12 @@
           "date": "Dec 19",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Companion slides ng EP8",
+            "Out-of-office reply bago mag-leave (B)",
+            "10 card messages (fictional samples)"
+          ]
         },
         {
           "day": "SUN",
@@ -1370,7 +1405,11 @@
           "date": "Dec 20",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Recap: 3 prompt ng linggong ito",
+            "Uwi sa probinsya: packing + budget list"
+          ]
         }
       ]
     },
@@ -1388,7 +1427,12 @@
           "date": "Dec 21",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Last-minute regalo: personal na sulat sa 1 prompt",
+            "Biyahe pauwi: packing + budget list",
+            "Sari-sari: holiday inventory count"
+          ]
         },
         {
           "day": "TUE",
@@ -1398,7 +1442,12 @@
           "date": "Dec 22",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Companion slides ng Mon reel",
+            "5 bagay na HINDI dapat i-paste sa AI ngayong Pasko",
+            "Uwi checklist (bus/barko/eroplano)"
+          ]
         },
         {
           "day": "WED",
@@ -1408,7 +1457,12 @@
           "date": "Dec 23",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ 'Kamag-anak' na humihingi ng pera? Deepfake voice check",
+            "Christmas greeting ng negosyo sa FB page (A/B)",
+            "Noche Buena leftovers: 3 ulam"
+          ]
         },
         {
           "day": "THU",
@@ -1418,7 +1472,12 @@
           "date": "Dec 24",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Tanong sa Noche Buena (hindi 'Kailan ka mag-aasawa?')",
+            "Noche Buena timeline: anong oras lulutuin",
+            "Merry Christmas mula kay Tito AI + PACK"
+          ]
         },
         {
           "day": "FRI",
@@ -1428,7 +1487,12 @@
           "date": "Dec 25",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Chibi greeting: 'Salamat, mga Pamangkin' (15 s)",
+            "Tanong ng tita sa reunion, sinagot ng AI",
+            "Aguinaldo tracker ng ninong/ninang"
+          ]
         },
         {
           "day": "SAT",
@@ -1438,7 +1502,12 @@
           "date": "Dec 26",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Leftover recipes: 3 ulam",
+            "Message sa seller para sa exchange/return",
+            "Aguinaldo log para sa anak"
+          ]
         },
         {
           "day": "SUN",
@@ -1448,7 +1517,11 @@
           "date": "Dec 27",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Top 5 saved prompts ng 2026 (real data only)",
+            "Tito AI year in review (real numbers only)"
+          ]
         }
       ]
     },
@@ -1466,7 +1539,12 @@
           "date": "Dec 28",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ New Year's resolution na kaya: 1-habit plan",
+            "2027 budget plan sa 1 prompt (B)",
+            "Business owner: 2027 goals sa isang pahina (A)"
+          ]
         },
         {
           "day": "TUE",
@@ -1476,7 +1554,12 @@
           "date": "Dec 29",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Companion slides ng Mon reel",
+            "12 buwan, 12 maliit na goals",
+            "Fake New Year promo/raffle scams"
+          ]
         },
         {
           "day": "WED",
@@ -1486,7 +1569,12 @@
           "date": "Dec 30",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ Tito AI 2026: ano ang natutunan namin (real only)",
+            "Media Noche menu sa ₱1,500",
+            "Ano ang matututunan mo sa January class (waitlist)"
+          ]
         },
         {
           "day": "THU",
@@ -1496,7 +1584,12 @@
           "date": "Dec 31",
           "status": "planned",
           "url": null,
-          "boost": null
+          "boost": null,
+          "options": [
+            "★ 5 prompt para sa Bagong Taon + PACK",
+            "Media Noche shopping list",
+            "Happy New Year mula kay Tito AI"
+          ]
         }
       ]
     }

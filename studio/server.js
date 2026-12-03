@@ -503,7 +503,7 @@ function listSchedule() {
       const m = String(p.date || '').match(/([A-Z][a-z]{2})\w*\.?\s+(\d{1,2})/);
       const mi = m ? MONTHS.indexOf(m[1]) : -1;
       const year = 2026 + (mi === 0 && +String(w.id).replace(/\D/g, '') > 45 ? 1 : 0);
-      out.push({week: w.id, range: w.range, theme: w.theme, day: p.day, title: p.title, tag: p.tag, note: p.note, status: p.status, url: p.url,
+      out.push({week: w.id, range: w.range, theme: w.theme, day: p.day, title: p.title, tag: p.tag, note: p.note, status: p.status, url: p.url, options: p.options,
         date: mi >= 0 ? `${year}-${String(mi + 1).padStart(2, '0')}-${String(m[2]).padStart(2, '0')}` : null});
     }
   }

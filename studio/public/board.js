@@ -280,7 +280,7 @@
       const items = B.schedule.filter((p) => p.date === k);
       html += `<div class="cal-day ${d.getMonth() !== m ? 'out' : ''} ${k === today ? 'today' : ''}"><span class="dn">${d.getDate()}</span>
         ${items.map((p) => `<div class="cal-post st-${esc(p.status || 'planned')} ${B.selected === 'post:' + p.week + p.day ? 'sel' : ''}" data-cal-post="${esc(p.week + '|' + p.day + '|' + p.date)}" title="${esc(p.title)}">
-          ${p.thumb ? `<img class="cal-th" src="${fileUrl(p.thumb)}" loading="lazy" alt="">` : ''}<span class="cal-tt"><b>${esc(p.week)} ${esc(p.day)}</b> ${esc(p.title)}</span>${calLinks(p)}</div>`).join('')}</div>`;
+          ${p.thumb ? `<img class="cal-th" src="${fileUrl(p.thumb)}" loading="lazy" alt="">` : ''}${p.options ? `<span class="cal-tt"><b>${esc(p.week)} ${esc(p.day)}</b> ${esc((p.tag || '').split(' · ')[0])} · pick one</span><ol class="cal-opts">${p.options.map((o) => `<li class="${o.startsWith('★') ? 'rec' : ''}">${esc(o)}</li>`).join('')}</ol>` : `<span class="cal-tt"><b>${esc(p.week)} ${esc(p.day)}</b> ${esc(p.title)}</span>`}${calLinks(p)}</div>`).join('')}</div>`;
     }
     $('#calGrid').innerHTML = html;
   }
