@@ -1,0 +1,55 @@
+{
+  "title": "W49 Fri extra · Sabi ng IMF: BPO at AI (slides)",
+  "series": "W49 · Friday 12:30 PM PHT · extra news post · BPO",
+  "captions": "content/2026-W49/07-fri-imf-bpo-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "BALITA · DEC 3, 2026",
+      "headline": "BPO ka ba?",
+      "highlight": "Basahin mo ito.",
+      "body": "May bagong babala ang IMF tungkol sa AI at BPO.",
+      "chibi": "surprised",
+      "label": "Comment PACK = libreng prompt pack ▼"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG SABI NG IMF",
+      "headline": "Top 5 ang Pilipinas",
+      "body": "Kasama tayo sa 5 bansang pinaka-tatamaan kapag humina ang demand ng US sa BPO services, habang ina-automate ng AI ang routine na trabaho.",
+      "chibi": "teach",
+      "label": "IMF report, Dec 2026 (via Context.ph)"
+    },
+    {
+      "bg": "cream",
+      "kicker": "PERO TEKA",
+      "headline": "Routine na task",
+      "highlight": "ang unang tinatamaan",
+      "body": "Hindi sinabi ng IMF na mawawala ang lahat ng BPO job. Ang paulit-ulit na trabaho ang madaling ipasa sa AI. Ang galing mo sa tao, sa diskarte at sa mahirap na tawag, hindi.",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "TAYO SA ASIA",
+      "headline": "Pang-54 sa AI readiness",
+      "body": "Pang-53 ang Pilipinas sa 70 bansa sa 2026 IMD Digital at AI Ranking, at pang-14 sa 15 sa Asia-Pacific. Hindi mo kailangang hintayin ang bansa. Puwede kang mauna.",
+      "chibi": "none",
+      "label": "IMD 2026 (via BusinessWorld, Philstar)"
+    },
+    {
+      "bg": "cream",
+      "kicker": "COPY MO ITO",
+      "headline": "Alamin ang sa'yo",
+      "prompt": "Isa akong [trabaho mo, hal. CSR sa voice account]. Ilista mo ang mga task ko na routine at kayang gawin ng AI, at ang mga task na kailangan pa rin ng tao. Tapos bigyan mo ako ng 3 skill na dapat kong palakasin ngayong buwan, at paano ko ito mapa-practice gamit ang libreng AI.",
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "Huwag matakot.",
+      "highlight": "Mag-practice.",
+      "body": "Gamitin mo ang AI para umangat, hindi para mapalitan. I-share sa ka-team mo.",
+      "cta": "Comment PACK para sa libreng prompt pack 👇",
+      "chibi": "wave"
+    }
+  ]
+}

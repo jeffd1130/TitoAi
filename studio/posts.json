@@ -33,6 +33,34 @@
     }
   },
   {
+    "id": "w49-wed-ep5-13th-month",
+    "title": "W49 Wed · EP5 13th Month? Huwag Muna Gastusin (Claude)",
+    "series": "W49 · Wednesday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP5",
+    "slot": "2026-12-02T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w49-wed-ep5/ep5-13th-month-v1.mp4"
+    ],
+    "cover": "docs/media/w49-wed-ep5/ep5-13th-month-v1-cover.jpg",
+    "captions": {
+      "file": "content/2026-W49/03-wed-ep5-13th-month/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w49-fri-ep6-cover-letter",
+    "title": "W49 Fri · EP6 Cover Letter para sa BPO (Gemini)",
+    "series": "W49 · Friday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP6",
+    "slot": "2026-12-04T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w49-fri-ep6-cover-letter/ep6-cover-letter-v3.mp4"
+    ],
+    "cover": "docs/media/w49-fri-ep6-cover-letter/ep6-cover.jpg",
+    "captions": {
+      "file": "content/2026-W49/05-fri-ep6-cover-letter/drafts/captions.md"
+    }
+  },
+  {
     "id": "w49-thu-regalo-slides",
     "title": "W49 Thu · Regalo List sa ₱3,000 (slides)",
     "series": "W49 · Thursday 7:00 AM PHT · carousel · companion to EP5",
@@ -327,6 +355,44 @@
     "cover": "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-1.png",
     "captions": {
       "file": "content/2026-W50/01-mon-libre-o-bayad/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w49-fri-imf-bpo-slides",
+    "title": "Sabi ng IMF: BPO at AI (slides)",
+    "series": "W49 · Friday extra news post · BPO",
+    "slot": "2026-12-04T12:30",
+    "type": "carousel",
+    "media": [
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-1.png",
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-2.png",
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-3.png",
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-4.png",
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-5.png",
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W49/07-fri-imf-bpo-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w50-tue-negosyo-slides",
+    "title": "AI sa Maliit na Negosyo (slides)",
+    "series": "W50 · Tuesday extra news post · MSME",
+    "slot": "2026-12-08T12:30",
+    "type": "carousel",
+    "media": [
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-1.png",
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-2.png",
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-3.png",
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-4.png",
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-5.png",
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W50/02-tue-negosyo-slides/drafts/captions.md"
     }
   }
 ]

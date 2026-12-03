@@ -1,0 +1,55 @@
+{
+  "title": "W50 Tue extra · AI sa Maliit na Negosyo (slides)",
+  "series": "W50 · Tuesday 12:30 PM PHT · extra news post · MSME",
+  "captions": "content/2026-W50/02-tue-negosyo-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "MAY MALIIT NA NEGOSYO?",
+      "headline": "AI sa negosyo",
+      "highlight": "nang hindi gumagastos",
+      "body": "3 gamit na binanggit sa isang AI forum ngayong linggo, gamit ang libreng AI.",
+      "chibi": "wave",
+      "label": "Comment PACK = libreng prompt pack ▼"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG BALITA",
+      "headline": "99.5% ng negosyo",
+      "highlight": "ay maliit na negosyo",
+      "body": "Sa isang AI forum sa Makati, sinabi ng mga speaker na dapat abot-kamay ng MSMEs ang AI: sa translation, marketing at pakikipag-usap sa customer.",
+      "chibi": "none",
+      "label": "BusinessMirror, Dec 2, 2026"
+    },
+    {
+      "bg": "cream",
+      "kicker": "#1 · TRANSLATION",
+      "headline": "Abutin ang ibang buyer",
+      "prompt": "I-translate mo ito sa simpleng English para sa mga buyer ko sa ibang bansa: [i-paste ang product description]. Huwag magdagdag ng claim na wala sa original.",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "#2 · MARKETING",
+      "headline": "Product post sa 1 minuto",
+      "prompt": "Gumawa ng 3 maikling Facebook post para sa [produkto mo], presyo [₱___], para sa [target na customer]. Taglish, may isang tanong sa dulo. Huwag gumawa ng pekeng review o claim.",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "#3 · CUSTOMER REPLY",
+      "headline": "Mabilis sumagot, pero ingat",
+      "prompt": "Gawan mo ng magalang at maikling sagot ang tanong na ito ng customer: [i-paste ang tanong]. Huwag mangako ng bagay na hindi ko binanggit.",
+      "body": "Huwag i-paste ang pangalan, number o address ng customer.",
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "Libre muna",
+      "highlight": "bago gumastos",
+      "body": "Subukan sa libreng ChatGPT, Gemini o Claude. Ikaw pa rin ang mag-check bago i-post o i-send.",
+      "cta": "Comment PACK para sa libreng prompt pack 👇",
+      "chibi": "teach"
+    }
+  ]
+}

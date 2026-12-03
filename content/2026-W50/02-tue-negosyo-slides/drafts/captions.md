@@ -1,0 +1,46 @@
+**Slides:** `drafts/slides/slide-1–6.png` (1080×1350). Extra news post outside the usual slots (B/A topic of the week). No AI output shown (prompts not yet tested), so no claim about a run.
+**Source:** BusinessMirror, Dec 2, 2026 (2026 Korea–Philippines–ASEAN AI+ Connectivity Forum, Makati): https://businessmirror.com.ph/2026/12/02/how-ai-can-help-filipino-msmes-compete-without-breaking-the-bank/
+**Post:** Tue Dec 8, 12:30 PM PHT (Mon Dec 7, 8:30 PM PST). Holiday in PH. TikTok photo mode (AI label on) + IG carousel + FB photos.
+
+# Captions: AI sa Maliit na Negosyo
+
+## TikTok
+
+May maliit na negosyo? 3 gamit ng AI na hindi mo kailangang gastusan: translation, product post at customer reply. Nasa slides ang mga prompt, i-copy mo lang. Comment PACK para sa libreng prompt pack 👇
+
+#TitoAIPH #MgaPamangkin #AIParaSaAtin #SmallBusinessPH #NegosyoTips
+
+## Instagram
+
+AI sa negosyo, nang hindi gumagastos.
+
+Sa isang AI forum sa Makati ngayong linggo, 3 gamit ang binanggit para sa maliliit na negosyo:
+1. Translation para maabot ang ibang buyer
+2. Marketing content tulad ng product post
+3. Mabilis at magalang na sagot sa customer
+
+Nasa slides 3 hanggang 5 ang prompt. Subukan sa libreng ChatGPT, Gemini o Claude, at i-check bago i-post o i-send.
+
+Comment PACK para sa libreng prompt pack 👇
+
+#TitoAIPH #MgaPamangkin #AIParaSaAtin #SmallBusinessPH #NegosyoTips
+
+## Facebook
+
+May maliit na negosyo ka ba? Para sa'yo ito.
+
+99.5% ng mga negosyo sa Pilipinas ay MSME. Sa isang AI forum sa Makati (BusinessMirror, Dec 2), sinabi ng mga speaker na dapat abot-kamay ng maliliit na negosyo ang AI, lalo na sa translation, marketing at pakikipag-usap sa customer.
+
+Nasa slides ang 3 prompt na puwede mong i-copy ngayon. Libre muna bago gumastos, at ikaw pa rin ang mag-check bago mo i-post. Huwag i-paste ang pangalan, number o address ng customer.
+
+I-share mo sa kakilala mong may tindahan o online shop. Comment PACK para sa libreng prompt pack 👇
+
+#TitoAIPH #MgaPamangkin #AIParaSaAtin #SmallBusinessPH #NegosyoTips
+
+## Seed comment
+
+Ano ang negosyo mo? Sabihin mo sa comment, gagawan kita ng sample prompt para sa product post mo. 👇
+
+## PACK DM reply (Jeff sends)
+
+Same PACK reply as the W50 Mon post (prompt pack link).
