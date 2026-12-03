@@ -1,0 +1,669 @@
+{
+ "pulled": "2026-12-03",
+ "pulled_by": "Claude Code (TikTok Studio + Meta Business Suite, Tito Ai PH), Dec 3 AM PHT; per-post refreshed Dec 3",
+ "sources": [
+  "tiktok.com/tiktokstudio/analytics",
+  "tiktok.com/tiktokstudio/analytics/followers",
+  "tiktok.com/tiktokstudio/content",
+  "business.facebook.com/latest/insights/content",
+  "business.facebook.com/latest/insights/overview"
+ ],
+ "tiktok_account_7d": {
+  "window": "Nov 26 - Dec 2, 2026",
+  "video_views": 2600,
+  "video_views_display": "2.6K",
+  "video_views_change": "+207.0%",
+  "profile_views": 2,
+  "profile_views_change": "-66.7%",
+  "likes": 36,
+  "likes_change": "+125.0%",
+  "comments": 1,
+  "comments_change": "0.0%",
+  "shares": 0,
+  "shares_change": "-100.0%",
+  "net_followers": -2,
+  "traffic": {
+   "for_you": "95.6%",
+   "search": "3.3%",
+   "profile": "1.1%",
+   "following": "0%"
+  }
+ },
+ "tiktok_followers": 1009,
+ "tiktok_posts": [
+  {
+   "post": "Regalo List sa ₱3,000 (slides)",
+   "date": "2026-12-03",
+   "views": 11,
+   "likes": 0,
+   "comments": 0,
+   "note": "~3 h old"
+  },
+  {
+   "post": "EP5 · 13th Month? Huwag Muna Gastusin",
+   "date": "2026-12-02",
+   "views": 93,
+   "likes": 1,
+   "comments": 1,
+   "note": "~14 h old"
+  },
+  {
+   "post": "Legit Check Bago Mag-order (slides)",
+   "date": "2026-12-01",
+   "views": 401,
+   "likes": 4,
+   "comments": 1,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7713193895357730066"
+  },
+  {
+   "post": "EP4 · 3 Caption para sa Paninda",
+   "date": "2026-11-30",
+   "views": 99,
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7712745202879941940"
+  },
+  {
+   "post": "Behind the Scenes: Paano Ginagawa ang Tito AI",
+   "date": "2026-11-29",
+   "views": 118,
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7712835153751543048"
+  },
+  {
+   "post": "Peke ba ang Video? PhilHealth Cash Payout (slides)",
+   "date": "2026-11-28",
+   "views": 393,
+   "likes": 5,
+   "comments": 1,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7712336337973546247"
+  },
+  {
+   "post": "EP3 · Galit si Customer? Kalmado Ka",
+   "date": "2026-11-27",
+   "views": 158,
+   "likes": 2,
+   "comments": 1,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7712688364750654727"
+  },
+  {
+   "post": "13th Month Mo, Saan Mapupunta?",
+   "date": "2026-11-26",
+   "views": 116,
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7711721223050235144"
+  },
+  {
+   "post": "Guro: Quiz + Answer Key (slides)",
+   "date": "2026-11-26",
+   "views": 556,
+   "likes": 12,
+   "comments": 0,
+   "pinned": true,
+   "url": "https://www.tiktok.com/@tito.aiph/photo/7712332855191342343"
+  },
+  {
+   "post": "EP2 · Guro? Quiz sa 1 Minuto",
+   "date": "2026-11-25",
+   "views": 178,
+   "likes": 4,
+   "comments": 1,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7711678078178610439"
+  },
+  {
+   "post": "EP1 · Resume sa 5 Minuto",
+   "date": "2026-11-23",
+   "views": 300,
+   "likes": 10,
+   "comments": 1,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7711326085710908692"
+  },
+  {
+   "post": "Plano ng Linggo",
+   "date": "2026-11-20",
+   "views": 167,
+   "likes": 6,
+   "comments": 3,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7710214660204629268"
+  },
+  {
+   "post": "Takip o Ayos",
+   "date": "2026-11-18",
+   "views": 94,
+   "likes": 2,
+   "comments": 0,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7709472070261935381"
+  },
+  {
+   "post": "Buy 1 Take 1",
+   "date": "2026-11-16",
+   "views": 181,
+   "likes": 3,
+   "comments": 0,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7708748327294176564"
+  },
+  {
+   "post": "Restaurant sa Clark (AI opening-week content)",
+   "date": "2026-07-17",
+   "views": 4768,
+   "likes": 579,
+   "comments": 3,
+   "pinned": true,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7663462412313562389"
+  },
+  {
+   "post": "Resume",
+   "date": "2026-07-16",
+   "views": 1123,
+   "likes": 65,
+   "comments": 1,
+   "pinned": true,
+   "url": "https://www.tiktok.com/@tito.aiph/video/7662997703344934165"
+  }
+ ],
+ "tiktok_scheduled": [
+  {
+   "post": "EP6 · Cover Letter para sa Call Center",
+   "scheduled": "2026-12-04 19:00 PHT"
+  },
+  {
+   "post": "Tumawag ang 'Bangko' Mo? (slides)",
+   "scheduled": "2026-12-05 07:00 PHT",
+   "url": "https://www.tiktok.com/@tito.aiph/video/7714288195604696338"
+  }
+ ],
+ "meta_posts_ig_fb_crossposted": [
+  {
+   "post": "EP5 · 13th Month? Huwag Muna Gastusin",
+   "date": "2026-12-02",
+   "platform": "facebook",
+   "views": 211,
+   "viewers": 197,
+   "interactions": 2,
+   "comments": 1,
+   "shares": 1,
+   "follows": 0,
+   "avg_play_s": 6,
+   "three_sec_views": 82
+  },
+  {
+   "post": "EP5 · 13th Month? Huwag Muna Gastusin",
+   "date": "2026-12-02",
+   "platform": "instagram",
+   "views": 9,
+   "reach": 9,
+   "interactions": 1,
+   "comments": 1,
+   "follows": 0,
+   "avg_play_s": 7
+  },
+  {
+   "post": "Regalo List sa ₱3,000 (slides)",
+   "date": "2026-12-03",
+   "platform": "facebook",
+   "views": 2,
+   "viewers": 1,
+   "interactions": 1,
+   "comments": 0,
+   "shares": 1
+  },
+  {
+   "post": "Legit Check Bago Mag-order (carousel)",
+   "date": "2026-12-01",
+   "platform": "instagram",
+   "views": 20,
+   "reach": 11,
+   "interactions": 4,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0
+  },
+  {
+   "post": "Legit Check Bago Mag-order (photos)",
+   "date": "2026-12-01",
+   "platform": "facebook",
+   "views": 51,
+   "viewers": 25,
+   "interactions": 3,
+   "likes": 0,
+   "comments": 1,
+   "shares": 2,
+   "saves": 0,
+   "follows": 0,
+   "three_sec_views": 0
+  },
+  {
+   "post": "EP4 · 3 Caption para sa Paninda",
+   "date": "2026-11-30",
+   "platform": "instagram",
+   "views": 17,
+   "reach": 13,
+   "interactions": 1,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "1m 13s",
+   "avg_play_s": 5
+  },
+  {
+   "post": "EP4 · 3 Caption para sa Paninda",
+   "date": "2026-11-30",
+   "platform": "facebook",
+   "views": 22,
+   "viewers": 19,
+   "interactions": 3,
+   "likes": 1,
+   "comments": 1,
+   "shares": 1,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "106,018",
+   "avg_play_s": 5,
+   "three_sec_views": 10
+  },
+  {
+   "post": "Behind the Scenes: Paano Ginagawa ang Tito AI",
+   "date": "2026-11-29",
+   "platform": "instagram",
+   "views": 8,
+   "reach": 7,
+   "interactions": 1,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "2m 34s",
+   "avg_play_s": 15
+  },
+  {
+   "post": "Behind the Scenes: Paano Ginagawa ang Tito AI",
+   "date": "2026-11-29",
+   "platform": "facebook",
+   "views": 106,
+   "viewers": 97,
+   "interactions": 2,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "297,123",
+   "avg_play_s": 3,
+   "three_sec_views": 15
+  },
+  {
+   "post": "Peke ba ang Video? PhilHealth Cash Payout (carousel)",
+   "date": "2026-11-28",
+   "platform": "instagram",
+   "views": 26,
+   "reach": 10,
+   "interactions": 4,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0
+  },
+  {
+   "post": "Peke ba ang Video? PhilHealth Cash Payout (photos)",
+   "date": "2026-11-28",
+   "platform": "facebook",
+   "views": 19,
+   "viewers": 10,
+   "interactions": 3,
+   "likes": 1,
+   "comments": 1,
+   "shares": 1,
+   "saves": 0,
+   "follows": 0,
+   "three_sec_views": 0
+  },
+  {
+   "post": "EP3 · Galit si Customer? Kalmado Ka",
+   "date": "2026-11-27",
+   "platform": "instagram",
+   "views": 18,
+   "reach": 10,
+   "interactions": 1,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "1m 1s",
+   "avg_play_s": 5
+  },
+  {
+   "post": "EP3 · Galit si Customer? Kalmado Ka",
+   "date": "2026-11-27",
+   "platform": "facebook",
+   "views": 99,
+   "viewers": 82,
+   "interactions": 7,
+   "likes": 2,
+   "comments": 1,
+   "shares": 3,
+   "saves": 1,
+   "follows": 0,
+   "watch_time": "507,700",
+   "avg_play_s": 6,
+   "three_sec_views": 36
+  },
+  {
+   "post": "13th Month Mo, Saan Mapupunta?",
+   "date": "2026-11-26",
+   "platform": "facebook",
+   "views": 311,
+   "viewers": 286,
+   "interactions": 5,
+   "likes": 2,
+   "comments": 1,
+   "shares": 2,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "1,268,758",
+   "avg_play_s": 4,
+   "three_sec_views": 81
+  },
+  {
+   "post": "Guro: Quiz + Answer Key (slides)",
+   "date": "2026-11-26",
+   "platform": "facebook",
+   "views": 12,
+   "viewers": 6,
+   "interactions": 3,
+   "likes": 1,
+   "comments": 1,
+   "shares": 1,
+   "saves": 0,
+   "follows": 0,
+   "three_sec_views": 0
+  },
+  {
+   "post": "Guro: Quiz + Answer Key (carousel)",
+   "date": "2026-11-26",
+   "platform": "instagram",
+   "views": 24,
+   "reach": 9,
+   "interactions": 3,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0
+  },
+  {
+   "post": "EP2 · Guro? Quiz sa 1 Minuto",
+   "date": "2026-11-25",
+   "platform": "instagram",
+   "views": 45,
+   "reach": 36,
+   "interactions": 2,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "3m 48s",
+   "avg_play_s": 6
+  },
+  {
+   "post": "EP2 · Guro? Quiz sa 1 Minuto",
+   "date": "2026-11-25",
+   "platform": "facebook",
+   "views": 229,
+   "viewers": 212,
+   "interactions": 3,
+   "likes": 1,
+   "comments": 1,
+   "shares": 1,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "773,650",
+   "avg_play_s": 4,
+   "three_sec_views": 49
+  },
+  {
+   "post": "EP1 · Resume sa 5 Minuto",
+   "date": "2026-11-23",
+   "platform": "instagram",
+   "views": 35,
+   "reach": 31,
+   "interactions": 5,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "8m 14s",
+   "avg_play_s": 13
+  },
+  {
+   "post": "EP1 · Resume sa 5 Minuto",
+   "date": "2026-11-23",
+   "platform": "facebook",
+   "views": 208,
+   "viewers": 170,
+   "interactions": 3,
+   "likes": 1,
+   "comments": 1,
+   "shares": 1,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "1,287,852",
+   "avg_play_s": 7,
+   "three_sec_views": 69
+  },
+  {
+   "post": "Plano ng Linggo",
+   "date": "2026-11-20",
+   "platform": "crossposted",
+   "views": 93,
+   "viewers": 58,
+   "interactions": 8,
+   "likes": 2,
+   "comments": 4,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "489,252",
+   "avg_play_s": 8,
+   "three_sec_views": 11
+  },
+  {
+   "post": "Takip o Ayos",
+   "date": "2026-11-18",
+   "platform": "crossposted",
+   "views": 316,
+   "viewers": 71,
+   "interactions": 4,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "228,800",
+   "avg_play_s": 3,
+   "three_sec_views": 19
+  },
+  {
+   "post": "Buy 1 Take 1",
+   "date": "2026-11-16",
+   "platform": "crossposted",
+   "views": 98,
+   "viewers": 24,
+   "interactions": 6,
+   "likes": 3,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "80,932",
+   "avg_play_s": 3,
+   "three_sec_views": 9
+  },
+  {
+   "post": "Origin Part 5",
+   "date": "2026-11-13",
+   "platform": "crossposted",
+   "views": 313,
+   "viewers": 223,
+   "interactions": 5,
+   "likes": 2,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "follows": 0,
+   "watch_time": "489,870",
+   "avg_play_s": 2,
+   "three_sec_views": 29
+  }
+ ],
+ "business": {
+  "class_seats_sold": 0,
+  "waitlist": 0,
+  "leads": 0,
+  "coaching_booked_hours": 0,
+  "source": "content/business/sales/launch-status.json (updated 2026-12-01; counts as last reported Nov 10, unverified)"
+ },
+ "not_found": [
+  "TikTok exact follower total (Studio shows only '1K')",
+  "TikTok 7-day video views shown only as '2.6K' (rounded)",
+  "TikTok pinned set changed: Behind the Scenes no longer pinned; Jul 17 Clark restaurant video now pinned",
+  "Instagram follower total and 28-day follows/unfollows (Meta shows '--')",
+  "Facebook follower total (not on Insights overview)",
+  "Instagram 28-day views split shows '1,574 views' and '994 views' without labels; not recorded",
+  "Instagram row for '13th Month Mo, Saan Mapupunta?' (Nov 26) not in Insights content table today",
+  "Instagram/Facebook 28-day link clicks (not on Overview)",
+  "Facebook watch time in content table shown as raw number, unit not labeled",
+  "IG/FB permalinks for posts (not in Insights table)",
+  "Meta 28-day window still ends Nov 30 (Dec 1 not yet included)",
+  "business counts not re-verified since Nov 10 (launch-status.json data_note)"
+ ],
+ "meta_facebook_28d": {
+  "window": "Nov 4 - Dec 1, 2026",
+  "views": "2.4K",
+  "views_change": "+154.9%",
+  "views_from_followers": "4.4%",
+  "viewers": 1942,
+  "viewers_change": "+135.4%",
+  "interactions": 47,
+  "interactions_change": "+261.5%",
+  "interactions_from_followers": 30,
+  "interactions_from_non_followers": 17,
+  "visits": 32,
+  "visits_change": "+433.3%",
+  "follows": 5,
+  "follows_change": "+400%",
+  "follow_days": {
+   "Nov 14": 1,
+   "Nov 23": 1,
+   "Nov 26": 2,
+   "Nov 30": 1
+  },
+  "unfollows": 1,
+  "net_follows": 4,
+  "three_sec_views": 495,
+  "three_sec_views_change": "+184.5%",
+  "watch_time": "2h 9m",
+  "watch_time_change": "+284.2%"
+ },
+ "meta_instagram_28d": {
+  "window": "Nov 4 - Dec 1, 2026",
+  "views": "2.4K",
+  "views_change": "+71.2%",
+  "reach": 484,
+  "reach_change": "+512.7%",
+  "reach_from_followers": 50,
+  "reach_from_non_followers": 440,
+  "interactions": 63,
+  "interactions_change": "+472.7%",
+  "interactions_from_followers": "64%",
+  "views_from_followers": "35.6%",
+  "follows": "-- (Meta hides under 100 followers)"
+ },
+ "tiktok_account_28d": {
+  "window": "Nov 5 - Dec 2, 2026",
+  "video_views": 4300,
+  "video_views_display": "4.3K",
+  "video_views_change": "+33.8%",
+  "profile_views": 10,
+  "profile_views_change": "+25.0%",
+  "likes": 60,
+  "likes_change": "+66.7%",
+  "comments": 6,
+  "shares": 2,
+  "net_followers": -2
+ },
+ "followers": {
+  "as_of": "2026-12-03",
+  "baseline_date": "2026-11-18",
+  "tiktok": {
+   "total": 1009,
+   "baseline": 1012,
+   "change": -3
+  },
+  "facebook": {
+   "total": 31,
+   "baseline": 28,
+   "change": 3
+  },
+  "instagram": {
+   "total": 94,
+   "baseline": 93,
+   "change": 1
+  },
+  "all": {
+   "total": 1134,
+   "baseline": 1133,
+   "change": 1
+  }
+ },
+ "insights": {
+  "headline": "Views tripled since we doubled posting (Nov 23), but followers are flat: +1 across all platforms since Nov 18.",
+  "working": [
+   "Save-this slides win on TikTok: Guro quiz 556, Legit Check 401 (up from 139 in 2 days), PhilHealth 393. Videos sit at 93–178.",
+   "Facebook carries the reels: 13th Month 313, EP2 229, EP5 211 in its first 14 h. FB views/day went from ~20 to 60–320 after Nov 23.",
+   "96% of viewers are new people (TikTok For You, FB non-followers), so the algorithm is pushing us to strangers."
+  ],
+  "problems": [
+   "Viewers don't become followers: TikTok profile views 2 last week (down from 6); TikTok net −3, IG +1, FB +3 since Nov 18.",
+   "Short watch: reels average 3–7 s on Meta. Most people leave before the CTA.",
+   "Instagram is weak: EP5 reached 9 accounts, most IG posts reach 9–36.",
+   "Comments are only our seeds; no PACK or PROMPT requests yet, 0 leads, 0 sign-ups recorded."
+  ],
+  "next": [
+   "Move the CTA to the front (first slide, first 3 seconds).",
+   "Make more slides.",
+   "Keep 1 reel a week for Facebook.",
+   "Put the reason to follow (the free pack) in the first 3 seconds and on the last slide.",
+   "Re-check yesterday's changes on Friday."
+  ]
+ },
+ "new_followers": {
+  "window": "Nov 1–Dec 2",
+  "tiktok": {
+   "net": -3,
+   "source": "TikTok Studio followers, custom Nov 1–Dec 2"
+  },
+  "facebook": {
+   "follows": 5,
+   "unfollows": 1,
+   "net": 4,
+   "change": "+400%",
+   "source": "Business Suite Audience > Trends, custom Nov 1–Dec 2"
+  },
+  "instagram": {
+   "value": 1,
+   "window": "Nov 18–Dec 3",
+   "note": "Meta hides IG follows under 100 followers; no Nov 1 total on record, earliest Nov count is 93 on Nov 18"
+  }
+ }
+}

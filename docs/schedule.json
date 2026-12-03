@@ -1170,20 +1170,20 @@
           "day": "WED",
           "title": "EP5 · 13th Month? Huwag Muna Gastusin",
           "tag": "Reel 46 s · employees (B) · Claude free",
-          "note": "Series: content/series/libre-ai-totoong-trabaho/episodes.md. CTA: comment PROMPT (free prompt pack + waitlist form). Replaces 'Sulit Ba ang Paid AI? Ganito Mo Malalaman.' (draft kept in its folder). Jeff screen-records the real free-tool run + voice. Nov 27: Jeff's voice in (raw/voice-jeff-clean.wav, denoised); all lines OK. Edit: cut the repeated 'ipakita at' (24.18–25.94 s). Waiting for the Claude screen recording. Dec 1: added a scam safety card (0:44–0:47, OTP + 1326) and one caption line. Dec 1 evening: Jeff's free-plan Claude recording + new 'Akala mo' hook in. Reel v1 (46 s, -14 LUFS): docs/media/w49-wed-ep5/ep5-13th-month-v1.mp4 (Remotion WedEp5Reel). In Studio Approve & Post, waiting for Jeff. Approved by Jeff in Studio Dec 1. FB + IG reels found already scheduled for Wed Dec 2, 7:00 PM PHT (3:00 AM PST) (checked by Claude Code Dec 1). TikTok not yet scheduled; held because another session was active.",
+          "note": "Series: content/series/libre-ai-totoong-trabaho/episodes.md. CTA: comment PROMPT (free prompt pack + waitlist form). Replaces 'Sulit Ba ang Paid AI? Ganito Mo Malalaman.' (draft kept in its folder). Jeff screen-records the real free-tool run + voice. Nov 27: Jeff's voice in (raw/voice-jeff-clean.wav, denoised); all lines OK. Edit: cut the repeated 'ipakita at' (24.18–25.94 s). Waiting for the Claude screen recording. Dec 1: added a scam safety card (0:44–0:47, OTP + 1326) and one caption line. Dec 1 evening: Jeff's free-plan Claude recording + new 'Akala mo' hook in. Reel v1 (46 s, -14 LUFS): docs/media/w49-wed-ep5/ep5-13th-month-v1.mp4 (Remotion WedEp5Reel). In Studio Approve & Post, waiting for Jeff. Approved by Jeff in Studio Dec 1. FB + IG reels found already scheduled for Wed Dec 2, 7:00 PM PHT (3:00 AM PST) (checked by Claude Code Dec 1). TikTok not yet scheduled; held because another session was active. Approved by Jeff Dec 1; scheduled by Claude Code Dec 1 for Wed Dec 2, 7:00 PM PHT (Wed 3:00 AM PST): TikTok (AI label on), FB reel + IG reel (separate captions). Posted Dec 2, 7:00 PM PHT (auto-sync).",
           "date": "Dec 2",
-          "status": "draft",
-          "url": null,
+          "status": "posted",
+          "url": "https://www.tiktok.com/@tito.aiph/video/7714277366394146056",
           "boost": null
         },
         {
           "day": "THU",
           "title": "Regalo List sa ₱3,000 (slides)",
           "tag": "Carousel 6 slides · employees + families · gift budget",
-          "note": "Companion to EP5. Sample budget, prompt not yet tested. Slides: content/2026-W49/04-thu-regalo-slides/. Draft in Studio Approve & Post (Nov 27), waiting for Jeff. Post Thu Dec 3, 7:00 AM PHT (Wed 3:00 PM PST). CTA: I-save. Dec 1: added slide 6 \"Ingat sa Scam\" (OTP red flags + CICC hotline 1326); now 7 slides. Scheduled by Claude Code Dec 1 after Jeff's Studio approval: TikTok (AI label on), FB + IG (separate captions). Post Thu Dec 3, 7:00 AM PHT (Wed Dec 2, 3:00 PM PST).",
+          "note": "Companion to EP5. Sample budget, prompt not yet tested. Slides: content/2026-W49/04-thu-regalo-slides/. Draft in Studio Approve & Post (Nov 27), waiting for Jeff. Post Thu Dec 3, 7:00 AM PHT (Wed 3:00 PM PST). CTA: I-save. Dec 1: added slide 6 \"Ingat sa Scam\" (OTP red flags + CICC hotline 1326); now 7 slides. Scheduled by Claude Code Dec 1 after Jeff's Studio approval: TikTok (AI label on), FB + IG (separate captions). Post Thu Dec 3, 7:00 AM PHT (Wed Dec 2, 3:00 PM PST). Dec 1 evening (Jeff asked): slide 1 now 'Akala mo, kulang ang ₱3,000 sa regalo? Hindi pala. Kulang lang sa listahan.' + caption openers. FB + IG scheduled posts edited in place (all 7 slides re-uploaded in order); TikTok: old scheduled post deleted (restorable 30 days) and re-scheduled with AI label. Still Thu Dec 3, 7:00 AM PHT. Posted Dec 3, 7:00 AM PHT (auto-sync).",
           "date": "Dec 3",
-          "status": "ready",
-          "url": null,
+          "status": "posted",
+          "url": "https://www.tiktok.com/@tito.aiph/video/7714276909319802120",
           "boost": null
         },
         {
@@ -1200,9 +1200,9 @@
           "day": "SAT",
           "title": "Tumawag ang 'Bangko' Mo? (slides)",
           "tag": "Carousel 6 slides · families/OFW · scam call",
-          "note": "PNP Nov 25: vishing #2 (354 cases). No live line. Slides: content/2026-W49/06-sat-bangko-call-slides/. Draft in Studio Approve & Post (Nov 27), waiting for Jeff. Post Sat Dec 5, 7:00 AM PHT (Fri 3:00 PM PST). CTA: follow. Dec 1: slide 1 hook changed to 'Akala mo, bangko mo ang tumawag? Hindi pala. Ibaba mo muna.'; captions open the same way.",
+          "note": "PNP Nov 25: vishing #2 (354 cases). No live line. Slides: content/2026-W49/06-sat-bangko-call-slides/. Draft in Studio Approve & Post (Nov 27), waiting for Jeff. Post Sat Dec 5, 7:00 AM PHT (Fri 3:00 PM PST). CTA: follow. Dec 1: slide 1 hook changed to 'Akala mo, bangko mo ang tumawag? Hindi pala. Ibaba mo muna.'; captions open the same way. Approved by Jeff Dec 1; scheduled by Claude Code Dec 1 for Sat Dec 5, 7:00 AM PHT (Fri 3:00 PM PST): TikTok photo post (AI label on), FB photos + IG carousel (separate captions, no FB story).",
           "date": "Dec 5",
-          "status": "draft",
+          "status": "ready",
           "url": null,
           "boost": null
         }
