@@ -1,0 +1,397 @@
+[
+{
+"word": "Christmas",
+"start": 0.37,
+"end": 1.21
+},
+{
+"word": "party",
+"start": 1.21,
+"end": 1.57
+},
+{
+"word": "ng",
+"start": 1.57,
+"end": 1.71
+},
+{
+"word": "opisina?",
+"start": 1.71,
+"end": 2.71
+},
+{
+"word": "Ano",
+"start": 3.13,
+"end": 3.31
+},
+{
+"word": "yan",
+"start": 3.31,
+"end": 3.77
+},
+{
+"word": "sa",
+"start": 3.77,
+"end": 4.27
+},
+{
+"word": "isang",
+"start": 4.27,
+"end": 4.49
+},
+{
+"word": "prob?",
+"start": 4.49,
+"end": 4.99
+},
+{
+"word": "Program,",
+"start": 5.41,
+"end": 5.89
+},
+{
+"word": "games,",
+"start": 6.35,
+"end": 6.87
+},
+{
+"word": "Script",
+"start": 7.29,
+"end": 7.53
+},
+{
+"word": "pa",
+"start": 7.53,
+"end": 7.69
+},
+{
+"word": "ng",
+"start": 7.69,
+"end": 7.73
+},
+{
+"word": "host.",
+"start": 7.73,
+"end": 8.23
+},
+{
+"word": "Libre.",
+"start": 8.67,
+"end": 9.27
+},
+{
+"word": "Pano?",
+"start": 9.61,
+"end": 10.45
+},
+{
+"word": "Sabihin",
+"start": 10.93,
+"end": 11.17
+},
+{
+"word": "mo",
+"start": 11.17,
+"end": 11.35
+},
+{
+"word": "kung",
+"start": 11.35,
+"end": 11.53
+},
+{
+"word": "ilan",
+"start": 11.53,
+"end": 11.83
+},
+{
+"word": "kayo,",
+"start": 11.83,
+"end": 12.63
+},
+{
+"word": "ilang",
+"start": 12.75,
+"end": 13.07
+},
+{
+"word": "oras,",
+"start": 13.07,
+"end": 13.83
+},
+{
+"word": "at",
+"start": 14.19,
+"end": 14.31
+},
+{
+"word": "magkano",
+"start": 14.31,
+"end": 14.69
+},
+{
+"word": "ang",
+"start": 14.69,
+"end": 14.77
+},
+{
+"word": "budget.",
+"start": 14.77,
+"end": 15.29
+},
+{
+"word": "Tapos",
+"start": 15.71,
+"end": 15.97
+},
+{
+"word": "ang",
+"start": 15.97,
+"end": 16.13
+},
+{
+"word": "sekreto,",
+"start": 16.13,
+"end": 16.77
+},
+{
+"word": "sabihin",
+"start": 17.19,
+"end": 17.41
+},
+{
+"word": "mong",
+"start": 17.41,
+"end": 17.53
+},
+{
+"word": "hindi",
+"start": 17.53,
+"end": 18.41
+},
+{
+"word": "nakakahiyang",
+"start": 18.41,
+"end": 19.19
+},
+{
+"word": "games.",
+"start": 19.19,
+"end": 19.75
+},
+{
+"word": "Tingnan",
+"start": 20.17,
+"end": 20.47
+},
+{
+"word": "mo,",
+"start": 20.47,
+"end": 20.89
+},
+{
+"word": "may",
+"start": 21.05,
+"end": 21.17
+},
+{
+"word": "oras",
+"start": 21.17,
+"end": 21.59
+},
+{
+"word": "bawad",
+"start": 21.59,
+"end": 21.95
+},
+{
+"word": "part.",
+"start": 21.95,
+"end": 22.19
+},
+{
+"word": "May",
+"start": 22.19,
+"end": 22.75
+},
+{
+"word": "games,",
+"start": 22.75,
+"end": 23.19
+},
+{
+"word": "may",
+"start": 23.61,
+"end": 23.75
+},
+{
+"word": "linya",
+"start": 23.75,
+"end": 24.01
+},
+{
+"word": "pa",
+"start": 24.01,
+"end": 24.15
+},
+{
+"word": "ang",
+"start": 24.15,
+"end": 24.23
+},
+{
+"word": "host.",
+"start": 24.23,
+"end": 24.89
+},
+{
+"word": "Ikaw",
+"start": 25.37,
+"end": 25.55
+},
+{
+"word": "pa",
+"start": 25.55,
+"end": 25.67
+},
+{
+"word": "rin",
+"start": 25.67,
+"end": 25.77
+},
+{
+"word": "mag",
+"start": 25.77,
+"end": 25.95
+},
+{
+"word": "-aayos.",
+"start": 25.95,
+"end": 26.49
+},
+{
+"word": "Check",
+"start": 26.69,
+"end": 26.87
+},
+{
+"word": "ang",
+"start": 26.87,
+"end": 27.01
+},
+{
+"word": "budget",
+"start": 27.01,
+"end": 27.55
+},
+{
+"word": "at",
+"start": 27.55,
+"end": 28.05
+},
+{
+"word": "ilagay",
+"start": 28.05,
+"end": 28.33
+},
+{
+"word": "ang",
+"start": 28.33,
+"end": 28.45
+},
+{
+"word": "pangalan",
+"start": 28.45,
+"end": 28.81
+},
+{
+"word": "nyo.",
+"start": 28.81,
+"end": 29.57
+},
+{
+"word": "Gusto",
+"start": 29.99,
+"end": 30.03
+},
+{
+"word": "mo",
+"start": 30.03,
+"end": 30.11
+},
+{
+"word": "ng",
+"start": 30.11,
+"end": 30.23
+},
+{
+"word": "prompt?",
+"start": 30.23,
+"end": 30.51
+},
+{
+"word": "Comment",
+"start": 30.77,
+"end": 31.03
+},
+{
+"word": "pack.",
+"start": 31.03,
+"end": 31.51
+},
+{
+"word": "Ikaw,",
+"start": 31.93,
+"end": 32.45
+},
+{
+"word": "may",
+"start": 32.63,
+"end": 32.73
+},
+{
+"word": "Christmas",
+"start": 32.73,
+"end": 33.11
+},
+{
+"word": "party",
+"start": 33.11,
+"end": 33.33
+},
+{
+"word": "ba",
+"start": 33.33,
+"end": 33.47
+},
+{
+"word": "kayong",
+"start": 33.47,
+"end": 33.69
+},
+{
+"word": "ngayong",
+"start": 33.69,
+"end": 33.91
+},
+{
+"word": "taon?",
+"start": 33.91,
+"end": 34.29
+},
+{
+"word": "Meron",
+"start": 34.71,
+"end": 34.97
+},
+{
+"word": "na",
+"start": 34.97,
+"end": 35.09
+},
+{
+"word": "wala.",
+"start": 35.09,
+"end": 35.35
+}
+]

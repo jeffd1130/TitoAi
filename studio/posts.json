@@ -415,6 +415,20 @@
     }
   },
   {
+    "id": "w50-fri-ep7-christmas-party",
+    "title": "W50 Fri · EP7 Christmas Party Plan (reel, Jeff's voice)",
+    "series": "W50 · Friday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP7",
+    "slot": "2026-12-11T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w50-fri-ep7-christmas-party/ep7-christmas-party-v1.mp4"
+    ],
+    "cover": "docs/media/w50-fri-ep7-christmas-party/ep7-cover.jpg",
+    "captions": {
+      "file": "content/2026-W50/05-fri-ep7-christmas-party/drafts/captions.md"
+    }
+  },
+  {
     "id": "w50-wed-seminar-diary",
     "title": "W50 Wed · Seminar Diary (reel, Jeff's voice)",
     "series": "W50 · Wednesday 7:00 PM PHT · reel · proof",
