@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "handle": "@tito.aiph",
   "base": "https://jeffd1130.github.io/TitoAi/",
   "weeks": [
@@ -1190,9 +1190,9 @@
           "day": "FRI",
           "title": "EP6 · Cover Letter para sa BPO",
           "tag": "Reel 30–45 s · job seekers · Gemini free",
-          "note": "Series: content/series/libre-ai-totoong-trabaho/episodes.md. CTA: comment PROMPT (free prompt pack + waitlist form). Replaces 'Ginamit ng Anak Ko ang AI sa Assignment' (draft kept in its folder). Jeff screen-records the real free-tool run + voice. Nov 27: Jeff's voice in (raw/voice-jeff-clean.wav, denoised); all lines OK. Says 'Libre' in line 1: keep only if the Gemini recording is a free account. Waiting for the Gemini screen recording.",
+          "note": "Series: content/series/libre-ai-totoong-trabaho/episodes.md. CTA: comment PROMPT (free prompt pack + waitlist form). Replaces 'Ginamit ng Anak Ko ang AI sa Assignment' (draft kept in its folder). Jeff screen-records the real free-tool run + voice. Nov 27: Jeff's voice in (raw/voice-jeff-clean.wav, denoised); all lines OK. Says 'Libre' in line 1: keep only if the Gemini recording is a free account. Waiting for the Gemini screen recording. Dec 3: v3 approved (CTA 'Comment PROMPT' on screen from frame 0) and scheduled by Claude Code for Fri Dec 4, 7:00 PM PHT (Fri 3:00 AM PST): TikTok (AI label on), FB + IG reels (separate captions). v2 scheduled posts deleted. Video: docs/media/w49-fri-ep6-cover-letter/ep6-cover-letter-v3.mp4.",
           "date": "Dec 4",
-          "status": "draft",
+          "status": "ready",
           "url": null,
           "boost": null
         },
