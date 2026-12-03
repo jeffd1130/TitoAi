@@ -205,25 +205,45 @@
     const m = I.metrics, has = (v) => v !== undefined && v !== null && v !== '';
     const n = (v) => (!has(v) ? '–' : typeof v === 'number' ? v.toLocaleString() : esc(v));
     const age = Math.floor((Date.now() - new Date(I.date + 'T12:00:00+08:00')) / 864e5);
-    const tt = m.tiktok_account_7d || {}, fb = m.meta_facebook_28d || {}, ig = m.meta_instagram_28d || {};
-    const tile = (label, v, d) => has(v) ? `<div class="kpi"><span>${label}</span><b>${n(v)}</b>${d ? `<em class="${String(d).startsWith('-') ? 'down' : 'up'}">${esc(d)}</em>` : ''}</div>` : '';
-    const metaBy = Object.fromEntries((m.meta_posts_ig_fb_crossposted || []).map((p) => [p.post, p]));
-    const posts = (m.tiktok_posts || []).filter((p) => !p.pinned).slice(0, 6);
+    const tt = m.tiktok_account_28d || m.tiktok_account_7d || {}, ttLabel = m.tiktok_account_28d ? 'last 28 days' : 'last 7 days', fb = m.meta_facebook_28d || {}, ig = m.meta_instagram_28d || {};
+    const tile = (label, v, d, w) => has(v) ? `<div class="kpi"><span>${label}</span><b>${n(v)}</b>${d ? `<em class="${/^(-|lost)/.test(String(d)) ? 'down' : 'up'}">${esc(d)}</em>` : ''}${w ? `<small class="kpi-when">${esc(w)}</small>` : ''}</div>` : '';
+    const nf = m.new_followers || {};
+    const md = (d) => d ? new Date(d + 'T12:00:00').toLocaleString('en', {month: 'short', day: 'numeric'}) : '';
+    const win = (w) => String(w || '').replace(/, \d{4}/g, '').replace(/\s*-\s*/, '–');
+    const key = (t) => String(t || '').replace(/\s*\([^)]*\)\s*$/, '').trim().toLowerCase();
+    const metaBy = {};
+    (m.meta_posts_ig_fb_crossposted || []).forEach((p) => {
+      const k = key(p.post), a = metaBy[k] || (metaBy[k] = {views: 0, comments: 0, fb: null, ig: null, play: []});
+      a.views += Number(p.views) || 0; a.comments += Number(p.comments) || 0;
+      if (p.platform === 'facebook' || p.platform === 'crossposted') a.fb = (a.fb || 0) + (Number(p.views) || 0);
+      if (p.platform === 'instagram') a.ig = (a.ig || 0) + (Number(p.views) || 0);
+      if (has(p.avg_play_s)) a.play.push(p.avg_play_s);
+    });
+    const posts = (m.tiktok_posts || []).filter((p) => !p.pinned).slice(0, 10);
+    const f = m.followers, ch = (x) => x && has(x.change) ? (x.change > 0 ? '+' : '') + x.change + ' since ' + esc((f.baseline_date || '').slice(5)) : '';
+    const biz = m.business || {}, ins = m.insights || {};
+    const list = (title, cls, arr) => arr && arr.length ? `<div class="ins-block ${cls}"><span>${title}</span><ul>${arr.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>` : '';
     el.innerHTML = `
       <div class="fg-scroll ins-col ins-kpis">
         <div class="ins-meta">As of ${esc(I.date)}${age > 7 ? ` · <span class="stale">${age} days old</span>` : ''}</div>
-        <h4>TikTok · last 7 days</h4>
-        <div class="kpi-row">${tile('Views', tt.video_views, tt.video_views_change)}${tile('Likes', tt.likes)}${tile('Comments', tt.comments)}${tile('Shares', tt.shares)}${tile('New followers', tt.net_followers)}</div>
-        <h4>Instagram · last 28 days</h4>
-        <div class="kpi-row">${tile('Views', ig.views, ig.views_change)}${tile('Reach', ig.reach, ig.reach_change)}${tile('Interactions', ig.interactions, ig.interactions_change)}${tile('Profile visits', ig.visits)}</div>
-        <h4>Facebook · last 28 days</h4>
-        <div class="kpi-row">${tile('Views', fb.views, fb.views_change)}${tile('Viewers', fb.viewers)}${tile('Interactions', fb.interactions, fb.interactions_change)}${tile('New follows', fb.follows)}</div>
-        <div class="kpi-row">${tile('Leads', (m.business || {}).leads)}${tile('Seats sold', (m.business || {}).class_seats_sold)}</div>
+        <h4>TikTok <small>${ttLabel}</small></h4>
+        <div class="kpi-row">${tile('Views', tt.video_views_display || tt.video_views, tt.video_views_change)}${tile('Likes', tt.likes, tt.likes_change)}${tile('Profile views', tt.profile_views, tt.profile_views_change)}${nf.tiktok ? tile('New followers', nf.tiktok.net <= 0 ? 'None' : nf.tiktok.net, '', nf.window) : tile('New followers', has(tt.net_followers) && tt.net_followers <= 0 ? 'None' : tt.net_followers, '', win(tt.window))}${tile('Total followers', f && f.tiktok ? f.tiktok.total : m.tiktok_followers)}</div>
+        <h4>Instagram <small>last 28 days</small></h4>
+        <div class="kpi-row">${tile('Views', ig.views, ig.views_change)}${tile('Reach', ig.reach, ig.reach_change)}${tile('Interactions', ig.interactions, ig.interactions_change)}${tile('New followers', has(ig.new_followers) ? ig.new_followers : (f && f.instagram ? f.instagram.change : undefined), has(ig.new_followers) ? '' : '', nf.instagram ? nf.instagram.window : (f ? md(f.baseline_date) + '–' + md(f.as_of || I.date) : ''))}${tile('Total followers', f && f.instagram ? f.instagram.total : undefined)}</div>
+        <h4>Facebook <small>last 28 days</small></h4>
+        <div class="kpi-row">${tile('Views', fb.views, fb.views_change)}${tile('Viewers', fb.viewers, fb.viewers_change)}${tile('Interactions', fb.interactions, fb.interactions_change)}${nf.facebook ? tile('New followers', nf.facebook.follows, nf.facebook.change, nf.window) : tile('New followers', fb.follows, fb.follows_change, win(fb.window))}${tile('Total followers', f && f.facebook ? f.facebook.total : undefined)}</div>
+        <div class="ins-note">Green/red % = change vs the previous period of the same length (TikTok, IG, FB: the 28 days before). Small numbers swing big: 1 → 5 follows = +400%. IG new followers start Nov 18: Meta hides IG follows under 100 followers and we have no Nov 1 count.</div>
+        <div class="ins-biz">${f && f.all ? `All followers <b>${n(f.all.total)}</b> (${ch(f.all)}) · ` : ''}Leads <b>${n(biz.leads)}</b> · Waitlist <b>${n(biz.waitlist)}</b> · Seats sold <b>${n(biz.class_seats_sold)}</b></div>
       </div>
-      <div class="fg-scroll ins-col ins-posts" style="flex:2">
-        <h4>Per post</h4>
-        <table><thead><tr><th>Post</th><th>TikTok views</th><th>TikTok likes</th><th>IG+FB views</th><th>IG+FB comments</th><th>Avg watch</th></tr></thead>
-        <tbody>${posts.map((p) => { const mp = metaBy[p.post] || {}; return `<tr><td>${esc(p.post)}<small>${esc((p.date || '').slice(5, 10))}</small></td><td>${n(p.views)}</td><td>${n(p.likes)}</td><td>${n(mp.views)}</td><td>${n(mp.comments)}</td><td>${has(mp.avg_play_s) ? mp.avg_play_s + ' s' : '–'}</td></tr>`; }).join('')}</tbody></table>
+      <div class="fg-scroll ins-col ins-posts">
+        <h4>Per post <small>newest first</small></h4>
+        <table><thead><tr><th>Post</th><th>TikTok views</th><th>FB views</th><th>IG views</th><th>Avg watch</th></tr></thead>
+        <tbody>${posts.map((p) => { const mp = metaBy[key(p.post)] || {}; const play = (mp.play || []).length ? Math.round(mp.play.reduce((a, b) => a + b, 0) / mp.play.length) + ' s' : '–'; return `<tr><td>${esc(p.post)}<small>${esc((p.date || '').slice(5, 10))}${p.note ? ' · ' + esc(p.note) : ''}</small></td><td>${n(p.views)}</td><td>${n(mp.fb)}</td><td>${n(mp.ig)}</td><td>${play}</td></tr>`; }).join('')}</tbody></table>
+      </div>
+      <div class="fg-scroll ins-col ins-read">
+        <h4>Insights</h4>
+        ${ins.headline ? `<p class="ins-head">${esc(ins.headline)}</p>` : '<div class="hand-empty">No insights written for this pull yet.</div>'}
+        ${list('Working', 'good', ins.working)}${list('Problems', 'bad', ins.problems)}${list('Do next', 'next', ins.next)}
       </div>`;
   }
 

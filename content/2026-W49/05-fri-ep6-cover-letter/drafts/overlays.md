@@ -4,6 +4,12 @@
 **Revision (Lola Suri QA, Nov 29):** the full prompt moved from the closing to the typing moment; closing is "Comment PROMPT" only; the "tapos sa isang minuto" claim is flagged; timestamps use the 0:02–0:06 format.
 **Note:** there is no `brief.md` in this slot. This was built from the voice transcript, the series files and the W48 report.
 
+## Hook update (Dec 1, from the FB reel review)
+- Jeff's new hook (`raw/ep6-hook.m4a`, lines in `../voice-lines-jeff.md`) goes **in front** of his full take: "Akala mo, kulang ka sa experience… / Hindi pala… / Heto ang cover letter… Paano?"
+- Frame 0 stays the **real finished letter** (names blurred) with the headline while he says the "Akala mo" line.
+- Add **PAANO?** (big, center, ~1 s) on the word "Paano?", then the take starts.
+- Optional: if "Cover letter para sa call center" right after the hook feels repetitive, start the take at "Kopyahin mo ang job post". Shift later overlays by the hook's length. Target total: **under 45 s**.
+
 ## Overlays
 
 | Time | On-screen text | Purpose |

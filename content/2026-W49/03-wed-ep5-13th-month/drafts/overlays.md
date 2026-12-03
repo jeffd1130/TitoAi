@@ -5,6 +5,30 @@
 **Revision (Lola Suri QA, Nov 29):** frame-0 headline now says SAMPLE; closing is one ask only; timestamps use the 0:02–0:06 format; no free-tier wording and no series title on screen.
 **Note:** there is no `brief.md` in this slot. This was built from the voice transcript, the series files and the W48 report.
 
+## Recording facts (Dec 1, from Jeff's files): these override the [confirm vs recording] notes below
+- Files: `raw/ep5-screen.mp4` (Snagit, 77.7 s, 1182×740) and `raw/ep5-hook.m4a` (19.6 s; words in `raw/ep5-hook-words.json`).
+- **Free plan confirmed** ("Free plan · Upgrade" on screen). "Libre / libreng Claude" is now true and allowed.
+- **Never use source 0:00–0:12.** It shows Jeff's Claude desktop app with Tito AI project files. Use from 0:12 (clean claude.ai page).
+- Source times: 0:14 prompt pasted · 0:26 sent · 0:30 table builds · **0:32–0:40 finished table** · 0:45 "Create a spreadsheet from your last answer" · **0:68–0:77 Excel file** (`Plano_13th_Month.xlsx`).
+- Real table: **Utang ₱5,000 · Ipon ₱8,000 · Pang-Pasko ₱5,000 (₱3,000 Noche Buena + ₱2,000 regalo) · Total ₱18,000.** Matches the spoken numbers.
+- Hook voice (recorded): "Akala mo, kulang lang talaga ang 13th month mo. / Hindi pala. Wala lang plano bago pa dumating ang pera. / Heto: labing-walong libo, may utang, may ipon, may pang-Pasko pa. Paano?" Speech runs 1.9–17.9 s with long pauses: trim the gaps to ~0.3 s so the hook is about 9 s. Listen to the first word ("Kala"); keep it if "A-" is just soft.
+
+## Updated overlays (Dec 1)
+| Edited time | On-screen text | Under it |
+|---|---|---|
+| 0:00 (frame 0) | **SAMPLE: ₱18,000 → MAY ₱8,000 IPON PA** | Finished table (source 0:36), whole window |
+| on "Paano?" | **PAANO?** (big, center, ~1 s) | then screen from source 0:12 |
+| dead air after "Calculator pa rin ang final" | **BONUS: GINAWA PANG EXCEL FILE** | Excel file (source 0:70–0:77), silent card, ~2 s |
+| last ~3 s | **Comment PROMPT** | unchanged |
+| whole video | Sample numbers lang (fictional) | corner tag, unchanged |
+| 13th month scam card | unchanged (0:44–0:47 silent gap) | |
+
+## Hook update (Dec 1, from the FB reel review)
+- Jeff's new hook (`raw/ep5-hook.m4a`, lines in `../voice-lines-jeff.md`) goes **in front** of his take: "Akala mo, kulang lang talaga ang 13th month mo. / Hindi pala. Wala lang plano bago pa dumating ang pera. / Heto: … Paano?" Then his take starts at "Simple lang 'to."
+- Frame 0 stays the **real finished table** with the SAMPLE headline while he says the "Akala mo" line (result on screen, belief in the voice).
+- Add **PAANO?** (big, center, ~1 s) on the word "Paano?", then cut to the start of the screen recording.
+- Shift every later overlay by the hook's length. Target total: **under 45 s**.
+
 ## Overlays
 
 | Time | On-screen text | Purpose |

@@ -1,7 +1,7 @@
 # B3 · EP6 cover letter, FB groups (Fri Dec 4, after EP6 airs at 7 PM PHT / 3 AM PST)
 
 **Post as:** Tito Ai PH page (Chrome FB is on the page).
-**Groups:** All about BPO (live for the page, soft line OK) · BPO Secret Files Community (page post B2 still pending; soft line OK, watch tone). Max 1 post per group per week: B1 already went to All about BPO on Dec 2, so posting B3 there makes 2 this week. Recommend BPO Secret Files only, or both if Jeff OKs.
+**Groups (Jeff, Dec 3: "Both BPO groups"):** All about BPO + BPO Secret Files Community, as the Tito Ai PH page. Exception to the 1-post-per-group-per-week rule for All about BPO this week.
 **Image:** `b3-ep6-cover-4x5.jpg` (EP6 frame 0, cropped to 1080×1296: finished letter, no subtitle, no chibi cut-off). Labeled "JOB POST (sample)" in the image.
 
 ## Post text

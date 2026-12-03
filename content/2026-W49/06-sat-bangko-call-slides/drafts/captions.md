@@ -6,13 +6,13 @@
 
 ## TikTok
 
-Tumawag ang "bangko" mo at hinihingi ang OTP? Ibaba mo muna. Scam call ang #2 sa listahan ng PNP ngayong 2026. 4 senyales, ang sasabihin mo, at ang prompt para i-check ang text sa AI. I-share sa magulang mo 👇
+Akala mo bangko mo ang tumawag at hinihingi ang OTP? Hindi pala. Ibaba mo muna. Scam call ang #2 sa listahan ng PNP ngayong 2026. 4 senyales, ang sasabihin mo, at ang prompt para i-check ang text sa AI. I-share sa magulang mo 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #ScamAlert #ScamCall
 
 ## Instagram
 
-Tumawag ang "bangko" mo? Ibaba mo muna.
+Akala mo bangko mo ang tumawag? Hindi pala. Ibaba mo muna.
 
 Sabi ng PNP (Nov 25): 354 scam call o vishing ang naitala mula Enero hanggang Oktubre 2026, ang #2 sa lahat ng scam.
 
@@ -28,7 +28,7 @@ Sabihin: "Tatawag na lang po ako sa official hotline." I-share mo sa magulang mo
 
 ## Facebook
 
-Tumawag ang "bangko" mo at may problema raw sa account mo? Ibaba mo muna.
+Akala mo bangko mo ang tumawag at may problema raw sa account mo? Hindi pala. Ibaba mo muna.
 
 Ayon sa PNP noong Nov 25, scam call o vishing ang #2 na scam ngayong 2026: 354 kaso mula Enero hanggang Oktubre. Tunog totoo sila, pero ang pakay nila ay ang OTP at PIN mo. Ang totoong bangko, hindi hihingi ng OTP.
 

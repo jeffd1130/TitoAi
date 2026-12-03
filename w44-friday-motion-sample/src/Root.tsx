@@ -14,6 +14,8 @@ import { ThuThirteenthReelComposition } from "./ThuThirteenthReel";
 import { FriGalitReelComposition } from "./FriGalitReel";
 import { BtsReelComposition } from "./BtsReel";
 import { MonEp4ReelComposition } from "./MonEp4Reel";
+import { WedEp5ReelComposition } from "./WedEp5Reel";
+import { FriEp6ReelComposition } from "./FriEp6Reel";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -34,6 +36,8 @@ export const RemotionRoot: React.FC = () => {
       <FriGalitReelComposition />
       <BtsReelComposition />
       <MonEp4ReelComposition />
+      <WedEp5ReelComposition />
+      <FriEp6ReelComposition />
     </>
   );
 };

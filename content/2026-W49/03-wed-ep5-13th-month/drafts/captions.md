@@ -1,5 +1,8 @@
 # EP5 captions: "13th Month? Huwag Muna Gastusin" (Claude), Wed Dec 2, 7 PM PHT
 
+## Dec 1 (evening)
+Rewrote all three captions to the real recording: free Claude, the real table (Utang ₱5,000 · Pang-Pasko ₱5,000 · Ipon ₱8,000) and the bonus Excel file. Hook line matches the new "Akala mo" voice hook.
+
 ## Dec 1
 Added one scam safety sentence (OTP + hotline 1326) to all three captions.
 
@@ -16,17 +19,21 @@ Added one scam safety sentence (OTP + hotline 1326) to all three captions.
 ---
 
 ## TikTok
-Sample na plano para sa ₱18,000 na 13th month (fictional), kasama ang ₱5,000 na utang sa credit card: utang muna, tapos ipon, tapos pang-Pasko. Isang prompt lang kasama si Claude, at may table na. Sample lang ito, hindi financial advice, at calculator pa rin ang final. Ingat din sa 13th month scam: walang totoong bangko o HR na hihingi ng OTP, at puwede kang tumawag sa 1326. 💡 Comment PROMPT para sa buong prompt 👇
+Akala mo kulang ang 13th month mo? Sample na ₱18,000 (fictional) na may ₱5,000 na utang sa credit card: bayad ang utang, ₱5,000 sa pang-Pasko, at may ₱8,000 pang ipon. Isang prompt lang sa libreng Claude, may table at Excel file pa. Sample lang ito, hindi financial advice; ingat din sa 13th month scam, walang totoong bangko o HR na hihingi ng OTP (1326 kung kahina-hinala). 💡 Comment PROMPT para sa buong prompt 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #13thMonthPay #IponTips
 
 ## Instagram
-Sample na plano para sa ₱18,000 na 13th month (fictional): paano i-budget ang 13th month pay kung may ₱5,000 na utang sa credit card? Utang muna, ipon, tapos pang-Pasko, sa isang table kasama si Claude. Sample lang ito, hindi financial advice, at calculator pa rin ang final. Ingat din sa 13th month scam: walang totoong bangko o HR na hihingi ng OTP, at puwede kang tumawag sa 1326. 💡 Comment PROMPT para sa prompt 👇
+Akala mo kulang ang 13th month mo? Hindi pala, kulang lang sa plano.
+
+Sample na ₱18,000 (fictional) na may ₱5,000 na utang sa credit card: Utang ₱5,000, Pang-Pasko ₱5,000, Ipon ₱8,000. Isang prompt sa libreng Claude, may table at Excel file pa. Sample lang ito, hindi financial advice, at calculator pa rin ang final. Ingat din sa 13th month scam: walang totoong bangko o HR na hihingi ng OTP (1326 kung kahina-hinala). 💡 Comment PROMPT para sa prompt 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #13thMonthPay #BudgetTips
 
 ## Facebook
-Sample na plano para sa ₱18,000 na 13th month (fictional), kasama ang ₱5,000 na utang sa credit card: utang muna, tapos ipon, tapos pang-Pasko. Ipinakita sa isang table kasama si Claude. Sample lang po ito, hindi financial advice, at calculator pa rin ang final. Ingat din sa 13th month scam: walang totoong bangko o HR na hihingi ng OTP, at puwede kang tumawag sa 1326. 💡 Comment PROMPT para sa prompt 👇
+Akala mo kulang ang 13th month mo? Hindi pala, kulang lang sa plano.
+
+Sample na ₱18,000 (fictional) na may ₱5,000 na utang sa credit card: bayad ang utang, ₱5,000 sa Noche Buena at regalo, at may ₱8,000 pang ipon. Isang prompt lang po sa libreng Claude, may table at Excel file pa. Sample lang po ito, hindi financial advice; ingat din sa 13th month scam, walang totoong bangko o HR na hihingi ng OTP (1326 kung kahina-hinala). 💡 Comment PROMPT para sa prompt 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #13thMonthPay #OFWFamily
 

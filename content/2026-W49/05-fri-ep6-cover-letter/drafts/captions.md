@@ -14,18 +14,25 @@
 
 ---
 
+
+## Checked Dec 2 (final edit v1)
+- Free account confirmed: the Gemini recording shows the Upgrade button, so "libre" stays.
+- Under a minute confirmed: the full run is 25 s (sent at 0:08, letter done by 0:13).
+- Gemini's letter is about 140 words, so the on-screen headline is "COVER LETTER, TAPOS NA" (no word count). "150 words lang" stays only as the instruction in the prompt.
+- Tags removed below. TikTok now opens with the hook line.
+
 ## TikTok
-Cover letter para sa call center, tapos sa isang minuto [confirm vs recording + Jeff's opening word], libre [keep only if recording is a free account]. 🎯 Kopyahin ang job post, i-paste kay Gemini, isulat ang totoong experience mo (kahit cashier o service crew), at sabihing simple English, hindi OA, 150 words lang [confirm vs recording]. Tingnan kung tugma sa hinahanap ng employer, at ayusin ang pangalan at detalye bago i-send. Comment PROMPT para sa buong prompt 👇
+Akala mo kulang ka sa experience kaya walang tumatawag? Cover letter para sa call center, tapos sa isang minuto, libre. 🎯 Kopyahin ang job post, i-paste kay Gemini, isulat ang totoong experience mo (kahit cashier o service crew), at sabihing simple English, hindi OA, 150 words lang. Tingnan kung tugma sa hinahanap ng employer, at ayusin ang pangalan at detalye bago i-send. Comment PROMPT para sa buong prompt 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #BPOLife #TrabahoPH
 
 ## Instagram
-Paano gumawa ng cover letter para sa call center gamit ang AI? I-paste ang job post sa Gemini, ilagay ang totoong experience mo, at sabihing simple English, hindi OA, 150 words lang [confirm vs recording]. Libre [keep only if recording is a free account], at tapos sa isang minuto [confirm vs recording + Jeff's opening word]. 🎯 Ikaw pa rin ang mag-check at mag-ayos ng pangalan at detalye bago i-send. Comment PROMPT 👇
+Paano gumawa ng cover letter para sa call center gamit ang AI? I-paste ang job post sa Gemini, ilagay ang totoong experience mo, at sabihing simple English, hindi OA, 150 words lang. Libre, at tapos sa isang minuto. 🎯 Ikaw pa rin ang mag-check at mag-ayos ng pangalan at detalye bago i-send. Comment PROMPT 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #BPOLife #HiringPH
 
 ## Facebook
-Sampung call center na ang inapplyan mo, pero wala pa ring tumatawag? Subukan mo muna ito: i-paste ang job post sa Gemini, ilagay ang totoong experience mo (kahit cashier o service crew), at sabihing simple English, hindi OA, 150 words lang [confirm vs recording]. Libre [keep only if recording is a free account] at isang minuto lang [confirm vs recording + Jeff's opening word]. 🎯 Ayusin ang pangalan at detalye bago i-send. Comment PROMPT para sa buong prompt 👇
+Sampung call center na ang inapplyan mo, pero wala pa ring tumatawag? Subukan mo muna ito: i-paste ang job post sa Gemini, ilagay ang totoong experience mo (kahit cashier o service crew), at sabihing simple English, hindi OA, 150 words lang. Libre at isang minuto lang. 🎯 Ayusin ang pangalan at detalye bago i-send. Comment PROMPT para sa buong prompt 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #BPOLife #TrabahoPH
 

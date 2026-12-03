@@ -5,13 +5,13 @@
 
 ## TikTok
 
-Regalo list sa ₱3,000 lang, gamit ang AI. I-type kung sino ang bibigyan, at hahatiin niya ang budget kada tao. Nasa slide 3 ang prompt, at nasa slide 6 ang scam red flags. I-save para sa Pasko 👇
+Akala mo kulang ang ₱3,000 sa regalo? Hindi pala, kulang lang sa listahan. I-type kung sino ang bibigyan, at hahatiin niya ang budget kada tao. Nasa slide 3 ang prompt, at nasa slide 6 ang scam red flags. I-save para sa Pasko 👇
 
 #TitoAIPH #MgaPamangkin #AIParaSaAtin #PaskoPH #IponTips
 
 ## Instagram
 
-Regalo list sa ₱3,000 lang. (Sample na budget.)
+Akala mo kulang ang ₱3,000 sa regalo? Hindi pala, kulang lang sa listahan. (Sample na budget.)
 
 Kapag walang listahan, ubos agad ang 13th month. Ipa-plano mo sa AI:
 1. Ilista kung sino ang bibigyan mo
@@ -24,7 +24,7 @@ Tipid tip: group gift para sa kaopisina, at mamili nang maaga. Ingat din: walang
 
 ## Facebook
 
-Regalo list sa ₱3,000 lang, para hindi maubos ang 13th month.
+Akala mo kulang ang ₱3,000 sa regalo? Hindi pala, kulang lang sa listahan.
 
 Ito ang prompt: "May ₱3,000 akong budget sa regalo. Ito ang listahan ng bibigyan ko: [relasyon at edad]. Hatiin mo ang budget kada tao, magbigay ng 2 regalong idea na pasok sa presyo, at i-total sa table. Huwag lalampas sa ₱3,000." Ikaw pa rin ang mag-check ng presyo bago bumili. (Sample na budget.) Ingat din sa 13th month scam: huwag ibigay ang OTP, at tumawag sa 1326 kung kahina-hinala.
 
