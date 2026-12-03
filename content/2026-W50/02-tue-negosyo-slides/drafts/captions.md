@@ -44,3 +44,9 @@ Ano ang negosyo mo? Sabihin mo sa comment, gagawan kita ng sample prompt para sa
 ## PACK DM reply (Jeff sends)
 
 Same PACK reply as the W50 Mon post (prompt pack link).
+
+## Sound test (Jeff, Dec 3)
+- TikTok version has a Commercial Music Library sound: "PRODUCTIVE DAY" (Nozferatu). Silent version deleted (restorable 30 days in Activity center).
+- Control: W50 Mon "Libre pa ba" (TikTok, silent, Mon Dec 7 8 PM).
+- Compare at 24 h: TikTok views, average watch time, % viewed all slides. Note the time-slot difference (Tue 12:30 PM holiday vs Mon 8 PM) when reading the result.
+- IG/FB: no sound (Meta Business Suite can't add music to scheduled carousels).
