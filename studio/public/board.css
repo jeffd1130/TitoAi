@@ -240,3 +240,8 @@ a.thumb.vid { text-decoration: none; color: inherit; }
 .ins-kpis ul { padding-left: 18px; }
 
 .kpi-when { font-size: 10.5px; color: #8A8A8A; white-space: nowrap; }
+
+.cal-lks { display: inline-flex; gap: 3px; margin-left: 4px; vertical-align: middle; }
+.cal-lk { font-size: 10px; font-weight: 700; padding: 0 4px; border-radius: 3px; background: #0A0F1E; color: #fff; text-decoration: none; line-height: 15px; }
+.cal-lk:hover { background: #F59E0B; color: #0A0F1E; }
+.cal-lk.off { background: #9aa3ad; }

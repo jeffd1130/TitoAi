@@ -507,6 +507,26 @@ function listSchedule() {
         date: mi >= 0 ? `${year}-${String(mi + 1).padStart(2, '0')}-${String(m[2]).padStart(2, '0')}` : null});
     }
   }
+  // Calendar: attach where each post went live (platform links from posts-state.json), matched by Studio post.
+  const studio = loadJSON(path.join(__dirname, 'posts.json'), []);
+  const words = (t) => new Set(String(t || '').toLowerCase().replace(/[^a-z0-9ñ ]/g, ' ').split(/\s+/).filter((w) => w.length > 2));
+  for (const e of out) {
+    const cands = studio.filter((sp) => {
+      if (sp.slot) return sp.slot.slice(0, 10) === e.date;
+      const m = String(sp.series || '').match(/^(W\d+)\s*·\s*(\w{3})/i);
+      return m && m[1].toUpperCase() === e.week && m[2].toUpperCase() === e.day;
+    });
+    if (!cands.length) continue;
+    const ew = words(e.title);
+    const score = (sp) => [...words(sp.title)].filter((w) => ew.has(w)).length;
+    const best = cands.length === 1 ? cands[0] : cands.sort((a, b) => score(b) - score(a))[0];
+    if (cands.length > 1 && !score(best)) continue;
+    const st = (typeof postState !== 'undefined' && postState[best.id]) || {};
+    e.postId = best.id;
+    e.posted = Object.fromEntries(Object.entries(st.posted || {}).filter(([k]) => k !== 'seed')
+      .map(([k, v]) => [k, {at: v.at || null, link: v.link ? (/^https?:/.test(v.link) ? v.link : 'https://' + v.link) : ''}]));
+    if (Object.keys(e.posted).length) e.status = 'posted';
+  }
   return out;
 }
 

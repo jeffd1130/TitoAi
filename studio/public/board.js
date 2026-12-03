@@ -248,6 +248,22 @@
   }
 
   // ---------- calendar ----------
+  const PLAT = [['tiktok', 'TT', 'TikTok'], ['instagram', 'IG', 'Instagram'], ['facebook', 'FB', 'Facebook']];
+  function calLinks(p) {
+    const ps = p.posted || {};
+    const items = PLAT.filter(([k]) => ps[k]).map(([k, s, n]) => ps[k].link
+      ? `<a class="cal-lk" href="${esc(ps[k].link)}" target="_blank" rel="noopener" title="Open on ${n}">${s}</a>`
+      : `<span class="cal-lk off" title="Posted on ${n} (no link saved)">${s}</span>`);
+    return items.length ? `<span class="cal-lks">${items.join('')}</span>` : '';
+  }
+  function postedBlock(p) {
+    const ps = p.posted || {};
+    const rows = PLAT.filter(([k]) => ps[k]).map(([k, , n]) => {
+      const at = ps[k].at ? new Date(ps[k].at).toLocaleString('en', {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'}) : '';
+      return `<li><b>${n}</b> ${at ? '· ' + esc(at) : ''} ${ps[k].link ? `· <a href="${esc(ps[k].link)}" target="_blank" rel="noopener">Open post</a>` : '· <span class="fg-muted">no link saved</span>'}</li>`;
+    });
+    return rows.length ? `<div class="fg-ph mt">Posted</div><ul class="ins-ol">${rows.join('')}</ul>` : '';
+  }
   async function loadSchedule() { B.schedule = await api('/api/schedule'); renderCal(); renderUpdates(); }
   function renderCal() {
     const now = new Date();
@@ -264,7 +280,7 @@
       const items = B.schedule.filter((p) => p.date === k);
       html += `<div class="cal-day ${d.getMonth() !== m ? 'out' : ''} ${k === today ? 'today' : ''}"><span class="dn">${d.getDate()}</span>
         ${items.map((p) => `<div class="cal-post st-${esc(p.status || 'planned')} ${B.selected === 'post:' + p.week + p.day ? 'sel' : ''}" data-cal-post="${esc(p.week + '|' + p.day + '|' + p.date)}" title="${esc(p.title)}">
-          <b>${esc(p.week)} ${esc(p.day)}</b> ${esc(p.title)}</div>`).join('')}</div>`;
+          <b>${esc(p.week)} ${esc(p.day)}</b> ${esc(p.title)}${calLinks(p)}</div>`).join('')}</div>`;
     }
     $('#calGrid').innerHTML = html;
   }
@@ -295,6 +311,7 @@
       if (p) html = `<div class="fg-ph">${esc(p.week)} ${esc(p.day)} · ${esc(p.date)}</div><h4 class="ins-title">${esc(p.title)}</h4>
         <span class="pill st-${esc(p.status)}">${esc(p.status)}</span><p class="fg-muted">${esc(p.tag || '')}</p><p class="ins-note">${esc(p.note || '')}</p>
         ${p.url ? `<a class="fg-btn" href="${/^https?:/.test(p.url) ? esc(p.url) : PAGES + esc(p.url)}" target="_blank">Open link</a>` : ''}
+        ${postedBlock(p)}
         <button class="fg-btn primary mt" data-ask-cos="${esc(`Let's work on ${p.week} ${p.day} (${p.date}): "${p.title}". What's the status and what's next?`)}">Ask Tito AI</button>`;
     } else if (kind === 'note') {
       html = '<div class="fg-ph">Sticky note</div><div class="note-colors">' + ['yellow', 'pink', 'green', 'blue', 'purple'].map((c) => `<button class="sw n-${c}" data-note-color="${c}"></button>`).join('') +
