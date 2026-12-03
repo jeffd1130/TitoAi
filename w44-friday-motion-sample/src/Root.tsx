@@ -4,6 +4,7 @@ import { OriginChibiGeminiPart1 } from "./OriginChibiGeminiPart1";
 import { W34FriBonus } from "./W34FriBonus";
 import { OriginChibiGeminiParts } from "./OriginChibiGemini";
 import { TitoCarousel } from "./TitoCarousel";
+import { WedSeminarDiaryComposition } from "./WedSeminarDiary";
 import { TakipOAyosComposition } from "./TakipOAyos";
 import { ClaudePlanReelComposition } from "./ClaudePlanReel";
 import { ClaudePlanReel2Composition } from "./ClaudePlanReel2";
@@ -38,6 +39,7 @@ export const RemotionRoot: React.FC = () => {
       <MonEp4ReelComposition />
       <WedEp5ReelComposition />
       <FriEp6ReelComposition />
+      <WedSeminarDiaryComposition />
     </>
   );
 };

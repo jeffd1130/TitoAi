@@ -413,5 +413,19 @@
     "captions": {
       "file": "content/2026-W50/04-thu-guro-remarks-slides/drafts/captions.md"
     }
+  },
+  {
+    "id": "w50-wed-seminar-diary",
+    "title": "W50 Wed · Seminar Diary (reel, Jeff's voice)",
+    "series": "W50 · Wednesday 7:00 PM PHT · reel · proof",
+    "slot": "2026-12-09T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w50-wed-seminar-diary/seminar-diary-v1.mp4"
+    ],
+    "cover": "docs/media/w50-wed-seminar-diary/seminar-diary-cover.jpg",
+    "captions": {
+      "file": "content/2026-W50/03-wed-seminar-diary/drafts/captions.md"
+    }
   }
 ]
