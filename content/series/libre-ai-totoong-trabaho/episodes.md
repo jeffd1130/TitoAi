@@ -110,5 +110,10 @@ Hashtags always include #TitoAIPH #MgaPamangkin #AIParaSaAtin. First caption lin
 
 ---
 
+## EP 7 — Christmas Party Plan sa 1 Prompt · free AI · Fri Dec 11
+Brief, prompt and script: `content/2026-W50/05-fri-ep7-christmas-party/`. CTA: comment PACK (December rule). Companion slides Sat Dec 12.
+
+---
+
 ## DM reply when someone comments PROMPT (Jeff sends)
 "Salamat, Pamangkin! 🙌 Heto ang libreng 10 AI prompts para sa trabaho: [Google Form link]. Pagkatapos mo i-fill, makukuha mo agad ang PDF. May tanong ka? Reply ka lang dito."
