@@ -8,8 +8,10 @@
       "kicker": "BAGO KA MAG-SUBSCRIBE",
       "headline": "Libre pa ba",
       "highlight": "o oras na mag-bayad?",
-      "chibi": "surprised",
-      "label": "ChatGPT · Gemini · Claude"
+      "chibi": "none",
+      "label": "Comment PACK = libreng prompt pack ▼",
+      "image": "mon50/proof-palatandaan.png",
+      "imageLabel": "Totoong ChatGPT (libre)"
     },
     {
       "bg": "cream",
@@ -57,8 +59,8 @@
       "bg": "navy",
       "headline": "Libre muna,",
       "highlight": "tapos matalino sa bayad",
-      "body": "Ito ang tuturo namin sa Google Meet class ng Tito AI.",
-      "cta": "Comment CLASS para sa detalye 👇",
+      "body": "May libreng prompt pack kami para sa trabaho mo.",
+      "cta": "Comment PACK 👇",
       "chibi": "wave"
     }
   ]
