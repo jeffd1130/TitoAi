@@ -1,0 +1,61 @@
+{
+  "title": "W50 Thu · Report Card Remarks sa 5 Minuto (slides)",
+  "series": "W50 · Thursday 7:00 AM PHT · guro · end of grading period",
+  "captions": "content/2026-W50/04-thu-guro-remarks-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "MA'AM, SIR",
+      "headline": "Report card remarks",
+      "highlight": "sa 5 minuto",
+      "body": "Isang prompt para sa buong klase, at walang pangalan ng bata na ilalagay sa AI.",
+      "chibi": "wave",
+      "label": "Comment PACK = libreng prompt pack ▼"
+    },
+    {
+      "bg": "cream",
+      "kicker": "STEP 1",
+      "headline": "Code, hindi pangalan",
+      "list": [
+        "Gamitin ang S1, S2, S3 imbes na pangalan",
+        "2 obserbasyon bawat bata: isang lakas, isang dapat ayusin",
+        "Isulat sa sarili mong salita, kahit maikli"
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "STEP 2 · I-COPY ITO",
+      "headline": "Ang prompt",
+      "prompt": "Gumawa ka ng report card remark para sa bawat estudyante sa listahan. 2 pangungusap, simple at positibong English. Banggitin ang isang lakas at isang dapat pang i-improve. Huwag magdagdag ng detalye na wala sa listahan. Listahan: S1 – [obserbasyon], S2 – [obserbasyon], S3 – [obserbasyon]",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Obserbasyon mo",
+      "highlight": "ang nagpapaganda",
+      "body": "Kapag generic ang isinulat mo, generic din ang remark. Isang totoong detalye bawat bata, at parang ikaw mismo ang sumulat.",
+      "chibi": "surprised"
+    },
+    {
+      "bg": "cream",
+      "kicker": "BAGO I-PRINT",
+      "headline": "I-check muna",
+      "list": [
+        "Palitan ang S1, S2 ng pangalan sa sarili mong file",
+        "Basahin isa-isa: tugma ba sa bata?",
+        "Iwasan ang magkakaparehong remark"
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save mo",
+      "highlight": "para sa card day",
+      "body": "Libre sa ChatGPT, Gemini o Claude. Ikaw pa rin ang guro, AI lang ang katulong.",
+      "cta": "Comment PACK para sa libreng prompt pack 👇",
+      "chibi": "teach"
+    }
+  ]
+}
