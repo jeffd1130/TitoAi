@@ -130,7 +130,8 @@
 .cal-day.out { background: #FCFCFC; } .cal-day.out .dn { color: #C4C4C4; }
 .cal-day .dn { font-weight: 600; font-size: 12px; color: #444; }
 .cal-day.today .dn { background: #F24E1E; color: #fff; border-radius: 999px; padding: 0 7px; align-self: flex-start; }
-.cal-post { font-size: 12px; line-height: 1.3; padding: 4px 6px; border-radius: 4px; cursor: pointer; border-left: 3px solid; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+.cal-post { font-size: 12px; line-height: 1.3; padding: 4px 6px; border-radius: 4px; cursor: pointer; border-left: 3px solid; overflow: hidden; }
+.cal-tt { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .cal-post b { font-weight: 700; }
 .cal-post.sel { outline: 2px solid var(--fg-blue); }
 .st-posted { background: #DCFCE7; border-color: #16A34A; } .cal-legend .st-posted { background: #16A34A; }
@@ -241,7 +242,7 @@ a.thumb.vid { text-decoration: none; color: inherit; }
 
 .kpi-when { font-size: 10.5px; color: #8A8A8A; white-space: nowrap; }
 
-.cal-lks { display: inline-flex; gap: 3px; margin-left: 4px; vertical-align: middle; }
-.cal-lk { font-size: 10px; font-weight: 700; padding: 0 4px; border-radius: 3px; background: #0A0F1E; color: #fff; text-decoration: none; line-height: 15px; }
+.cal-lks { display: flex; gap: 4px; margin-top: 4px; }
+.cal-lk { font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 3px; background: #0A0F1E; color: #fff; text-decoration: none; line-height: 15px; }
 .cal-lk:hover { background: #F59E0B; color: #0A0F1E; }
 .cal-lk.off { background: #9aa3ad; }

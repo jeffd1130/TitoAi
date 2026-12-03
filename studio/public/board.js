@@ -280,7 +280,7 @@
       const items = B.schedule.filter((p) => p.date === k);
       html += `<div class="cal-day ${d.getMonth() !== m ? 'out' : ''} ${k === today ? 'today' : ''}"><span class="dn">${d.getDate()}</span>
         ${items.map((p) => `<div class="cal-post st-${esc(p.status || 'planned')} ${B.selected === 'post:' + p.week + p.day ? 'sel' : ''}" data-cal-post="${esc(p.week + '|' + p.day + '|' + p.date)}" title="${esc(p.title)}">
-          <b>${esc(p.week)} ${esc(p.day)}</b> ${esc(p.title)}${calLinks(p)}</div>`).join('')}</div>`;
+          <span class="cal-tt"><b>${esc(p.week)} ${esc(p.day)}</b> ${esc(p.title)}</span>${calLinks(p)}</div>`).join('')}</div>`;
     }
     $('#calGrid').innerHTML = html;
   }
