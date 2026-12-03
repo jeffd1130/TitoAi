@@ -429,6 +429,25 @@
     }
   },
   {
+    "id": "w50-sat-party-games-slides",
+    "title": "W50 Sat · 4 Party Games + Host Lines (slides)",
+    "series": "W50 · Saturday 7:00 AM PHT · slides · companion to EP7",
+    "slot": "2026-12-12T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-1.png",
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-2.png",
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-3.png",
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-4.png",
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-5.png",
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W50/06-sat-party-games-slides/drafts/captions.md"
+    }
+  },
+  {
     "id": "w50-wed-seminar-diary",
     "title": "W50 Wed · Seminar Diary (reel, Jeff's voice)",
     "series": "W50 · Wednesday 7:00 PM PHT · reel · proof",

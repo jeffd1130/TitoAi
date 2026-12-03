@@ -1,0 +1,63 @@
+{
+  "title": "W50 Sat · 4 Party Games + Host Lines (slides)",
+  "series": "W50 · Saturday 7:00 AM PHT · companion to EP7",
+  "captions": "content/2026-W50/06-sat-party-games-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "CHRISTMAS PARTY NG OPISINA",
+      "headline": "4 na games",
+      "highlight": "+ linya ng host",
+      "body": "Galing sa isang prompt sa libreng Gemini. Kaya sa maliit na conference room.",
+      "image": "sat/ep7-games-p.png",
+      "imageLabel": "Totoong Gemini (libre)",
+      "chibi": "none",
+      "label": "Comment PACK = libreng prompt pack ▼"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG 4 NA GAMES",
+      "headline": "Walang nakakahiya",
+      "list": [
+        "Pinoy Henyo, office edition: Noche Buena, Payslip, Traffic sa EDSA",
+        "Pass the Gift: kuwento na may LEFT at RIGHT",
+        "Name That Tune: 5 segundo ng OPM o Christmas song",
+        "One-Handed Cup Tower: 15 paper cups, isang kamay lang"
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "LINYA NG HOST",
+      "headline": "May opening pa",
+      "body": "\"Salamat at nakapunta kayong lahat today, walang nag-SL at walang na-late sa traffic!\"",
+      "image": "sat/ep7-host-p.png",
+      "imageLabel": "Totoong Gemini (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "\"Hindi nakakahiya\"",
+      "highlight": "isama sa prompt",
+      "body": "Kapag hindi mo sinabi, baka sayawan o pa-games na nakakahiya ang ibigay. Kasali dapat pati ang mahiyain at ang boss.",
+      "chibi": "surprised"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO",
+      "headline": "Ang prompt",
+      "prompt": "Gumawa ka ng plano para sa Christmas party ng opisina namin. 20 kami, 3 oras, at ₱5,000 ang budget para sa games at prizes (hindi kasama ang pagkain). Ibigay mo: (1) program na may oras bawat part, (2) 4 na games na hindi nakakahiya at kaya sa maliit na conference room, (3) maikling script ng host para sa opening at closing. Taglish, simple lang.",
+      "label": "Palitan ang bilang, oras at budget ng sa inyo",
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save mo",
+      "highlight": "para sa party",
+      "body": "I-check ang budget at ilagay ang pangalan n'yo bago i-share. Libre sa Gemini, ChatGPT o Claude.",
+      "cta": "Comment PACK para sa libreng prompt pack 👇",
+      "chibi": "teach"
+    }
+  ]
+}
