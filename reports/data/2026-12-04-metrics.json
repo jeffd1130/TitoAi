@@ -661,12 +661,13 @@
  "insights": {
   "headline": "Views keep climbing (TikTok 2.9K in 7 days, +245%), but followers are still flat: TikTok 1,008 (-1 this week), all platforms 1,133 (0 since Nov 18).",
   "working": [
+   "Posting more grew reach without diluting it: since we doubled to ~7 posts/week on Nov 23, TikTok views per post rose from ~140 to ~240 (11 posts) and weekly TikTok views went from ~400 to 2.9K.",
    "Save-this slides win on TikTok: Guro quiz 556, Legit Check 401 (up from 139 in 2 days), PhilHealth 393. Videos sit at 93–178.",
    "Facebook carries the reels: 13th Month 313, EP2 229, EP5 211 in its first 14 h. FB views/day went from ~20 to 60–320 after Nov 23.",
    "96% of viewers are new people (TikTok For You, FB non-followers), so the algorithm is pushing us to strangers."
   ],
   "problems": [
-   "Viewers don't become followers: TikTok profile views 2 last week (down from 6); TikTok net −3, IG +1, FB +3 since Nov 18.",
+   "More posts haven't brought followers yet: 11 posts since Nov 23, all platforms still 1,133. Reach is solved for now; conversion is the gap.",
    "Short watch: reels average 3–7 s on Meta. Most people leave before the CTA.",
    "Instagram is weak: EP5 reached 9 accounts, most IG posts reach 9–36.",
    "Comments are only our seeds; no PACK or PROMPT requests yet, 0 leads, 0 sign-ups recorded."
@@ -676,7 +677,8 @@
    "Make more slides.",
    "Keep 1 reel a week for Facebook.",
    "Put the reason to follow (the free pack) in the first 3 seconds and on the last slide.",
-   "Re-check yesterday's changes on Friday."
+   "Keep ~7 posts/week but tilt the mix to slides (slides avg ~380 TikTok views vs ~160 for videos): 4 slides + 2–3 reels.",
+   "Judge December by pack sign-ups, not views: if sign-ups are still 0 by Dec 11, fix the CTA and offer before adding more posts."
   ]
  },
  "new_followers": {
