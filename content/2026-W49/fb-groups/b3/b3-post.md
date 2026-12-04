@@ -27,3 +27,5 @@ Prompt is the exact text Jeff typed in the EP6 Gemini recording (raw/ep6-screen.
 ## Replies
 - "Pa-share" / "Paano?" → point to the first comment + "Marami pa kaming ganito sa IG/TikTok @tito.aiph 🙌".
 - Reply within the first hour. No bit.ly link unless someone asks for the full pack.
+
+- Fri Dec 4, ~7:40 AM PHT: composer checked in All about BPO and BPO Secret Files; both already post as **Tito Ai PH** (page). B2 still pending admin approval in BPO Secret Files.
