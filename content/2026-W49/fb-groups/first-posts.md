@@ -89,3 +89,4 @@ Next: when AI Buddies / ChatGPT PH approve, post #2 and #6. Reply to comments on
 | AI Buddies PH | Yes, answers submitted, pending | #2 after approval | none |
 | ChatGPT PH | **Group doesn't allow Pages** | — | Profile request kept |
 - Dec 3, 12:45 AM: AI Buddies approved the page; #2 posted as the page, **live**. OSA still gives the page no composer (profile post stays).
+- Fri Dec 4, ~7:45 AM PHT: OSA rechecked as the page: still no post composer (the group only lets profiles post). #5 stays as the profile post.
