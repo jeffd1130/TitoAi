@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-09",
   "handle": "@tito.aiph",
   "base": "https://jeffd1130.github.io/TitoAi/",
   "weeks": [
@@ -1286,116 +1286,81 @@
         },
         {
           "day": "SUN",
-          "title": "★ Pamaskong handa sa ₱1,500: menu + grocery list (+2 options)",
-          "tag": "🖼 Slides · option ★ · 7 AM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Pamaskong handa sa ₱1,500: menu + grocery list · 2) 🖼 Slides: Simbang Gabi plan, 9 gabi nang hindi puyat · 3) 🖼 Slides: Prompt Pack preview, 5 prompts. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "Pamaskong handa sa ₱1,500: grocery list (slides)",
+          "tag": "Carousel 5 slides · budget · 7 AM",
+          "note": "Prompt-only slides (no AI output shown). Folder: content/2026-W50/07-sun-grocery-slides/. Draft in Studio, waiting on Jeff. CTA: PACK.",
           "date": "Dec 13",
-          "status": "planned",
+          "status": "draft",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Pamaskong handa sa ₱1,500: menu + grocery list",
-            "Simbang Gabi plan, 9 gabi nang hindi puyat",
-            "Prompt Pack preview, 5 prompts"
-          ]
+          "boost": null
         }
       ]
     },
     {
       "id": "W51",
       "range": "Dec 14–20",
-      "theme": "December: free prompt pack · comment PACK · topic options (pick 1 per day)",
+      "theme": "December: free prompt pack · comment PACK",
       "boost": null,
       "posts": [
         {
           "day": "MON",
-          "title": "★ May link para sa 13th month mo? Hinay muna (payroll scam) (+2 options)",
-          "tag": "🎬 Reel · option ★ · 7–8 PM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: May link para sa 13th month mo? Hinay muna (payroll scam) · 2) 🎬 Reel: Noche Buena menu sa ₱2,000 para sa 6 · 3) 🎬 Reel: Year-end self review sa 10 minuto (B). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "13th month sa link? Scam (reel)",
+          "tag": "Reel 39 s · Legit Check Lunes · 8 PM",
+          "note": "Gemini free recording + Finn AI voice. docs/media/w51-mon-payroll-reel/. Approved Dec 9. Scheduled by Jeff Dec 9 (TikTok, IG, FB).",
           "date": "Dec 14",
-          "status": "planned",
+          "status": "ready",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ May link para sa 13th month mo? Hinay muna (payroll scam)",
-            "Noche Buena menu sa ₱2,000 para sa 6",
-            "Year-end self review sa 10 minuto (B)"
-          ]
+          "boost": null
         },
         {
           "day": "TUE",
-          "title": "★ 5 red flags + CICC hotline 1326 (+2 options)",
-          "tag": "🖼 Slides · option ★ · 7 AM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: 5 red flags + CICC hotline 1326 · 2) 🖼 Slides: Noche Buena grocery list + budget · 3) 🖼 Slides: 3 prompts para sa year-end accomplishments. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "5 senyales na scam ang 13th month message (slides)",
+          "tag": "Carousel 6 slides · scam · 7 AM",
+          "note": "content/2026-W51/02-tue-payroll-scam-slides/. Approved Dec 9. Scheduled by Jeff Dec 9 (TikTok, IG, FB).",
           "date": "Dec 15",
-          "status": "planned",
+          "status": "ready",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ 5 red flags + CICC hotline 1326",
-            "Noche Buena grocery list + budget",
-            "3 prompts para sa year-end accomplishments"
-          ]
+          "boost": null
         },
         {
           "day": "WED",
-          "title": "★ Simbang Gabi + night shift: BPO sleep plan (+2 options)",
-          "tag": "🎬 Reel · option ★ · 7–8 PM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: Simbang Gabi + night shift: BPO sleep plan · 2) 🎬 Reel: OFW sa Pasko: video message script (B) · 3) 🎬 Reel: Christmas rush reply templates para sa seller. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "Buong linggong DLL, isang prompt (reel)",
+          "tag": "Reel 46 s · Guro Miyerkules · 7 PM",
+          "note": "Gemini free recording (real MATATAG standards) + Finn AI voice. docs/media/w51-wed-dll-reel/. Approved Dec 9. Scheduled by Jeff Dec 9 (TikTok, IG, FB).",
           "date": "Dec 16",
-          "status": "planned",
+          "status": "ready",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Simbang Gabi + night shift: BPO sleep plan",
-            "OFW sa Pasko: video message script (B)",
-            "Christmas rush reply templates para sa seller"
-          ]
+          "boost": null
         },
         {
           "day": "THU",
-          "title": "★ Companion slides ng Wed reel (+2 options)",
-          "tag": "🖼 Slides · option ★ · 7 AM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Companion slides ng Wed reel · 2) 🖼 Slides: Thank-you message sa kliyente bago mag-Pasko (B/A) · 3) 🖼 Slides: Guro: Christmas break reading plan. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "DLL sa 1 minuto (slides)",
+          "tag": "Carousel 6 slides · guro · 7 AM",
+          "note": "content/2026-W51/04-thu-dll-slides/. Approved Dec 9. Scheduled by Jeff Dec 9 (TikTok, IG, FB).",
           "date": "Dec 17",
-          "status": "planned",
+          "status": "ready",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Companion slides ng Wed reel",
-            "Thank-you message sa kliyente bago mag-Pasko (B/A)",
-            "Guro: Christmas break reading plan"
-          ]
+          "boost": null
         },
         {
           "day": "FRI",
-          "title": "★ EP8: Christmas message ng boss sa staff (A) (+2 options)",
-          "tag": "🎬 Reel · option ★ · 7–8 PM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: EP8: Christmas message ng boss sa staff (A) · 2) 🎬 Reel: EP8: Card message sa regalo na hindi corny · 3) 🎬 Reel: Christmas break ng anak: schedule na walang away (B). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "Claude sa Tagalog EP1: sagot sa customer (reel)",
+          "tag": "Reel 34 s · Claude sa Tagalog · 7 PM",
+          "note": "Claude app recording + Finn AI voice. docs/media/w51-fri-claude-reel/. Approved Dec 9. Scheduled by Jeff Dec 9 (TikTok, IG, FB).",
           "date": "Dec 18",
-          "status": "planned",
+          "status": "ready",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ EP8: Christmas message ng boss sa staff (A)",
-            "EP8: Card message sa regalo na hindi corny",
-            "Christmas break ng anak: schedule na walang away (B)"
-          ]
+          "boost": null
         },
         {
           "day": "SAT",
-          "title": "★ Companion slides ng EP8 (+2 options)",
-          "tag": "🖼 Slides · option ★ · 7 AM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Companion slides ng EP8 · 2) 🖼 Slides: Out-of-office reply bago mag-leave (B) · 3) 🖼 Slides: 10 card messages (fictional samples). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "Sagot sa customer: prompt #8 mula sa libreng pack (slides)",
+          "tag": "Carousel 5 slides · sign-ups · 7 AM",
+          "note": "content/2026-W51/07-sat-signup-slides/. Approved Dec 9. Scheduled by Jeff Dec 9 (TikTok, IG, FB).",
           "date": "Dec 19",
-          "status": "planned",
+          "status": "ready",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Companion slides ng EP8",
-            "Out-of-office reply bago mag-leave (B)",
-            "10 card messages (fictional samples)"
-          ]
+          "boost": null
         },
         {
           "day": "SUN",
