@@ -15,86 +15,82 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
 <style>
-/* Layout: one phone column. "Tonight" card with countdown and copyable captions, then the line-up, then posted links. */
+/* Phone hub (Dec 11, 2026): one column. Message Claude, then a calendar that holds posting plans, approvals and updates.
+   The laptop board's Updates panel, Flow clip inbox, approvals panel and workflow diagram are left out on purpose. */
 :root {
   --bg: #FBF8F1; --surface: #FFFFFF; --ink: #0A0F1E; --muted: #5B6275; --line: #E6E1D6;
   --gold: #B97706; --gold-soft: #FDF0D3; --teal: #0D9488; --teal-soft: #DDF3F0; --coral: #C2462B; --coral-soft: #FBE4DD;
-  --hero: #0A0F1E; --hero-ink: #F7F3EA; --marigold: #F59E0B;
+  --plum: #6D4AA8; --plum-soft: #EEE7F8; --hero: #0A0F1E; --hero-ink: #F7F3EA; --marigold: #F59E0B;
   --display: "Bebas Neue", "Oswald", Impact, sans-serif; --body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+@media (prefers-color-scheme: dark) { :root {
   --bg: #0A0F1E; --surface: #121A2E; --ink: #F2EEE4; --muted: #9AA3B8; --line: #22304D;
   --gold: #FBBF24; --gold-soft: #3A2C0B; --teal: #2DD4BF; --teal-soft: #0E2F2D; --coral: #F08A70; --coral-soft: #3A1D16;
-  --hero: #05080F; --hero-ink: #F7F3EA; color-scheme: dark } }
-:root[data-theme="dark"] {
-  --bg: #0A0F1E; --surface: #121A2E; --ink: #F2EEE4; --muted: #9AA3B8; --line: #22304D;
-  --gold: #FBBF24; --gold-soft: #3A2C0B; --teal: #2DD4BF; --teal-soft: #0E2F2D; --coral: #F08A70; --coral-soft: #3A1D16;
-  --hero: #05080F; --hero-ink: #F7F3EA; color-scheme: dark }
+  --plum: #B79BEA; --plum-soft: #2A2142; --hero: #05080F; color-scheme: dark } }
 body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.5; }
-.col { max-width: 520px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 16px 40px; display: grid; gap: 22px; }
+.col { max-width: 520px; margin: 0 auto; padding-left: max(14px, env(safe-area-inset-left, 0px)); padding-right: max(14px, env(safe-area-inset-right, 0px)); padding-block: 14px 40px; display: grid; gap: 20px; }
 .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
 .brand { font-family: var(--display); font-size: 30px; letter-spacing: .04em; line-height: 1; }
 .brand span { color: var(--marigold); }
 .stamp { font-size: 12px; color: var(--muted); text-align: right; }
-h2 { font-family: var(--display); font-weight: 400; font-size: 26px; letter-spacing: .03em; margin: 0 0 8px; }
-.label { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
-.hero { background: var(--hero); color: var(--hero-ink); border-radius: 18px; padding: 18px; display: grid; gap: 14px; }
-.hero .label { color: var(--marigold); }
-.hero h1 { font-family: var(--display); font-weight: 400; font-size: 34px; line-height: 1.02; margin: 4px 0 0; text-wrap: balance; }
-.hero .when { font-size: 15px; opacity: .85; }
-.count { font-family: var(--display); font-size: 44px; line-height: 1; color: var(--marigold); font-variant-numeric: tabular-nums; }
-.count small { font-family: var(--body); font-size: 13px; color: var(--hero-ink); opacity: .7; display: block; margin-top: 4px; }
-.hero .media { display: grid; grid-template-columns: 96px 1fr; gap: 14px; align-items: center; }
-.hero img { width: 96px; max-width: 100%; border-radius: 10px; aspect-ratio: 9 / 16; object-fit: cover; }
-.hero img.slide { aspect-ratio: 4 / 5; }
-.hero a { color: var(--marigold); font-weight: 700; }
-.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
-.tabs button { font: inherit; font-size: 14px; font-weight: 700; border: 1px solid rgba(247,243,234,.3); background: transparent; color: var(--hero-ink); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
-.tabs button[aria-pressed="true"] { background: var(--marigold); border-color: var(--marigold); color: #0A0F1E; }
-.capbox { background: rgba(247,243,234,.08); border-radius: 12px; padding: 12px; display: grid; gap: 10px; }
-.capbox pre { white-space: pre-wrap; font-family: var(--body); font-size: 15px; margin: 0; overflow-wrap: anywhere; max-height: 260px; overflow: auto; }
-.big { font: inherit; font-weight: 700; font-size: 16px; border: 0; border-radius: 12px; padding: 12px; background: var(--marigold); color: #0A0F1E; cursor: pointer; width: 100%; }
-.check { display: grid; gap: 6px; font-size: 14px; }
-.check label { display: flex; gap: 10px; align-items: center; }
-.check input { width: 20px; height: 20px; accent-color: var(--marigold); }
-.list { display: grid; gap: 8px; }
-.row { display: grid; grid-template-columns: 52px 1fr auto; gap: 12px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
-.row img, .row .ph { width: 52px; height: 52px; border-radius: 8px; object-fit: cover; background: var(--line); }
-.row b { display: block; font-size: 15px; line-height: 1.3; overflow-wrap: anywhere; }
-.row em { font-style: normal; font-size: 13px; color: var(--muted); }
-.row > div { min-width: 0; }
-.pill { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap; background: var(--line); color: var(--muted); }
-.pill.ok { background: var(--gold-soft); color: var(--gold); } .pill.no { background: var(--coral-soft); color: var(--coral); } .pill.done { background: var(--teal-soft); color: var(--teal); }
-.plinks { display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px; }
-.plinks a, .quick a { color: var(--teal); font-weight: 700; }
-.quick { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-.quick a { text-align: center; text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 6px; font-size: 14px; }
-.note { font-size: 13px; color: var(--muted); }
-.ask { display: grid; gap: 10px; }
-.ask h2 { margin: 0; }
-.ask textarea { font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--surface); color: var(--ink); resize: vertical; }
+h2 { font-family: var(--display); font-weight: 400; font-size: 26px; letter-spacing: .03em; margin: 0; }
+.note { font-size: 13px; color: var(--muted); margin: 0; }
+.ask { background: var(--hero); color: var(--hero-ink); border-radius: 18px; padding: 16px; display: grid; gap: 10px; }
+.ask h2 { color: var(--marigold); }
+.ask .note { color: var(--hero-ink); opacity: .75; }
+.ask textarea { font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; border: 0; border-radius: 12px; padding: 12px; background: #F7F3EA; color: #0A0F1E; resize: vertical; }
 .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
-.chips button { font: inherit; font-size: 13px; white-space: nowrap; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
-.send-ask { display: block; text-align: center; text-decoration: none; font: inherit; font-weight: 700; font-size: 16px; border: 0; border-radius: 12px; padding: 13px; background: #2AABEE; color: #FFFFFF; cursor: pointer; }
-.tg { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.tg a { display: block; text-align: center; text-decoration: none; font-weight: 700; font-size: 15px; border-radius: 12px; padding: 12px 8px; }
-.tg .send { background: #2AABEE; color: #FFFFFF; }
-.tg .chat { border: 1px solid rgba(247,243,234,.35); color: var(--hero-ink); }
-.tg-help { font-size: 13px; opacity: .8; margin: 0; }
-.row .sendmini { font-size: 12px; font-weight: 700; color: #1C8ED1; text-decoration: none; white-space: nowrap; }
-.sum { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
-.sum div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 8px; text-align: center; }
+.chips button { font: inherit; font-size: 13px; white-space: nowrap; border: 1px solid rgba(247,243,234,.3); background: transparent; color: var(--hero-ink); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.go { display: block; text-align: center; text-decoration: none; font-weight: 700; font-size: 16px; border-radius: 12px; padding: 13px; background: var(--marigold); color: #0A0F1E; }
+.sum { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.sum button { font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 6px; text-align: center; cursor: pointer; }
 .sum b { display: block; font-family: var(--display); font-size: 30px; line-height: 1; font-variant-numeric: tabular-nums; }
 .sum span { font-size: 12px; color: var(--muted); }
-.sum .hot { border-color: var(--marigold); } .sum .hot b { color: var(--gold); }
-.tasks { display: grid; gap: 14px; }
-.grp .label { color: var(--muted); margin-bottom: 6px; }
-.task { display: grid; grid-template-columns: 24px 1fr; gap: 10px; padding: 9px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; margin-top: 6px; }
-.task b { display: block; font-size: 15px; line-height: 1.3; overflow-wrap: anywhere; }
-.task em { font-style: normal; font-size: 13px; color: var(--muted); }
-.task > div { min-width: 0; }
-.task.late { border-color: var(--coral); }
-button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.sum .hot { border-color: var(--coral); } .sum .hot b { color: var(--coral); }
+.calhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.calhead button { font: inherit; font-size: 20px; width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.cal .dow { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: center; padding-bottom: 2px; }
+.day { font: inherit; color: inherit; min-height: 54px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); padding: 4px 2px; display: grid; align-content: start; justify-items: center; gap: 4px; cursor: pointer; }
+.day .n { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.day.out { opacity: .45; }
+.day.today { border: 2px solid var(--marigold); }
+.day[aria-pressed="true"] { background: var(--hero); color: var(--hero-ink); border-color: var(--hero); }
+.dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; max-width: 40px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; }
+.d-approve { background: var(--coral); } .d-post { background: var(--marigold); } .d-posted { background: var(--teal); }
+.d-make { background: var(--plum); } .d-past { background: var(--muted); } .d-update { background: transparent; border: 1.5px solid var(--muted); width: 5px; height: 5px; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 5px; }
+.agenda { display: grid; gap: 8px; }
+.agenda h3 { font-family: var(--display); font-weight: 400; font-size: 22px; letter-spacing: .03em; margin: 4px 0 0; }
+.item { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.item summary, .item .line { list-style: none; display: grid; grid-template-columns: 48px 1fr auto; gap: 10px; align-items: center; padding: 10px; cursor: pointer; }
+.item summary::-webkit-details-marker { display: none; }
+.item img, .item .ph { width: 48px; height: 48px; border-radius: 8px; object-fit: cover; background: var(--line); display: grid; place-items: center; font-size: 22px; }
+.item b { display: block; font-size: 15px; line-height: 1.3; overflow-wrap: anywhere; }
+.item em { font-style: normal; font-size: 13px; color: var(--muted); }
+.item .body { padding: 0 10px 12px; display: grid; gap: 10px; }
+.item > summary > div, .item .line > div { min-width: 0; }
+.item.small .line { grid-template-columns: 28px 1fr; padding: 8px 10px; }
+.item.small .ph { width: 28px; height: 28px; font-size: 15px; }
+.pill { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+.p-approve { background: var(--coral-soft); color: var(--coral); } .p-post { background: var(--gold-soft); color: var(--gold); }
+.p-posted { background: var(--teal-soft); color: var(--teal); } .p-make { background: var(--plum-soft); color: var(--plum); } .p-past { background: var(--line); color: var(--muted); }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.acts a { font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 10px; padding: 8px 12px; background: var(--hero); color: var(--hero-ink); }
+.acts a.tg { background: #2AABEE; color: #fff; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tabs button { font: inherit; font-size: 13px; font-weight: 700; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--marigold); border-color: var(--marigold); color: #0A0F1E; }
+.cap { background: var(--bg); border-radius: 10px; padding: 10px; display: grid; gap: 8px; }
+.cap pre { white-space: pre-wrap; font-family: var(--body); font-size: 14px; margin: 0; overflow-wrap: anywhere; max-height: 220px; overflow: auto; }
+.copy { font: inherit; font-weight: 700; font-size: 15px; border: 0; border-radius: 10px; padding: 10px; background: var(--marigold); color: #0A0F1E; cursor: pointer; }
+.plinks { display: flex; gap: 12px; flex-wrap: wrap; font-size: 14px; }
+.plinks a { color: var(--teal); font-weight: 700; }
+.quick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.quick a { text-align: center; text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 6px; font-size: 14px; font-weight: 700; color: var(--teal); }
+button:focus-visible, a:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
 </style>
 </head>
 <body>
@@ -102,20 +98,27 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 
 <div class="col">
   <div class="top"><div class="brand">TITO <span>AI</span></div><div class="stamp" id="stamp"></div></div>
+
   <section class="ask" aria-labelledby="ask-h">
-    <h2 id="ask-h">Message Tito AI</h2>
+    <h2 id="ask-h">Message Claude</h2>
     <div class="chips" id="chips"></div>
-    <textarea id="ask-text" rows="3" placeholder="e.g. Start the plan for Part 4 (Wed Nov 11)."></textarea>
-    <a class="send-ask" id="ask-send" href="https://t.me/titoai_ph_bot" target="_blank" rel="noopener">Send to Tito AI</a>
-    <p class="note" id="ask-note">Sends through your Telegram bot to the Tito AI chief of staff in the Studio. Your message is copied; paste it in the chat that opens and tap send. The reply comes back in Telegram.</p>
+    <textarea id="ask-text" rows="3" placeholder="e.g. Post the seed comment on tonight's reel."></textarea>
+    <a class="go" id="ask-send" href="https://claude.ai/code" target="_blank" rel="noopener">Copy and open the chat</a>
+    <p class="note" id="ask-note">Opens your Tito AI chat with Claude Code (claude.ai/code or the Claude app → Code). Your message is copied: paste it there and send. Works while the Mac is on.</p>
   </section>
-  <section><h2>Tasks</h2><div class="sum" id="sum"></div><div class="tasks" id="tasks"></div></section>
-  <section class="hero" id="hero"></section>
-  <section><h2>Line-up</h2><div class="list" id="lineup"></div></section>
-  <section><h2>Posted</h2><div class="list" id="posted"></div></section>
-  <section><h2>Reports</h2><div class="list" id="reports"></div></section>
-  <section class="quick" id="quick"></section>
-  <p class="note">Snapshot from Tito AI Studio. Approve and Mark posted in the Studio on your Mac; this page is for posting from your phone. The checklist ticks stay on this phone only.</p>
+
+  <section style="display:grid;gap:10px">
+    <div class="sum" id="sum"></div>
+    <div class="calhead"><button type="button" id="prev" aria-label="Earlier weeks">‹</button><h2 id="range"></h2><button type="button" id="next" aria-label="Later weeks">›</button></div>
+    <div class="cal" id="cal"></div>
+    <div class="legend"><span><i class="dot d-approve"></i>Approve</span><span><i class="dot d-post"></i>To post</span><span><i class="dot d-posted"></i>Posted</span><span><i class="dot d-make"></i>To make</span><span><i class="dot d-past"></i>Past</span><span><i class="dot d-update"></i>Update</span></div>
+  </section>
+
+  <section class="agenda" id="agenda" aria-live="polite"></section>
+  <section class="agenda" id="nodate"></section>
+
+  <section class="quick"><a id="q-tt" target="_blank" rel="noopener">TikTok</a><a id="q-ig" target="_blank" rel="noopener">Instagram</a></section>
+  <p class="note">Snapshot from Tito AI Studio. Approve and mark posted in the Studio on your Mac.</p>
 </div>
 
 <script>
@@ -132,113 +135,123 @@ const $ = (s) => document.querySelector(s);
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const PLAT = {tiktok: 'TikTok', instagram: 'Instagram', facebook: 'Facebook', seed: 'Seed comment'};
-function fmtSlot(s, short) {
-  if (!s) return 'No date yet';
-  const [d, t] = s.split('T'); const [y, m, dd] = d.split('-').map(Number); const [h, mi] = t.split(':').map(Number);
-  const wd = DAYS[new Date(Date.UTC(y, m - 1, dd)).getUTCDay()];
-  const time = `${(h % 12) || 12}:${String(mi).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
-  return short ? `${wd} ${MON[m - 1]} ${dd} · ${time}` : `${wd}, ${MON[m - 1]} ${dd} · ${time} PHT`;
-}
-const at = (s) => new Date(s + ':00+08:00').getTime();
-const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+// All dates are Manila dates (YYYY-MM-DD), handled as UTC to avoid the phone's own time zone.
+const manila = (ms) => new Date(ms + 8 * 3600e3).toISOString().slice(0, 10);
+const TODAY = manila(Date.now());
+const addDays = (iso, n) => new Date(Date.parse(iso + 'T00:00Z') + n * 864e5).toISOString().slice(0, 10);
+const dow = (iso) => new Date(iso + 'T00:00Z').getUTCDay();
+const monday = (iso) => addDays(iso, -((dow(iso) + 6) % 7));
+const nice = (iso) => { const [, m, d] = iso.split('-').map(Number); return `${DAYS[dow(iso)]}, ${MON[m - 1]} ${d}`; };
+const time = (slot) => { const [h, mi] = slot.split('T')[1].split(':').map(Number); return `${(h % 12) || 12}:${String(mi).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+const at = (s) => Date.parse(s + ':00+08:00');
 
-const bySlot = (a, b) => (a.slot || '9').localeCompare(b.slot || '9');
-const open = D.posts.filter((p) => Object.keys(p.posted).length < 3 && p.slot).sort(bySlot);
-const next = open.find((p) => at(p.slot) > Date.now() - 6 * 3600e3) || open[0];
-let tab = next && Object.keys(next.captions)[0];
+// Build calendar items: posts, things still to make, finished agent updates.
+const statusOf = (p) => Object.keys(p.posted || {}).length ? 'posted' : !p.approved ? 'approve' : at(p.slot) < Date.now() ? 'past' : 'post';
+const LABEL = {approve: 'Approve', post: 'To post', posted: 'Posted', make: 'To make', past: 'Past'};
+const items = {};
+const put = (date, it) => (items[date] = items[date] || []).push(it);
+D.posts.filter((p) => p.slot).forEach((p) => put(p.slot.slice(0, 10), {kind: 'post', st: statusOf(p), p, sort: p.slot}));
+(D.tasks?.toMake || []).forEach((m) => put(m.date, {kind: 'make', st: 'make', m, sort: m.date + 'T23'}));
+(D.runs || []).filter((r) => ['done', 'approved'].includes(r.status) && r.at).forEach((r) => put(manila(r.at), {kind: 'update', st: 'update', r, sort: '~' + r.at}));
+Object.values(items).forEach((l) => l.sort((a, b) => String(a.sort).localeCompare(String(b.sort))));
+const undated = D.posts.filter((p) => !p.slot && !Object.keys(p.posted || {}).length);
 
-function hero() {
-  if (!next) { $('#hero').innerHTML = '<div class="label">Up next</div><h1>Nothing scheduled</h1>'; return; }
-  const caps = next.captions, keys = Object.keys(caps);
-  const ticks = store.get('ticks-' + next.id) || {};
-  $('#hero').innerHTML = `
-    <div><div class="label">Up next</div><h1>${esc(next.title)}</h1><div class="when">📅 ${fmtSlot(next.slot)}</div></div>
-    <div class="count" id="count"></div>
-    <div class="media">${next.thumb ? `<img class="${next.type === 'video' ? '' : 'slide'}" src="${next.thumb}" alt="${esc(next.title)} cover">` : '<div></div>'}
-      <div>${next.approved ? '✅ Approved' : '⚠️ Not approved yet'}<br>${next.type === 'video' ? 'Video' : next.slides + '-slide carousel'}
-      ${next.mediaUrl ? `<br><a href="${esc(next.mediaUrl)}" target="_blank" rel="noopener">Open ${next.type === 'video' ? 'video' : 'slides'}</a>` : '<br><span style="opacity:.75">Media is in Telegram (📨 Send to Telegram)</span>'}</div></div>
-    <div class="tg"><a class="send" href="${D.links.bot}?start=send_${encodeURIComponent(next.id)}" target="_blank" rel="noopener">📨 Send to Telegram</a>
-      <a class="chat" href="${D.links.bot}" target="_blank" rel="noopener">Open Telegram chat</a></div>
-    <p class="tg-help">Tap Send, then tap <b>Start</b> in Telegram. The bot sends the ${next.type === 'video' ? 'video' : 'slides'} and each caption; long-press to save or copy. Needs Tito AI Studio running on your Mac.</p>
-    ${keys.length ? `<div class="tabs" role="group" aria-label="Caption">${keys.map((k) => `<button type="button" data-tab="${k}" aria-pressed="${k === tab}">${PLAT[k] || k}</button>`).join('')}</div>
-      <div class="capbox"><pre id="cap">${esc(caps[tab])}</pre><button class="big" type="button" id="copy">Copy ${PLAT[tab] || tab} caption</button></div>` : '<div>No captions yet.</div>'}
-    <div class="check">${[['tiktok', 'Posted on TikTok'], ['instagram', 'Posted on Instagram'], ['facebook', 'Posted on Facebook'], ['pin', 'Seeded + pinned first comment']]
-      .map(([k, l]) => `<label><input type="checkbox" id="tick-${k}" data-tick="${k}" ${ticks[k] || next.posted[k] !== undefined ? 'checked' : ''}> ${l}</label>`).join('')}</div>`;
-  tickCount();
+let start = addDays(monday(TODAY), -7), sel = TODAY, capTab = {};
+const WEEKS = 5;
+
+function summary() {
+  const wk = addDays(TODAY, 7);
+  const approve = D.posts.filter((p) => !p.approved && !Object.keys(p.posted || {}).length).length;
+  const post = D.posts.filter((p) => p.slot && statusOf(p) === 'post' && p.slot.slice(0, 10) <= wk).length;
+  const make = (D.tasks?.toMake || []).filter((m) => m.date <= addDays(TODAY, 14)).length;
+  $('#sum').innerHTML = [['approve', approve, 'To approve'], ['post', post, 'To post · 7 days'], ['make', make, 'To make · 14 days']]
+    .map(([k, n, l]) => `<button type="button" data-jump="${k}" class="${k === 'approve' && n ? 'hot' : ''}"><b>${n}</b><span>${l}</span></button>`).join('');
 }
-function tickCount() {
-  const el = $('#count'); if (!el || !next) return;
-  const ms = at(next.slot) - Date.now(), a = Math.abs(ms);
-  const h = Math.floor(a / 3600e3), m = Math.floor((a % 3600e3) / 60e3), d = Math.floor(h / 24);
-  const txt = d >= 1 ? `${d}d ${h % 24}h` : `${h}h ${String(m).padStart(2, '0')}m`;
-  el.innerHTML = ms >= 0 ? `${txt}<small>until posting time</small>` : `${txt} ago<small>posting time has passed</small>`;
-}
-function row(p, right) {
-  return `<div class="row">${p.thumb ? `<img src="${p.thumb}" alt="">` : '<div class="ph"></div>'}<div><b>${esc(p.title)}</b><em>${fmtSlot(p.slot, true)}</em>${right.links || ''}</div>${right.pill}</div>`;
-}
-function lists() {
-  $('#lineup').innerHTML = open.filter((p) => p !== next).map((p) => row(p, {pill: p.approved ? '<span class="pill ok">Approved</span>' : '<span class="pill no">Approve</span>',
-    links: `<a class="sendmini" href="${D.links.bot}?start=send_${encodeURIComponent(p.id)}" target="_blank" rel="noopener">📨 Send to Telegram</a>`})).join('') || '<p class="note">Nothing else lined up.</p>';
-  const done = D.posts.filter((p) => Object.keys(p.posted).length).sort((a, b) => bySlot(b, a));
-  $('#posted').innerHTML = done.map((p) => row(p, {pill: `<span class="pill done">${Object.keys(p.posted).length}/3</span>`,
-    links: `<div class="plinks">${Object.entries(p.posted).filter(([, l]) => l).map(([k, l]) => `<a href="${esc(/^https?:/.test(l) ? l : 'https://' + l)}" target="_blank" rel="noopener">${PLAT[k]}</a>`).join('')}</div>`})).join('') || '<p class="note">Nothing posted yet.</p>';
-  const base = D.live ? '' : D.links.liveMobile.replace(/m\.html$/, '');
-  $('#reports').innerHTML = (D.reports || []).slice(0, 8).map((r) => `<a class="note" style="display:block;padding:8px 0;color:inherit;text-decoration:none" href="${esc(base + r.url)}" target="_blank" rel="noopener"><b>${esc(r.date)}</b> · ${esc(r.title)}</a>`).join('') || '<p class="note">No reports yet.</p>';
-  $('#quick').innerHTML = `<a href="${D.links.tiktok}" target="_blank" rel="noopener">TikTok</a><a href="${D.links.instagram}" target="_blank" rel="noopener">Instagram</a><a href="${D.links.hub}" target="_blank" rel="noopener">Hub</a><a href="${D.links.studio}" target="_blank" rel="noopener">Studio</a>`;
-}
-function tasks() {
-  const T = D.tasks || {agents: [], toMake: [], handoffs: []};
-  const now = Date.now(), week = now + 7 * 864e5;
-  const post = open.filter((p) => p.approved && at(p.slot) <= week);
-  const approve = D.posts.filter((p) => !p.approved);
-  const make = T.toMake.map((t) => ({...t, when: `${t.day === 'MON' ? '8:00 PM' : '7:00 PM'}`}));
-  const t = (icon, title, sub, late) => `<div class="task ${late ? 'late' : ''}"><span>${icon}</span><div><b>${esc(title)}</b><em>${esc(sub)}</em></div></div>`;
-  const dLabel = (iso) => fmtSlot(iso + 'T00:00', true).split(' · ')[0];
-  const counts = [['To post', post.length], ['To approve', approve.length], ['To make', make.length], ['Agents busy', T.agents.length]];
-  $('#sum').innerHTML = counts.map(([l, n]) => `<div class="${n ? 'hot' : ''}"><b>${n}</b><span>${l}</span></div>`).join('');
-  const groups = [
-    ['Post it yourself', post.map((p) => t(at(p.slot) < now ? '⚠️' : '📅', p.title, (at(p.slot) < now ? 'Overdue · ' : '') + fmtSlot(p.slot), at(p.slot) < now))],
-    ['Approve in the Studio', approve.map((p) => t('📝', p.title, p.slot ? 'Post ' + fmtSlot(p.slot, true) : p.series))],
-    ['Still to make', make.map((m) => t('🎬', m.title, `Due ${dLabel(m.date)} · ${m.when} PHT · Claude Code makes it in Flow → finish`))],
-    ['New Flow clips', T.handoffs.map((h) => t('🤝', h, 'Hand to Claude in the Studio'))],
-    ['Agents working', T.agents.map((a) => t(a.status === 'review' ? '🟡' : '🟢', `${a.who} · ${a.title}`, a.status))],
-  ].filter(([, rows]) => rows.length);
-  const recent = D.runs.filter((r) => ['done', 'approved'].includes(r.status)).slice(0, 3)
-    .map((r) => t('✅', `${r.who} · ${r.title}`, new Date(r.at).toLocaleString('en-US', {timeZone: 'Asia/Manila', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'})));
-  $('#tasks').innerHTML = groups.map(([l, rows]) => `<div class="grp"><div class="label">${l}</div>${rows.join('')}</div>`).join('') +
-    (T.agents.length ? '' : '<p class="note">No agent is working right now.</p>') +
-    (recent.length ? `<div class="grp"><div class="label">Recently done</div>${recent.join('')}</div>` : '');
-}
-document.addEventListener('click', async (e) => {
-  const t = e.target.closest('[data-tab]');
-  if (t) { tab = t.dataset.tab; hero(); return; }
-  if (e.target.id === 'copy') {
-    const b = e.target;
-    try { await navigator.clipboard.writeText(next.captions[tab]); b.textContent = 'Copied ✓'; }
-    catch { const r = document.createRange(); r.selectNodeContents($('#cap')); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = 'Selected — tap Copy'; }
-    setTimeout(() => { b.textContent = `Copy ${PLAT[tab] || tab} caption`; }, 1800);
+
+function cal() {
+  const end = addDays(start, WEEKS * 7 - 1);
+  const [, sm, sd] = start.split('-').map(Number), [, em, ed] = end.split('-').map(Number);
+  $('#range').textContent = `${MON[sm - 1]} ${sd} – ${MON[em - 1]} ${ed}`;
+  let h = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d) => `<div class="dow">${d}</div>`).join('');
+  const thisMonth = +sel.split('-')[1];
+  for (let i = 0; i < WEEKS * 7; i++) {
+    const iso = addDays(start, i), l = items[iso] || [];
+    const dots = l.filter((x) => x.kind !== 'update').slice(0, 6).map((x) => `<i class="dot d-${x.st}"></i>`).join('') + (l.some((x) => x.kind === 'update') ? '<i class="dot d-update"></i>' : '');
+    h += `<button type="button" class="day ${iso === TODAY ? 'today' : ''} ${+iso.split('-')[1] !== thisMonth ? 'out' : ''}" data-day="${iso}" aria-pressed="${iso === sel}" aria-label="${nice(iso)}, ${l.length} items"><span class="n">${+iso.split('-')[2]}</span><span class="dots">${dots}</span></button>`;
   }
+  $('#cal').innerHTML = h;
+}
+
+function postCard(p, st) {
+  const keys = Object.keys(p.captions || {}); const tab = capTab[p.id] || keys[0];
+  const links = Object.entries(p.posted || {}).filter(([, l]) => l).map(([k, l]) => `<a href="${esc(/^https?:/.test(l) ? l : 'https://' + l)}" target="_blank" rel="noopener">${PLAT[k] || k}</a>`).join('');
+  return `<details class="item" data-post="${esc(p.id)}"><summary>${p.thumb ? `<img src="${p.thumb}" alt="">` : '<span class="ph">🗓️</span>'}
+      <div><b>${esc(p.title)}</b><em>${time(p.slot)} · ${p.type === 'video' ? 'Video' : (p.slides || '') + ' slides'}</em></div><span class="pill p-${st}">${LABEL[st]}</span></summary>
+    <div class="body">
+      ${st === 'approve' ? '<p class="note">Waiting on your approval in the Studio.</p>' : ''}
+      <div class="acts">${p.mediaUrl ? `<a href="${esc(p.mediaUrl)}" target="_blank" rel="noopener">Open ${p.type === 'video' ? 'video' : 'slides'}</a>` : ''}
+        <a class="tg" href="${D.links.bot}?start=send_${encodeURIComponent(p.id)}" target="_blank" rel="noopener">📨 Send to Telegram</a></div>
+      ${links ? `<div class="plinks">${links}</div>` : ''}
+      ${keys.length ? `<div class="tabs" role="group" aria-label="Caption">${keys.map((k) => `<button type="button" data-cap="${esc(p.id)}" data-tab="${k}" aria-pressed="${k === tab}">${PLAT[k] || k}</button>`).join('')}</div>
+        <div class="cap"><pre>${esc(p.captions[tab])}</pre><button class="copy" type="button" data-copy="${esc(p.id)}">Copy ${PLAT[tab] || tab} caption</button></div>` : '<p class="note">No captions yet.</p>'}
+    </div></details>`;
+}
+
+function agenda() {
+  const l = items[sel] || [];
+  const when = sel === TODAY ? 'Today · ' + nice(sel) : nice(sel);
+  const rows = l.map((x) => x.kind === 'post' ? postCard(x.p, x.st)
+    : x.kind === 'make' ? `<div class="item"><div class="line"><span class="ph">🎬</span><div><b>${esc(x.m.title.replace(/\s*\(\+\d+ options\)$/, ''))}</b><em>Planned · Claude Code makes it</em></div><span class="pill p-make">To make</span></div></div>`
+    : `<div class="item small"><div class="line"><span class="ph">✅</span><div><b>${esc(x.r.who)} · ${esc(x.r.title)}</b><em>${new Date(x.r.at).toLocaleTimeString('en-US', {timeZone: 'Asia/Manila', hour: 'numeric', minute: '2-digit'})} · update</em></div></div></div>`).join('');
+  $('#agenda').innerHTML = `<h3>${when}</h3>` + (rows || '<p class="note">Nothing on this day.</p>');
+  $('#nodate').innerHTML = undated.length ? `<h3>No date yet</h3>` + undated.map((p) => `<div class="item"><div class="line">${p.thumb ? `<img src="${p.thumb}" alt="">` : '<span class="ph">📝</span>'}<div><b>${esc(p.title)}</b><em>${esc(p.series)}</em></div><span class="pill p-${p.approved ? 'post' : 'approve'}">${p.approved ? 'Approved' : 'Approve'}</span></div></div>`).join('') : '';
+}
+
+function render(openId) {
+  cal(); agenda();
+  if (openId) { const d = document.querySelector(`[data-post="${CSS.escape(openId)}"]`); if (d) d.open = true; }
+}
+
+document.addEventListener('click', async (e) => {
+  const day = e.target.closest('[data-day]');
+  if (day) { sel = day.dataset.day; render(); return; }
+  if (e.target.closest('#prev')) { start = addDays(start, -14); render(); return; }
+  if (e.target.closest('#next')) { start = addDays(start, 14); render(); return; }
+  const j = e.target.closest('[data-jump]');
+  if (j) {   // jump to the first upcoming day with that kind of item
+    const k = j.dataset.jump, from = k === 'approve' ? '0000' : TODAY;
+    const hit = Object.keys(items).sort().find((d) => d >= from && items[d].some((x) => x.st === k));
+    if (hit) { sel = hit; start = addDays(monday(hit), -7); render(); $('#agenda').scrollIntoView({behavior: 'smooth'}); }
+    else if (k === 'approve' && undated.length) $('#nodate').scrollIntoView({behavior: 'smooth'});
+    return;
+  }
+  const t = e.target.closest('[data-cap]');
+  if (t) { capTab[t.dataset.cap] = t.dataset.tab; render(t.dataset.cap); return; }
+  const c = e.target.closest('[data-copy]');
+  if (c) {
+    const p = D.posts.find((x) => x.id === c.dataset.copy), tab = capTab[p.id] || Object.keys(p.captions)[0];
+    try { await navigator.clipboard.writeText(p.captions[tab]); c.textContent = 'Copied ✓'; }
+    catch { const r = document.createRange(); r.selectNodeContents(c.previousElementSibling); getSelection().removeAllRanges(); getSelection().addRange(r); c.textContent = 'Selected · tap Copy'; }
+    setTimeout(() => { c.textContent = `Copy ${PLAT[tab] || tab} caption`; }, 1800);
+  }
+  const chip = e.target.closest('[data-chip]');
+  if (chip) { $('#ask-text').value = chip.dataset.chip; $('#ask-text').focus(); }
 });
-const CHIPS = ['What is the status now?', 'Start the plan for Part 4', 'What is waiting on my approval?', '/send', '/posts'];
+
+const CHIPS = ['What do I need to do today?', 'Post the seed comment on tonight\'s post', 'Pull the numbers', 'Send me tonight\'s video and captions on Telegram'];
 $('#chips').innerHTML = CHIPS.map((c) => `<button type="button" data-chip="${esc(c)}">${esc(c)}</button>`).join('');
 try { $('#ask-text').value = localStorage.getItem('ask-draft') || ''; } catch {}
 $('#ask-text').addEventListener('input', (e) => { try { localStorage.setItem('ask-draft', e.target.value); } catch {} });
-document.addEventListener('click', (e) => {
-  const c = e.target.closest('[data-chip]'); if (c) { $('#ask-text').value = c.dataset.chip; $('#ask-text').focus(); }
-});
 $('#ask-send').addEventListener('click', (e) => {
   const text = $('#ask-text').value.trim(), note = $('#ask-note');
-  if (!text) { e.preventDefault(); note.textContent = 'Type a message first.'; $('#ask-text').focus(); return; }
+  if (!text) { note.textContent = 'Opening the chat. Type your message there.'; return; }
   navigator.clipboard.writeText(text)
-    .then(() => { note.textContent = 'Copied. In Telegram, paste it and tap send.'; try { localStorage.removeItem('ask-draft'); } catch {} })
-    .catch(() => { $('#ask-text').select(); note.textContent = 'Copy your message, then paste it in Telegram and send.'; });
+    .then(() => { note.textContent = 'Copied. Paste it in the Tito AI chat and send.'; try { localStorage.removeItem('ask-draft'); } catch {} })
+    .catch(() => { $('#ask-text').select(); note.textContent = 'Copy your message, then paste it in the chat.'; });
 });
-document.addEventListener('change', (e) => {
-  const k = e.target.dataset && e.target.dataset.tick; if (!k) return;
-  const ticks = store.get('ticks-' + next.id) || {}; ticks[k] = e.target.checked; store.set('ticks-' + next.id, ticks);
-});
-$('#stamp').innerHTML = D.live ? 'Live · updated<br>' + esc(D.generated) : `Snapshot · ${esc(D.generated)}<br><a href="${D.links.liveMobile}" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Open live hub</a>`;
-tasks(); hero(); lists(); setInterval(tickCount, 30000);
+$('#q-tt').href = D.links.tiktok; $('#q-ig').href = D.links.instagram;
+$('#stamp').innerHTML = (D.live ? 'Live · updated<br>' : 'Snapshot · ') + esc(D.generated);
+summary(); render();
 </script>
 
 </body>

@@ -609,6 +609,7 @@ function listPosts() {
   const posts = loadJSON(POSTS_FILE, []);
   const sched = listSchedule();
   const slotOf = (p) => {
+    if (/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(p.slot || '')) return p.slot;   // explicit slot in posts.json wins
     const m = String(p.series || '').match(/^(W\d+)\s*·\s*(\w{3})\w*\s+(\d+):(\d+)\s*(AM|PM)/i);
     if (!m) return null;
     const e = sched.find((x) => x.week === m[1].toUpperCase() && x.day === m[2].toUpperCase());
