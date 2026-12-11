@@ -191,7 +191,7 @@ data = {
     "reports": [{"date": r["date"], "title": r["title"], "url": "reports/" + os.path.basename(r["file"])[:-3] + ".html"} for r in (ins.get("reports") or [])],
     "links": {"bot": "https://t.me/titoai_ph_bot", "hub": PAGES, "liveStudio": PAGES + "hub/", "liveMobile": PAGES + "hub/m.html",
               "studio": PAGES + "hub/" if PAGES_MODE else "https://claude.ai/artifact/3KfBLeRZ6PbRc4Tmd8Y5NF",
-              "mobile": PAGES + "hub/m.html" if PAGES_MODE else "https://claude.ai/artifact/BK5LEUUtSkPdEnGdbXJXJn", "instagram": "https://www.instagram.com/tito.aiph/", "tiktok": "https://www.tiktok.com/@tito.aiph"},
+              "mobile": PAGES + "hub/m.html" if PAGES_MODE else "https://claude.ai/artifact/BK5LEUUtSkPdEnGdbXJXJn", "instagram": "https://www.instagram.com/tito.aiph/", "tiktok": "https://www.tiktok.com/@tito.aiph", "facebook": "https://www.facebook.com/61590386102399"},
 }
 
 PAGES_LOADER = """(() => {

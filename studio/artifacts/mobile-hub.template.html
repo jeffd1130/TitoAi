@@ -77,7 +77,7 @@ h2 { font-family: var(--display); font-weight: 400; font-size: 26px; letter-spac
 .copy { font: inherit; font-weight: 700; font-size: 15px; border: 0; border-radius: 10px; padding: 10px; background: var(--marigold); color: #0A0F1E; cursor: pointer; }
 .plinks { display: flex; gap: 12px; flex-wrap: wrap; font-size: 14px; }
 .plinks a { color: var(--teal); font-weight: 700; }
-.quick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .quick a { text-align: center; text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 6px; font-size: 14px; font-weight: 700; color: var(--teal); }
 button:focus-visible, a:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
 </style>
@@ -101,7 +101,7 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, summary:focus-vis
   <section class="agenda" id="agenda" aria-live="polite"></section>
   <section class="agenda" id="nodate"></section>
 
-  <section class="quick"><a id="q-tt" target="_blank" rel="noopener">TikTok</a><a id="q-ig" target="_blank" rel="noopener">Instagram</a></section>
+  <section class="quick"><a id="q-tt" target="_blank" rel="noopener">TikTok</a><a id="q-ig" target="_blank" rel="noopener">Instagram</a><a id="q-fb" target="_blank" rel="noopener">Facebook</a></section>
   <p class="note">Snapshot from Tito AI Studio. Approve and mark posted in the Studio on your Mac. Chrome may ask once to allow several downloads; tap Allow.</p>
 </div>
 
@@ -224,7 +224,7 @@ document.addEventListener('click', async (e) => {
   }
 });
 
-$('#q-tt').href = D.links.tiktok; $('#q-ig').href = D.links.instagram;
+$('#q-tt').href = D.links.tiktok; $('#q-ig').href = D.links.instagram; $('#q-fb').href = D.links.facebook;
 $('#stamp').innerHTML = (D.live ? 'Live · updated<br>' : 'Snapshot · ') + esc(D.generated);
 summary(); render();
 </script>
