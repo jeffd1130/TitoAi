@@ -67,7 +67,8 @@ h2 { font-family: var(--display); font-weight: 400; font-size: 26px; letter-spac
 .p-posted { background: var(--teal-soft); color: var(--teal); } .p-make { background: var(--plum-soft); color: var(--plum); } .p-past { background: var(--line); color: var(--muted); }
 .acts { display: flex; flex-wrap: wrap; gap: 8px; }
 .acts a { font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 10px; padding: 8px 12px; background: var(--hero); color: var(--hero-ink); }
-.acts a.tg { background: #2AABEE; color: #fff; }
+.acts a.dl { background: var(--teal); color: #fff; }
+.acts a.all { background: var(--marigold); color: #0A0F1E; }
 .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
 .tabs button { font: inherit; font-size: 13px; font-weight: 700; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
 .tabs button[aria-pressed="true"] { background: var(--marigold); border-color: var(--marigold); color: #0A0F1E; }
@@ -85,11 +86,9 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, summary:focus-vis
   <div class="top"><div class="brand">TITO <span>AI</span></div><div class="stamp" id="stamp"></div></div>
 
   <section class="ask" aria-labelledby="ask-h">
-    <h2 id="ask-h">Message Claude</h2>
-    <div class="chips" id="chips"></div>
-    <textarea id="ask-text" rows="3" placeholder="e.g. Post the seed comment on tonight's reel."></textarea>
-    <a class="go" id="ask-send" href="https://claude.ai/code" target="_blank" rel="noopener">Copy and open the chat</a>
-    <p class="note" id="ask-note">Opens your Tito AI chat with Claude Code (claude.ai/code or the Claude app → Code). Your message is copied: paste it there and send. Works while the Mac is on.</p>
+    <h2 id="ask-h">Chat with Claude</h2>
+    <a class="go" href="https://claude.ai/code" target="_blank" rel="noopener">Open the Tito AI chat</a>
+    <p class="note">This is the same chat as on the Mac: type there, and Claude's replies, videos and captions show up there too. In the Claude app it's under <b>Code</b> → "Tito AI agent walkthrough". Works while the Mac is on.</p>
   </section>
 
   <section style="display:grid;gap:10px">
@@ -103,7 +102,7 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, summary:focus-vis
   <section class="agenda" id="nodate"></section>
 
   <section class="quick"><a id="q-tt" target="_blank" rel="noopener">TikTok</a><a id="q-ig" target="_blank" rel="noopener">Instagram</a></section>
-  <p class="note">Snapshot from Tito AI Studio. Approve and mark posted in the Studio on your Mac.</p>
+  <p class="note">Snapshot from Tito AI Studio. Approve and mark posted in the Studio on your Mac. Chrome may ask once to allow several downloads; tap Allow.</p>
 </div>
 
 <script>
@@ -159,6 +158,14 @@ function cal() {
   $('#cal').innerHTML = h;
 }
 
+function dl(p) {
+  const f = p.downloads || [];
+  if (!f.length) return p.type === 'video' ? '' : '<p class="note">Slides download here from the day before posting.</p>';
+  const name = (u, i) => `${p.id}-${p.type === 'video' ? 'video' : 'slide-' + (i + 1)}.${u.split('.').pop()}`;
+  return `<div class="acts">${f.map((u, i) => `<a class="dl" href="${esc(u)}" download="${esc(name(u, i))}">⬇ ${p.type === 'video' ? 'Download video' : 'Slide ' + (i + 1)}</a>`).join('')}
+    ${f.length > 1 ? `<a class="dl all" href="#" data-all="${esc(p.id)}">⬇ All ${f.length} slides</a>` : ''}</div>`;
+}
+
 function postCard(p, st) {
   const keys = Object.keys(p.captions || {}); const tab = capTab[p.id] || keys[0];
   const links = Object.entries(p.posted || {}).filter(([, l]) => l).map(([k, l]) => `<a href="${esc(/^https?:/.test(l) ? l : 'https://' + l)}" target="_blank" rel="noopener">${PLAT[k] || k}</a>`).join('');
@@ -167,7 +174,8 @@ function postCard(p, st) {
     <div class="body">
       ${st === 'approve' ? '<p class="note">Waiting on your approval in the Studio.</p>' : ''}
       <div class="acts">${p.mediaUrl ? `<a href="${esc(p.mediaUrl)}" target="_blank" rel="noopener">Open ${p.type === 'video' ? 'video' : 'slides'}</a>` : ''}
-        <a class="tg" href="${D.links.bot}?start=send_${encodeURIComponent(p.id)}" target="_blank" rel="noopener">📨 Send to Telegram</a></div>
+      </div>
+      ${dl(p)}
       ${links ? `<div class="plinks">${links}</div>` : ''}
       ${keys.length ? `<div class="tabs" role="group" aria-label="Caption">${keys.map((k) => `<button type="button" data-cap="${esc(p.id)}" data-tab="${k}" aria-pressed="${k === tab}">${PLAT[k] || k}</button>`).join('')}</div>
         <div class="cap"><pre>${esc(p.captions[tab])}</pre><button class="copy" type="button" data-copy="${esc(p.id)}">Copy ${PLAT[tab] || tab} caption</button></div>` : '<p class="note">No captions yet.</p>'}
@@ -190,6 +198,9 @@ function render(openId) {
 }
 
 document.addEventListener('click', async (e) => {
+  const all = e.target.closest('[data-all]');
+  if (all) { e.preventDefault(); const links = [...all.parentElement.querySelectorAll('a.dl:not(.all)')];
+    links.forEach((a, i) => setTimeout(() => a.click(), i * 700)); return; }
   const day = e.target.closest('[data-day]');
   if (day) { sel = day.dataset.day; render(); return; }
   if (e.target.closest('#prev')) { start = addDays(start, -14); render(); return; }
@@ -211,21 +222,8 @@ document.addEventListener('click', async (e) => {
     catch { const r = document.createRange(); r.selectNodeContents(c.previousElementSibling); getSelection().removeAllRanges(); getSelection().addRange(r); c.textContent = 'Selected · tap Copy'; }
     setTimeout(() => { c.textContent = `Copy ${PLAT[tab] || tab} caption`; }, 1800);
   }
-  const chip = e.target.closest('[data-chip]');
-  if (chip) { $('#ask-text').value = chip.dataset.chip; $('#ask-text').focus(); }
 });
 
-const CHIPS = ['What do I need to do today?', 'Post the seed comment on tonight\'s post', 'Pull the numbers', 'Send me tonight\'s video and captions on Telegram'];
-$('#chips').innerHTML = CHIPS.map((c) => `<button type="button" data-chip="${esc(c)}">${esc(c)}</button>`).join('');
-try { $('#ask-text').value = localStorage.getItem('ask-draft') || ''; } catch {}
-$('#ask-text').addEventListener('input', (e) => { try { localStorage.setItem('ask-draft', e.target.value); } catch {} });
-$('#ask-send').addEventListener('click', (e) => {
-  const text = $('#ask-text').value.trim(), note = $('#ask-note');
-  if (!text) { note.textContent = 'Opening the chat. Type your message there.'; return; }
-  navigator.clipboard.writeText(text)
-    .then(() => { note.textContent = 'Copied. Paste it in the Tito AI chat and send.'; try { localStorage.removeItem('ask-draft'); } catch {} })
-    .catch(() => { $('#ask-text').select(); note.textContent = 'Copy your message, then paste it in the chat.'; });
-});
 $('#q-tt').href = D.links.tiktok; $('#q-ig').href = D.links.instagram;
 $('#stamp').innerHTML = (D.live ? 'Live · updated<br>' : 'Snapshot · ') + esc(D.generated);
 summary(); render();

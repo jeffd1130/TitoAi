@@ -13,7 +13,7 @@ stay in sync. With --push it also commits docs/hub and pushes when something cha
 calls this after changes). Note: GitHub Pages is public.
 """
 
-import base64, hashlib, json, os, re, subprocess, sys, tempfile, urllib.request
+import base64, hashlib, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
 from datetime import datetime, timezone, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -51,6 +51,9 @@ def thumb_ref(post_id, rel):
         return None
     if not PAGES_MODE:
         return "data:image/jpeg;base64," + base64.b64encode(img).decode()
+    sdir = os.path.join(HUB, "slides")   # drop slide copies for posts that are done or gone
+    for f in (os.listdir(sdir) if os.path.isdir(sdir) else []):
+        if f not in SLIDE_KEEP: shutil.rmtree(os.path.join(sdir, f)); changed = True
     os.makedirs(os.path.join(HUB, "thumbs"), exist_ok=True)
     name = f"thumbs/{post_id}-{hashlib.md5(img).hexdigest()[:8]}.jpg"   # content-hashed, so phones never show a stale cover
     path = os.path.join(HUB, name)
@@ -73,6 +76,31 @@ personas.setdefault("tito-main", "🎙️ Tito AI")
 runs = boot["runs"].values() if isinstance(boot["runs"], dict) else boot["runs"]
 runs = sorted(runs, key=lambda r: r.get("updatedAt", 0), reverse=True)
 
+SLIDE_KEEP = set()
+
+
+def downloads(p, media):
+    """Files the phone hub can download. Videos already live under docs/; upcoming slide PNGs are copied to
+    docs/hub/slides/<id>/ as JPGs (only for posts from yesterday on that aren't fully posted, to keep the repo small)."""
+    if p.get("type") == "video":
+        return [u for u in (page_url(m) for m in media) if u]
+    slot = p.get("slot") or ""
+    posted = (p.get("state") or {}).get("posted") or {}
+    if not PAGES_MODE or not media or not slot or slot[:10] < (datetime.now(PHT) - timedelta(days=1)).strftime("%Y-%m-%d") or len(posted) >= 3:
+        return []
+    out, d = [], os.path.join(HUB, "slides", p["id"])
+    os.makedirs(d, exist_ok=True)
+    for i, m in enumerate(media, 1):
+        src = os.path.join(ROOT, m)
+        if not os.path.exists(src): continue
+        name = f"slide-{i}.jpg"; dst = os.path.join(d, name)
+        if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
+            subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "90", src, "--out", dst], capture_output=True)
+        out.append(f"slides/{p['id']}/{name}")
+    SLIDE_KEEP.add(p["id"])
+    return out
+
+
 posts = []
 for p in get("/api/posts"):
     st = p.get("state") or {}
@@ -86,6 +114,7 @@ for p in get("/api/posts"):
         "thumb": thumb_ref(p["id"], p.get("cover") or (media[0] if media else "")),
         "slides": len(media) if p.get("type") != "video" else 0,
         "mediaUrl": page_url(media[0]) if media else None,
+        "downloads": downloads(p, media),
     })
 
 sched = get("/api/schedule")
