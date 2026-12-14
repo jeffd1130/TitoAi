@@ -22,7 +22,7 @@ A small gated compound in a Metro Manila barangay: 5 small homes around a shared
 
 Relationships (for crossovers, light only): Mia and Jun share night-shift jokes. Aling May sells chips at Sir Rommel's carinderia. Ma'am Joy taught Aling May's kid. Sir Rommel is the skeptic Tito slowly wins over (one running joke: "AI na naman, Tito?").
 
-## Two families (Jeff, Dec 14) — images being made, waiting on Jeff's approval
+## Two families (Jeff, Dec 14) — all images approved by Jeff, Dec 14
 Jeff asked for a family element: an 11-year-old (Lillie), a high-schooler and a college student, plus a husband for Aling May and a wife for Sir Rommel.
 
 **The Santos family (Aling May's house, next to the store)**
