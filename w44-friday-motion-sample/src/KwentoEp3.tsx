@@ -57,6 +57,17 @@ const Clip = ({src, offset = 0}: {src: string; offset?: number}) =>
     <AbsoluteFill style={{background: 'linear-gradient(180deg, #0000 70%, #0A0F1E99 100%)'}} />
   </AbsoluteFill>;
 
+// moving Flow clip, cropped: zoom z around focus (cx, cy) in 0..1 to keep drifted characters out of frame
+const CropClip = ({src, offset = 0, z, cx, cy}: {src: string; offset?: number; z: number; cx: number; cy: number}) => {
+  const w = 1080 * z, h = 1920 * z;
+  const left = Math.min(0, Math.max(1080 - w, 540 - cx * w));
+  const top = Math.min(0, Math.max(1920 - h, 960 - cy * h));
+  return <AbsoluteFill style={{overflow: 'hidden'}}>
+    <Video src={staticFile(src)} muted trimBefore={f(offset)} style={{position: 'absolute', left, top, width: w, height: h}} />
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, #0000 70%, #0A0F1E99 100%)'}} />
+  </AbsoluteFill>;
+};
+
 // slow push-in on the approved scene image; (cx, cy) = focus point in 0..1, z0 -> z1 zoom
 const Scene = ({z0, z1, cx, cy, dur}: {z0: number; z1: number; cx: number; cy: number; dur: number}) => {
   const frame = useCurrentFrame();
@@ -144,15 +155,15 @@ export const KwentoEp3: React.FC = () => {
     <Seq a={1.6} b={4.2}><Scene z0={1.0} z1={1.08} cx={0.5} cy={0.62} dur={2.6} /></Seq>
     {/* cooks clip: only 1.2–4.0 s is clean (an extra girl appears later) */}
     {/* v2: scene v3 (fixed Tito face + laptop on the table); moving cooks clip dropped because it showed the old Tito */}
-    <Seq a={4.2} b={7.6}><Scene z0={1.45} z1={1.6} cx={0.14} cy={0.62} dur={3.4} /></Seq>
-    <Seq a={7.6} b={11.1}><Scene z0={1.45} z1={1.6} cx={0.3} cy={0.6} dur={3.5} /></Seq>
+    <Seq a={4.2} b={7.6}><CropClip src="kwento/noche-buena-cooks.mp4" offset={1.3} z={1.3} cx={0.6} cy={0.55} /></Seq>
+    <Seq a={7.6} b={11.1}><CropClip src="kwento/noche-buena-cooks.mp4" offset={4.4} z={1.35} cx={0.62} cy={0.55} /></Seq>
     <Seq a={11.1} b={18.8}><Clip src="kwento/noche-buena-tito-laptop-v3.mp4" /></Seq>
     <Seq a={18.8} b={20.6}><Shot src="kwento/ep3-still-26s.png" /></Seq>
     <Seq a={20.6} b={24.2}><Shot src="kwento/ep3-still-65s.png" /></Seq>
     <Seq a={24.2} b={31.8}><Shot src="kwento/ep3-still-86s.png" /></Seq>
     <Seq a={31.8} b={34.6}><Shot src="kwento/ep3-still-47s.png" /></Seq>
-    <Seq a={34.6} b={36.1}><Scene z0={1.5} z1={1.65} cx={0.86} cy={0.6} dur={1.5} /></Seq>
-    <Seq a={36.1} b={40.2}><Scene z0={1.1} z1={1.25} cx={0.45} cy={0.65} dur={4.1} /></Seq>
+    <Seq a={34.6} b={36.1}><CropClip src="kwento/noche-buena-ham.mp4" offset={3.4} z={2.2} cx={0.8} cy={0.5} /></Seq>
+    <Seq a={36.1} b={40.2}><CropClip src="kwento/noche-buena-ham.mp4" offset={0.9} z={2} cx={0.25} cy={0.5} /></Seq>
     <Seq a={40.2} b={S}><Clip src="fri/chibi-cta.mp4" /></Seq>
 
     <Audio src={staticFile('kwento/ep3-voice.wav')} />

@@ -55,3 +55,10 @@ Ilan kayo sa Noche Buena ngayong taon? I-type ang number 👇 Libreng prompt pac
 - **Draft v1:** `docs/media/kwento-ep3/kwento-ep3-draft-v1.mp4` (47.0 s) + `kwento-ep3-cover.jpg`. Remotion `src/KwentoEp3.tsx`. Opener = real plan table (who cooks what) + "NOCHE BUENA, WALANG GULO 🎄" + PACK; Tito in the yard with laptop; stills 26 → 65 → 86 → 47 s; Mang Ben/ham; Tito CTA. Waiting on Jeff.
 - Dec 15, ~1:30 AM: Jeff: laptop shouldn't float; Tito's face slightly different. Fixed the scene in Gemini (Angelcare) with both Tito references → `noche-buena-draft-3.jpg` (saved by Jeff as "Noche 2"). New Tito clip from it in Flow (`noche-buena-tito-laptop-v3.mp4`, ✅; last Flow credits of the day). Gemini ham clip came back landscape 1280×720 and reframed → rejected. Old cooks/ham clips dropped (old Tito, laptop on the bench edge); those beats are slow zooms on scene v3 for now.
 - **Draft v2:** `docs/media/kwento-ep3/kwento-ep3-draft-v2.mp4` (47.0 s, -13.9 LUFS). Waiting on Jeff. Option: remake moving cooks + ham clips from scene v3 after Flow credits reset.
+
+### Draft v3 (Dec 15): motion back
+Jeff: "why did the moving cora and may ... disappeared ... please add motion." Flow out of credits until its reset, so v3 reuses the earlier Flow clips, cropped in Remotion (`CropClip`) to keep the old Tito face and the extra pink-dress girl out of frame:
+- 4.2–11.1 s: `noche-buena-cooks.mp4` 1.3–7.9 s, zoom 1.3–1.35 on Aling May and Tita Cora talking.
+- 34.6–36.1 s: `noche-buena-ham.mp4` 3.4–4.9 s, zoom 2.2 on Mang Ben with the ham.
+- 36.1–40.2 s: `noche-buena-ham.mp4` 0.9–5.0 s, zoom 2 on Aling May laughing (only the back of Tito's head shows).
+Render `docs/media/kwento-ep3/kwento-ep3-draft-v3.mp4` (47.0 s, -13.9 LUFS); frame check passed. Waiting on Jeff.
