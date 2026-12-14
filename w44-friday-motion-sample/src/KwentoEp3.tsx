@@ -143,14 +143,16 @@ export const KwentoEp3: React.FC = () => {
     <Seq a={0} b={1.6}><Opener /></Seq>
     <Seq a={1.6} b={4.2}><Scene z0={1.0} z1={1.08} cx={0.5} cy={0.62} dur={2.6} /></Seq>
     {/* cooks clip: only 1.2–4.0 s is clean (an extra girl appears later) */}
-    <Seq a={4.2} b={7.0}><Clip src="kwento/noche-buena-cooks.mp4" offset={1.2} /></Seq>
-    <Seq a={7.0} b={11.1}><Scene z0={1.4} z1={1.5} cx={0.3} cy={0.6} dur={4.1} /></Seq>
-    <Seq a={11.1} b={18.8}><Clip src="kwento/noche-buena-tito-laptop-v2.mp4" /></Seq>
+    {/* v2: scene v3 (fixed Tito face + laptop on the table); moving cooks clip dropped because it showed the old Tito */}
+    <Seq a={4.2} b={7.6}><Scene z0={1.45} z1={1.6} cx={0.14} cy={0.62} dur={3.4} /></Seq>
+    <Seq a={7.6} b={11.1}><Scene z0={1.45} z1={1.6} cx={0.3} cy={0.6} dur={3.5} /></Seq>
+    <Seq a={11.1} b={18.8}><Clip src="kwento/noche-buena-tito-laptop-v3.mp4" /></Seq>
     <Seq a={18.8} b={20.6}><Shot src="kwento/ep3-still-26s.png" /></Seq>
     <Seq a={20.6} b={24.2}><Shot src="kwento/ep3-still-65s.png" /></Seq>
     <Seq a={24.2} b={31.8}><Shot src="kwento/ep3-still-86s.png" /></Seq>
     <Seq a={31.8} b={34.6}><Shot src="kwento/ep3-still-47s.png" /></Seq>
-    <Seq a={34.6} b={40.2}><Clip src="kwento/noche-buena-ham.mp4" /></Seq>
+    <Seq a={34.6} b={36.1}><Scene z0={1.5} z1={1.65} cx={0.86} cy={0.6} dur={1.5} /></Seq>
+    <Seq a={36.1} b={40.2}><Scene z0={1.1} z1={1.25} cx={0.45} cy={0.65} dur={4.1} /></Seq>
     <Seq a={40.2} b={S}><Clip src="fri/chibi-cta.mp4" /></Seq>
 
     <Audio src={staticFile('kwento/ep3-voice.wav')} />
