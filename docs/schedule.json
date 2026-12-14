@@ -1323,12 +1323,12 @@
           "boost": null
         },
         {
-          "day": "WED",
+          "day": "TUE",
           "title": "Tito AI Kwento EP2: 30 \"HM po?\", zero orders (reel)",
           "tag": "🎬 Reel · Kwento · 12 PM",
-          "note": "Aling May. Missed its Tue Dec 15, 7 PM slot; moved to Wed Dec 16, 12:00 PM PHT (lunch), Jeff Dec 15. v3 approved Dec 11: docs/media/kwento-ep2/kwento-ep2-draft-v3.mp4. Captions: content/series/tito-ai-kwento/ep02-captions.md. Same day as the 7 PM DLL reel. CTA: comment PACK.",
-          "date": "Dec 16",
-          "status": "ready",
+          "note": "Aling May. Moved from Tue Dec 15 7 PM to 12:00 PM PHT (lunch), Jeff Dec 15. FB + IG reels scheduled by Claude Code in Business Suite (Dec 15, 7:50 AM PHT), separate captions, no story. TikTok: Jeff (AI label on). v3: docs/media/kwento-ep2/kwento-ep2-draft-v3.mp4. Captions: content/series/tito-ai-kwento/ep02-captions.md. CTA: comment PACK.",
+          "date": "Dec 15",
+          "status": "scheduled",
           "url": null,
           "boost": null
         },
