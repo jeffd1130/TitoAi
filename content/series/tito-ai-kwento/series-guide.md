@@ -41,6 +41,13 @@ Jeff asked for a family element: an 11-year-old (Lillie), a high-schooler and a 
 | **Tita Cora** | His wife, early 50s, runs the carinderia kitchen, the real boss, sharp but sweet | Menus, food costs, recipes, staff |
 | **Bea** | Their daughter, 19, 2nd-year college, organized, tutors online part-time | Thesis/report outline, schedule, allowance, internship email |
 
+**Tito is part of the community, not a visitor (Jeff, Dec 14).** He lives in the compound (the house by the mango tree), and he shows up in daily life, not only when there's a problem:
+- He's at every salu-salo and is counted as family: "Tito" to all the kids, ninong of Lillie.
+- He eats at Tita Cora's carinderia ("suki"), buys banana chips from Aling May, and rides Mang Ben's tricycle.
+- He plays basketball with Mang Ben, Jun and Miguel on Sunday mornings, and loses.
+- He helps Bea with her internship email and checks Miguel's reviewer ("ikaw ang sumagot, ha").
+- In episodes, put Tito **in the scene with the characters** (same yard, same table), not only in separate chibi clips. Reuse the separate point/CTA clips only for the AI step and the ending.
+
 Light links: Mia and Bea are like sisters (Bea wants to be a VA too). Miguel plays basketball with Jun. Ma'am Joy taught Miguel and now teaches Lillie. Mang Ben drives Tita Cora to the palengke.
 
 Rules for the kids (non-negotiable): AI explains and quizzes; it does not do the homework, and every kid scene ends with them doing the work. Lillie never types into AI alone and never shares names, school or photos; adults handle accounts (follow each tool's age rules). All characters labeled fictional; no real children's faces or voices. Kids and spouses appear mostly in family/holiday episodes and as side characters, so the audience lanes stay the focus.

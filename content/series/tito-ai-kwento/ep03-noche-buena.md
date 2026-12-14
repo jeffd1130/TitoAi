@@ -1,7 +1,7 @@
 # Tito AI Kwento EP3: "Noche Buena sa Compound" (DRAFT, Dec 14, 2026)
 
 Status: draft for Jeff's review. **Wed Dec 23, 2026, 7:00 PM PHT** (replaces "Magkano ang rate mo?", which moves to January).
-Characters (all fictional; caption says so): Tito AI, Aling May, Tita Cora (new), Mia, plus Mang Ben, Sir Rommel, Bea, Miguel and Lillie in the scene shots.
+Characters (all fictional; caption says so): Tito AI (as one of the neighbors at the table, not only the narrator), Aling May, Tita Cora (new), Mia, plus Mang Ben, Sir Rommel, Bea, Miguel and Lillie in the scene shots.
 Audience: families and sellers (Class B/C), seasonal. Job: shares + PACK. Length: about 45 s.
 Payoff: Jeff's real **free Gemini** screen recording of the plan prompt below.
 Keepable: the "Noche Buena salu-salo plan" prompt, repeated on the Thu Dec 24 7 AM slides.
@@ -13,9 +13,9 @@ Hook (result first): the finished plan on screen + "NOCHE BUENA, WALANG GULO."
 |------|---------|-------|-----------|
 | 0–3 s | Finished plan from the recording (menu + time table), then cut to the compound yard at night, long table, parol | **Tito:** "Noche Buena para sa dalawang pamilya, plano na sa isang prompt." | "NOCHE BUENA, WALANG GULO 🎄" + "Comment PACK o i-tap ang link sa bio" (not over faces) |
 | 3–9 s | Aling May and Tita Cora in the yard, both talking at once (new clip from the Noche Buena scene image) | **Aling May:** "Cora, sino'ng magluluto ng ham? Isang kalan lang ako!" **Tita Cora:** "Ako'ng bahala sa pancit. Pero ang spaghetti?" | "2 PAMILYA. 1 KALAN. 😵" Badge "TITO AI KWENTO · EP3" after 2 s |
-| 9–14 s | Tito chibi (point at laptop) | **Tito:** "Teka lang. Ilagay natin kay Gemini: ilan tayo, budget, at sino'ng may ano." | "ILAN · BUDGET · SINO'NG MAY ANO" |
+| 9–14 s | Tito walks into the same yard with his laptop, between Aling May and Tita Cora (new clip from the Noche Buena scene, Tito in frame) | **Tito:** "Teka lang, mga kapitbahay. Ilagay natin kay Gemini: ilan tayo, budget, at sino'ng may ano." | "ILAN · BUDGET · SINO'NG MAY ANO" |
 | 14–30 s | **Jeff's screen recording** (free Gemini), stills held long enough to read | **Tito:** "Ayan: hati-hati ang ulam, may oras kung kailan lulutuin, at may task ang bawat isa. Si Lillie, sa kutsara at napkins, walang kutsilyo. Si Miguel, taga-kudkod ng keso. Si Bea, sa mango graham. Tantya lang ang presyo, i-check pa rin sa palengke." | "MENU · ORAS · TASK NG BAWAT ISA". Stills in order: `ep03-raw/noche-buena/stills/still-26s.png` (who cooks what), `still-47s.png` (₱2,000 bawat pamilya), `still-65s.png` (4 PM–12 MN timeline), `still-86s.png` (tasks incl. college). Extra: `still-32s.png` (cost per dish), `still-77s.png` (11:30 PM hain), `still-80s.png` (task list title). Show the whole phone screen, no crop. |
-| 30–35 s | Family scene: everyone at the table, Mang Ben already holding a plate (new clip) | **Mang Ben:** "Kakain na ba?" **Aling May:** "Mamayang alas-dose pa, Ben!" | "ALAS-DOSE PA, BEN 😂" |
+| 30–35 s | Family scene: everyone at the table **with Tito seated among them**, Mang Ben already holding a plate (new clip) | **Mang Ben:** "Kakain na ba?" **Aling May:** "Mamayang alas-dose pa, Ben! Ikaw rin, Tito, bawal pa!" | "ALAS-DOSE PA, BEN 😂" |
 | 35–45 s | Tito CTA clip | **Tito:** "Kayo, ilan kayo sa Noche Buena ngayong taon? I-type ang number. Libreng prompt pack? Comment pack." | PACK |
 
 ## Recording prompt for Jeff (free Gemini; screen recording)
