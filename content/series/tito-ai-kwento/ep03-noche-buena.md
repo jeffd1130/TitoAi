@@ -37,8 +37,8 @@ Start recording, paste, send, let it finish, scroll slowly once, stop. Truth che
 2. Whole table, Mang Ben with a plate (start frame: Noche Buena scene image).
 3. Tito point / CTA: reuse existing Tito clips.
 
-## Captions (draft)
-**TikTok:** Noche Buena, walang gulo 🎄 Comment PACK o i-tap ang link sa bio para sa libreng prompt pack. Ilagay kay Gemini (libre): ilan kayo, budget, at sino'ng may ano. Tantya lang ang presyo, i-check pa rin sa palengke. Ilan kayo sa Noche Buena? I-type ang number. (AI voice ang gamit dito. Kathang-isip na mga karakter.) #TitoAIPH #MgaPamangkin #AIParaSaAtin #NocheBuena #PaskoPH
+## Captions (draft; v4 Dec 15: first line uses the search words "Noche Buena plan", matching the video headline)
+**TikTok:** Noche Buena plan para sa 2 pamilya, sa 1 prompt 🎄 Comment PACK o i-tap ang link sa bio para sa libreng prompt pack. Ilagay kay Gemini (libre): ilan kayo, budget, at sino'ng may ano. Tantya lang ang presyo, i-check pa rin sa palengke. Ilan kayo sa Noche Buena? I-type ang number. (AI voice ang gamit dito. Kathang-isip na mga karakter.) #TitoAIPH #MgaPamangkin #AIParaSaAtin #NocheBuena #PaskoPH
 
 IG / FB: same, with "o kunin dito: bit.ly/titoaipack" on FB.
 
@@ -62,3 +62,10 @@ Jeff: "why did the moving cora and may ... disappeared ... please add motion." F
 - 34.6–36.1 s: `noche-buena-ham.mp4` 3.4–4.9 s, zoom 2.2 on Mang Ben with the ham.
 - 36.1–40.2 s: `noche-buena-ham.mp4` 0.9–5.0 s, zoom 2 on Aling May laughing (only the back of Tito's head shows).
 Render `docs/media/kwento-ep3/kwento-ep3-draft-v3.mp4` (47.0 s, -13.9 LUFS); frame check passed. Waiting on Jeff.
+
+### Draft v4 (Dec 15): EP1/EP2 lessons applied; moved to Sun Dec 20
+- EP1 (TikTok): most viewers left at 0:01; FB 48 of 240 reached 3 s, but those who stayed watched ~24 s. EP2 v3 fix: moving result-first opening, headline matching the voice. (EP2 not posted yet, so no EP2 numbers.)
+- v4 changes: the real Gemini plan now holds 0–4.2 s with two punch-ins (no still scene at 0:01–0:04); headline "NOCHE BUENA PLAN 🎄 / 2 PAMILYA · 1 PROMPT (LIBRE)" matches the voice and uses the search words; first caption line "Noche Buena plan para sa 2 pamilya, sa 1 prompt".
+- Kept: PACK line in the first 3 s, badge after 2 s, moving clips (v3), real recording stills, one-word number question at the end, AI voice + fictional label in captions.
+- Moved to Sun Dec 20, 7 PM (Jeff: Sat or Sun); companion slides Mon Dec 21, 7 AM (`content/2026-W52/01-mon-noche-buena-slides/`).
+Render: `docs/media/kwento-ep3/kwento-ep3-draft-v4.mp4` (47.0 s, -13.9 LUFS).

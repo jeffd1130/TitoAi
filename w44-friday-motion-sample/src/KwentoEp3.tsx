@@ -107,13 +107,16 @@ const PACK = 'Comment PACK o i-tap ang link sa bio';
 // result-first opener: the real plan table (who cooks what), punch-in from frame 0
 const Opener = () => {
   const frame = useCurrentFrame();
-  const z = interpolate(frame, [0, 8, 48], [1.18, 1.0, 1.04], clamp);
+  // punch-in on frame 0, slow push, second punch at 2.2 s when the voice says "isang prompt"
+  const z = interpolate(frame, [0, 8, 64, 72, 126], [1.18, 1.0, 1.05, 1.12, 1.16], clamp);
   const h = interpolate(frame, [6, 12], [0, 1], clamp);
+  const h2 = interpolate(frame, [66, 72], [0, 1], clamp);
   return <AbsoluteFill style={{background: `linear-gradient(180deg, ${navy} 0%, #16203A 100%)`}}>
     <div style={{position: 'absolute', left: 0, top: 560, width: 1080, height: 880, transform: `scale(${z})`, transformOrigin: '50% 40%'}}>
       <div style={{position: 'absolute', inset: 0, borderRadius: 24, overflow: 'hidden', outline: `6px solid ${gold}`, boxShadow: '0 20px 60px #000a'}}>
         <Img src={staticFile('kwento/ep3-plan-crop.png')} style={{width: 1080, display: 'block'}} /></div>
       <div style={{position: 'absolute', left: 520, top: 30, width: 420 * h, height: 760, border: `6px solid ${gold}`, borderRadius: 12, background: '#F59E0B22'}} />
+      <div style={{position: 'absolute', left: 30, top: 30, width: 470 * h2, height: 760, border: `6px solid ${teal}`, borderRadius: 12, background: '#0D948822'}} />
     </div>
     <div style={{position: 'absolute', left: 40, top: 1460, color: '#ffffffc0', font: '600 30px/1.3 Arial, sans-serif'}}>Gemini (libre) · sample na pamilya</div>
   </AbsoluteFill>;
@@ -151,8 +154,8 @@ export const KwentoEp3: React.FC = () => {
   const fadeOut = interpolate(frame, [f(S) - 9, f(S)], [1, 0], clamp);
   return <AbsoluteFill style={{backgroundColor: navy}}>
     <style>{`@font-face{font-family:'Bebas Neue';src:url(${staticFile('fri/BebasNeue-Regular.ttf')})}`}</style>
-    <Seq a={0} b={1.6}><Opener /></Seq>
-    <Seq a={1.6} b={4.2}><Scene z0={1.0} z1={1.08} cx={0.5} cy={0.62} dur={2.6} /></Seq>
+    {/* v4: real result held 0–4.2 s (EP1 lost viewers at 0:01 on a still scene) */}
+    <Seq a={0} b={4.2}><Opener /></Seq>
     {/* cooks clip: only 1.2–4.0 s is clean (an extra girl appears later) */}
     {/* v2: scene v3 (fixed Tito face + laptop on the table); moving cooks clip dropped because it showed the old Tito */}
     <Seq a={4.2} b={7.6}><CropClip src="kwento/noche-buena-cooks.mp4" offset={1.3} z={1.3} cx={0.6} cy={0.55} /></Seq>
@@ -169,8 +172,8 @@ export const KwentoEp3: React.FC = () => {
     <Audio src={staticFile('kwento/ep3-voice.wav')} />
 
     {/* headlines sit in the sky / on the yard floor, never on faces */}
-    <Top a={0} b={1.6} top={110}><Line bg={gold} c={navy} size={86}>NOCHE BUENA, WALANG GULO 🎄</Line><Line size={72}>PLANO SA 1 PROMPT (LIBRE)</Line><Small>{PACK}</Small></Top>
-    <Top a={1.6} b={4.2} top={140}><Line bg={gold} c={navy} size={86}>NOCHE BUENA, WALANG GULO 🎄</Line><Small>{PACK}</Small></Top>
+    {/* v4: headline matches the voice ("Noche Buena para sa dalawang pamilya, plano na sa isang prompt") + search words */}
+    <Top a={0} b={4.2} top={110}><Line bg={gold} c={navy} size={96}>NOCHE BUENA PLAN 🎄</Line><Line size={76}>2 PAMILYA · 1 PROMPT (LIBRE)</Line><Small>{PACK}</Small></Top>
     <Top a={4.2} b={11.1} top={140}><Line bg={coral} size={110}>2 PAMILYA. 1 KALAN. 😵</Line></Top>
     <Top a={11.1} b={18.8} top={140}><Line bg={teal} size={84}>ILAN · BUDGET · SINO'NG MAY ANO</Line></Top>
     <Top a={18.8} b={34.6} top={130}><Line bg={gold} c={navy} size={88}>MENU · ORAS · TASK</Line><Line size={64}>TANTYA LANG ANG PRESYO</Line></Top>

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "handle": "@tito.aiph",
   "base": "https://jeffd1130.github.io/TitoAi/",
   "weeks": [
@@ -1364,61 +1364,47 @@
         },
         {
           "day": "SUN",
-          "title": "★ Recap: 3 prompt ng linggong ito (+1 options)",
-          "tag": "🖼 Slides · option ★ · 7 AM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Recap: 3 prompt ng linggong ito · 2) 🖼 Slides: Uwi sa probinsya: packing + budget list. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "Tito AI Kwento EP3: Noche Buena plan sa 1 prompt (reel)",
+          "tag": "🎬 Reel · Kwento · 7 PM",
+          "note": "Moved from Wed Dec 23 (Jeff, Dec 15: post Sat or Sun; families plan before Dec 24). Replaces the Recap option. Draft v4 (motion back, real result held 0–4 s, headline matches the voice): docs/media/kwento-ep3/kwento-ep3-draft-v4.mp4. Waiting on Jeff's approval. CTA: comment PACK.",
           "date": "Dec 20",
-          "status": "planned",
+          "status": "draft",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Recap: 3 prompt ng linggong ito",
-            "Uwi sa probinsya: packing + budget list"
-          ]
+          "boost": null
         }
       ]
     },
     {
       "id": "W52",
       "range": "Dec 21–27",
-      "theme": "Christmas week · comment PACK · topic options (pick 1 per day)",
+      "theme": "Christmas week · slides only (reels on hold) · comment PACK",
       "boost": null,
       "posts": [
         {
           "day": "MON",
-          "title": "★ Last-minute regalo: personal na sulat sa 1 prompt (+2 options)",
-          "tag": "🎬 Reel · option ★ · 7–8 PM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: Last-minute regalo: personal na sulat sa 1 prompt · 2) 🎬 Reel: Biyahe pauwi: packing + budget list · 3) 🎬 Reel: Sari-sari: holiday inventory count. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "Noche Buena plan sa 1 prompt (slides, companion to EP3)",
+          "tag": "🖼 Slides · 7 AM",
+          "note": "Companion to EP3 (Sun Dec 20). 6 slides from Jeff's free Gemini recording: docs/media/w52-01-mon-noche-buena-slides/. Captions: content/2026-W52/01-mon-noche-buena-slides/drafts/captions.md. Waiting on Jeff. CTA: comment PACK.",
           "date": "Dec 21",
-          "status": "planned",
+          "status": "draft",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Last-minute regalo: personal na sulat sa 1 prompt",
-            "Biyahe pauwi: packing + budget list",
-            "Sari-sari: holiday inventory count"
-          ]
+          "boost": null
         },
         {
           "day": "TUE",
-          "title": "★ Companion slides ng Mon reel (+2 options)",
-          "tag": "🖼 Slides · option ★ · 7 AM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Companion slides ng Mon reel · 2) 🖼 Slides: 5 bagay na HINDI dapat i-paste sa AI ngayong Pasko · 3) 🖼 Slides: Uwi checklist (bus/barko/eroplano). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "Christmas letter kay Nanay sa 1 prompt (slides)",
+          "tag": "🖼 Slides · 7 AM",
+          "note": "Reels on hold this week (Jeff, Dec 15). 6 slides, real free Gemini output (sample details): docs/media/w52-02-tue-sulat-slides/. Captions: content/2026-W52/02-tue-sulat-slides/drafts/captions.md. Waiting on Jeff. CTA: comment PACK.",
           "date": "Dec 22",
-          "status": "planned",
+          "status": "draft",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Companion slides ng Mon reel",
-            "5 bagay na HINDI dapat i-paste sa AI ngayong Pasko",
-            "Uwi checklist (bus/barko/eroplano)"
-          ]
+          "boost": null
         },
         {
           "day": "WED",
-          "title": "Tito AI Kwento EP3: Noche Buena sa Compound",
-          "tag": "🎬 Reel · Kwento · 7 PM",
-          "note": "Two families (Santos + Dela Cruz) plan Noche Buena with free Gemini. Script: content/series/tito-ai-kwento/ep03-noche-buena.md. Needs Jeff's Gemini recording by Fri Dec 18. CTA: comment PACK.",
+          "title": "Holiday notice sa customer: 3 message, 1 prompt (slides)",
+          "tag": "🖼 Slides · 7 PM",
+          "note": "Takes the Wed slot (EP3 moved to Sun Dec 20; reels on hold). Online sellers (+ VAs). 6 slides, real free Gemini output (sample store): docs/media/w52-03-wed-holiday-notice-slides/. Captions: content/2026-W52/03-wed-holiday-notice-slides/drafts/captions.md. Waiting on Jeff. CTA: comment PACK.",
           "date": "Dec 23",
           "status": "draft",
           "url": null,
@@ -1426,9 +1412,9 @@
         },
         {
           "day": "THU",
-          "title": "Noche Buena salu-salo plan: the prompt (slides)",
-          "tag": "🖼 Slides · companion of EP3 · 7 AM",
-          "note": "Companion slides for Kwento EP3 with the Noche Buena plan prompt. CTA: comment PACK.",
+          "title": "No post (Christmas Eve) · Noche Buena slides moved to Mon Dec 21",
+          "tag": "— · off",
+          "note": "The Noche Buena plan slides post Mon Dec 21 instead, so families see them before Dec 24.",
           "date": "Dec 24",
           "status": "planned",
           "url": null,
@@ -1436,33 +1422,23 @@
         },
         {
           "day": "FRI",
-          "title": "★ Chibi greeting: 'Salamat, mga Pamangkin' (15 s) (+2 options)",
-          "tag": "🎬 Reel · option ★ · 7–8 PM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: Chibi greeting: 'Salamat, mga Pamangkin' (15 s) · 2) 🎬 Reel: Tanong ng tita sa reunion, sinagot ng AI · 3) 🎬 Reel: Aguinaldo tracker ng ninong/ninang. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "On hold: chibi greeting reel (reels paused this week)",
+          "tag": "⏸ Hold",
+          "note": "Reels on hold (Jeff, Dec 15). Ready reels kept for later: CJEF seminar reel (docs/media/w50-wed-seminar-diary/seminar-diary-v1.mp4, proposed Tue Jan 12) and Mia \"Magkano ang rate mo?\" (Jeff's recording done; clips and voice still to make).",
           "date": "Dec 25",
           "status": "planned",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Chibi greeting: 'Salamat, mga Pamangkin' (15 s)",
-            "Tanong ng tita sa reunion, sinagot ng AI",
-            "Aguinaldo tracker ng ninong/ninang"
-          ]
+          "boost": null
         },
         {
           "day": "SAT",
-          "title": "★ Leftover recipes: 3 ulam (+2 options)",
-          "tag": "🖼 Slides · option ★ · 7 AM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Leftover recipes: 3 ulam · 2) 🖼 Slides: Message sa seller para sa exchange/return · 3) 🖼 Slides: Aguinaldo log para sa anak. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "3 ulam mula sa tirang handa (slides)",
+          "tag": "🖼 Slides · 7 AM",
+          "note": "6 slides, real free Gemini output (unsafe \"taste it\" tip left out): docs/media/w52-06-sat-tira-slides/. Captions: content/2026-W52/06-sat-tira-slides/drafts/captions.md. Waiting on Jeff. CTA: comment PACK.",
           "date": "Dec 26",
-          "status": "planned",
+          "status": "draft",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Leftover recipes: 3 ulam",
-            "Message sa seller para sa exchange/return",
-            "Aguinaldo log para sa anak"
-          ]
+          "boost": null
         },
         {
           "day": "SUN",

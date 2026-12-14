@@ -1,0 +1,64 @@
+{
+  "title": "W52 Tue · Christmas letter kay Nanay sa 1 prompt (slides)",
+  "series": "W52 · Tuesday Dec 22, 7:00 AM PHT · lahat (regalong walang gastos)",
+  "captions": "content/2026-W52/02-tue-sulat-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "REGALONG WALANG GASTOS",
+      "headline": "Christmas letter kay Nanay",
+      "highlight": "sa 1 prompt, libre",
+      "body": "\"Hindi ko pa rin nakakalimutan kung paano mo ako inalagaan noong nagka-dengue ako noong Grade 5.\"",
+      "label": "Totoong Gemini output (libre) · sample na detalye",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · PALITAN ANG DETALYE",
+      "headline": "Ang prompt",
+      "prompt": "Gusto kong gumawa ng maikling Christmas letter para sa nanay ko, bilang regalo ngayong Pasko. Mga detalye (sample lang): 62 taon na siya, nagluluto ng sinigang tuwing Linggo, inalagaan ako noong nagka-dengue ako noong Grade 5, at hindi siya mahilig sa mahahabang salita.\n\nIsulat sa Taglish, 6 hanggang 8 pangungusap, mainit pero hindi OA. Gamitin LANG ang mga detalyeng binigay ko, huwag mag-imbento ng ibang alaala. Tapusin sa isang simpleng pangako para sa 2027.",
+      "chibi": "none",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS",
+      "headline": "Simple, pero tagos",
+      "list": [
+        "\"Ma, Merry Christmas! Alam kong hindi ka mahilig sa mahahabang salita...\"",
+        "\"Isa rin sa pinaka-favorite part ng week ko ang sinigang na niluluto mo tuwing Linggo.\"",
+        "\"Pagpasok ng 2027, ipinapangako kong mas magiging attentive at nandiyan palagi para sa'yo.\""
+      ],
+      "label": "Totoong Gemini output (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Ikaw ang may alaala",
+      "body": "Sabihin: \"Gamitin LANG ang mga detalyeng binigay ko.\" Kung wala ito, puwedeng mag-imbento ang AI ng alaalang hindi nangyari.",
+      "chibi": "surprised"
+    },
+    {
+      "bg": "cream",
+      "kicker": "BAGO IBIGAY",
+      "headline": "Gawin mong sa iyo",
+      "list": [
+        "Basahin nang malakas. Tunog mo ba?",
+        "Palitan ang salitang hindi mo talaga gagamitin.",
+        "Isulat sa card gamit ang sariling kamay.",
+        "Puwede rin kay Tatay, Lola o sa best friend mo."
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save para sa Pasko",
+      "highlight": "May 10 prompts pa sa pack",
+      "body": "Libreng prompt pack para sa trabaho, negosyo at bahay. Pagka-submit ng form, lalabas agad ang download link.",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio"
+    }
+  ]
+}

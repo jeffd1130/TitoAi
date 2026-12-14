@@ -1,0 +1,70 @@
+{
+  "title": "W52 Sat · 3 ulam mula sa tirang handa (slides)",
+  "series": "W52 · Saturday Dec 26, 7:00 AM PHT · lahat (bahay)",
+  "captions": "content/2026-W52/06-sat-tira-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "LIBRENG GEMINI · 1 PROMPT",
+      "headline": "3 ulam mula sa tirang handa",
+      "highlight": "dagdag na wala pang ₱200",
+      "list": [
+        "Cheesy Ham & Keso Fritters",
+        "Pancit Guisado w/ Repolyo & Egg",
+        "Baked Cheesy Spaghetti"
+      ],
+      "label": "Totoong Gemini output (libre)",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · PALITAN ANG TIRA",
+      "headline": "Ang prompt",
+      "prompt": "Natira sa Noche Buena namin: kalahating ham, 2 tasang spaghetti, isang bilao ng pancit, at kalahating keso de bola. 5 kami sa bahay.\n\nGumawa ka ng 3 ulam para bukas (tanghalian at hapunan) gamit ang mga tira, plus mura at madaling mabiling dagdag na sangkap (wala pang ₱200 lahat). Bawat ulam: pangalan, sangkap, at 4 hanggang 5 hakbang.\nDagdag: paano malalaman kung hindi na puwedeng kainin ang tira.\nMaikli at Taglish.",
+      "chibi": "none",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude"
+    },
+    {
+      "bg": "cream",
+      "kicker": "HALIMBAWA",
+      "headline": "Ham & keso fritters",
+      "list": [
+        "Haluin ang ham, keso de bola, itlog, harina at paminta.",
+        "Mag-init ng mantika sa katamtamang apoy.",
+        "Mag-scoop ng 1–2 kutsara, bahagyang patagin.",
+        "Iprito 2–3 minuto bawat side hanggang golden brown."
+      ],
+      "label": "Mula sa sagot ni Gemini (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Ilista ang tira at budget",
+      "body": "Sabihin kung ano ang natira, ilan kayo at magkano ang dagdag. Doon iaangkop ng AI ang ulam, para hindi ka na mamalengke nang malaki.",
+      "chibi": "surprised"
+    },
+    {
+      "bg": "cream",
+      "kicker": "SIRA NA BA ANG TIRA?",
+      "headline": "Safety first",
+      "list": [
+        "Maasim o panis ang amoy: itapon.",
+        "Slimy, mabula o may amag: huwag kainin.",
+        "I-reheat hanggang umuusok.",
+        "Kapag may duda: itapon na lang."
+      ],
+      "label": "Mula sa sagot ni Gemini (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save para bukas",
+      "highlight": "May 10 prompts pa sa pack",
+      "body": "Libreng prompt pack para sa trabaho, negosyo at bahay. Pagka-submit ng form, lalabas agad ang download link.",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio"
+    }
+  ]
+}

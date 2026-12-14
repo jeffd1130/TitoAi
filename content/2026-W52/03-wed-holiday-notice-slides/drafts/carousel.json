@@ -1,0 +1,64 @@
+{
+  "title": "W52 Wed · Holiday notice sa customer: 3 message, 1 prompt (slides)",
+  "series": "W52 · Wednesday Dec 23, 7:00 PM PHT · online sellers (+ VAs)",
+  "captions": "content/2026-W52/03-wed-holiday-notice-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "PARA SA ONLINE SELLERS",
+      "headline": "Holiday notice sa customer",
+      "highlight": "3 message, 1 prompt",
+      "body": "\"Hi po! Salamat sa pag-message. Sarado po kami mula Dec 24 hanggang Dec 26 at babalik sa Dec 27.\"",
+      "label": "Totoong Gemini output (libre) · sample na tindahan",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · PALITAN ANG PETSA",
+      "headline": "Ang prompt",
+      "prompt": "Online seller ako ng kakanin at ulam (sample na tindahan). Sarado kami Dec 24 hanggang 26, balik Dec 27. Huling order: Dec 23, 3 PM. Ang mga order pagkatapos nito, Dec 27 na ang delivery.\n\nGumawa ka ng:\n1. Maikling post para sa page namin.\n2. Auto-reply para sa Messenger.\n3. Sagot sa customer na nagtanong kung puwede pa siyang umorder para sa Dec 24.\n\nTaglish, magalang, maikli. Gamitin LANG ang info na binigay ko.",
+      "chibi": "none",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS",
+      "headline": "Tatlong handa nang i-paste",
+      "list": [
+        "Post: \"Heads up po! Sarado kami mula Dec 24 hanggang Dec 26, at babalik sa Dec 27.\"",
+        "Auto-reply: \"Huling order po ay Dec 23, 3 PM...\"",
+        "Sagot: \"Pasensya na po, sarado kami mula Dec 24 hanggang Dec 26 kaya wala pong delivery sa Dec 24.\""
+      ],
+      "label": "Totoong Gemini output (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Isang prompt, tatlong gamit",
+      "body": "Ilista sa iisang prompt ang lahat ng kailangan mo. Pare-pareho ang petsa sa post, auto-reply at sagot, kaya walang customer na malilito.",
+      "chibi": "teach"
+    },
+    {
+      "bg": "cream",
+      "kicker": "BAGO I-POST",
+      "headline": "I-check muna",
+      "list": [
+        "Tama ba ang petsa at oras ng huling order?",
+        "I-set ang auto-reply sa Messenger o Business Suite.",
+        "I-pin ang post hanggang bumalik ka.",
+        "VA ka? Palitan ng holiday schedule mo para sa client."
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save bago mag-Pasko",
+      "highlight": "May 10 prompts pa sa pack",
+      "body": "Libreng prompt pack para sa trabaho, negosyo at bahay. Pagka-submit ng form, lalabas agad ang download link.",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio"
+    }
+  ]
+}

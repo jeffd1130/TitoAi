@@ -1,0 +1,62 @@
+{
+  "title": "W52 Mon · Noche Buena plan sa 1 prompt (slides, companion to Kwento EP3)",
+  "series": "W52 · Monday Dec 21, 7:00 AM PHT · companion to EP3 (Sun Dec 20, 7 PM)",
+  "captions": "content/2026-W52/01-mon-noche-buena-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "LIBRENG GEMINI · 1 PROMPT",
+      "headline": "Noche Buena plan",
+      "highlight": "2 pamilya, ₱4,000",
+      "image": "w52mon/proof-menu.png",
+      "imageLabel": "Totoong Gemini (libre) · sample na pamilya",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · PALITAN ANG DETALYE",
+      "headline": "Ang prompt",
+      "prompt": "Mag-Noche Buena kami: 2 pamilya, 9 tao (5 matanda, 1 college, 1 high school, 1 batang 11 taon). Pareho kaming may isang kalan at isang oven toaster lang. Budget: ₱4,000 lahat.\nGusto namin: ham, spaghetti, pancit, isang dessert, at inumin.\n\nGumawa ka ng plano:\n1. Menu at kung sinong pamilya ang magluluto ng bawat isa (hati ang gastos).\n2. Oras ng pagluluto mula 4 PM hanggang 12 MN, para hindi sabay-sabay sa kalan.\n3. Isang madaling task para sa bawat isa, kasama ang mga bata (walang kutsilyo o kalan para sa 11 taon).\n4. Tantyang gastos kada ulam.\nMaikli at naka-table.",
+      "chibi": "none",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS",
+      "headline": "Oras sa kalan",
+      "highlight": "4 PM hanggang 12 MN",
+      "image": "w52mon/proof-oras.png",
+      "imageLabel": "Totoong Gemini output",
+      "body": "Hindi nagsasabay ang dalawang pamilya sa iisang kalan.",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Sabihin ang limitasyon",
+      "body": "Isang kalan, isang oven toaster, ₱4,000, at batang 11 taon na bawal sa kutsilyo at kalan. Kapag sinabi mo, doon iaangkop ng AI ang plano.",
+      "chibi": "surprised"
+    },
+    {
+      "bg": "cream",
+      "kicker": "BAGO SUNDIN",
+      "headline": "I-check muna",
+      "list": [
+        "Tantya lang ang presyo. I-check pa rin sa palengke.",
+        "Bilangin ulit ang tao. Sa amin, napansin ni Gemini na 8 lang pala ang nasa listahan.",
+        "May task ang bawat isa, pero ikaw pa rin ang bantay sa mga bata.",
+        "Palitan ang ulam at budget ayon sa pamilya mo."
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save para sa Dec 24",
+      "highlight": "May 10 prompts pa sa pack",
+      "body": "Libreng prompt pack para sa trabaho, negosyo at bahay. Pagka-submit ng form, lalabas agad ang download link.",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio"
+    }
+  ]
+}
