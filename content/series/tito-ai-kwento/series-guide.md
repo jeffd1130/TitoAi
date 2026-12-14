@@ -31,7 +31,7 @@ Jeff asked for a family element: an 11-year-old (Lillie), a high-schooler and a 
 | **Aling May** | Nanay, online seller (existing) | Seller problems |
 | **Mang Ben** | Her husband, early 50s, tricycle driver, jolly, always hungry, "bahala na" type | Budget, family chat messages, tricycle bookings |
 | **Mia** | Panganay, VA (existing); helps pay her siblings' tuition | VA problems |
-| **Migo** | Grade 10, 15, basketball and ML, hates essays | Reviewers, "explain it simpler" (never "do my homework") |
+| **Miguel** | Grade 10, 15, basketball and ML, hates essays | Reviewers, "explain it simpler" (never "do my homework") |
 | **Lillie** | Grade 5, 11, bunso, curious, asks "Tito, ano 'yan?" | Asks the questions viewers think; never uses AI alone |
 
 **The Dela Cruz family (Sir Rommel's carinderia)**
@@ -41,7 +41,7 @@ Jeff asked for a family element: an 11-year-old (Lillie), a high-schooler and a 
 | **Tita Cora** | His wife, early 50s, runs the carinderia kitchen, the real boss, sharp but sweet | Menus, food costs, recipes, staff |
 | **Bea** | Their daughter, 19, 2nd-year college, organized, tutors online part-time | Thesis/report outline, schedule, allowance, internship email |
 
-Light links: Mia and Bea are like sisters (Bea wants to be a VA too). Migo plays basketball with Jun. Ma'am Joy taught Migo and now teaches Lillie. Mang Ben drives Tita Cora to the palengke.
+Light links: Mia and Bea are like sisters (Bea wants to be a VA too). Miguel plays basketball with Jun. Ma'am Joy taught Miguel and now teaches Lillie. Mang Ben drives Tita Cora to the palengke.
 
 Rules for the kids (non-negotiable): AI explains and quizzes; it does not do the homework, and every kid scene ends with them doing the work. Lillie never types into AI alone and never shares names, school or photos; adults handle accounts (follow each tool's age rules). All characters labeled fictional; no real children's faces or voices. Kids and spouses appear mostly in family/holiday episodes and as side characters, so the audience lanes stay the focus.
 
