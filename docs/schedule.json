@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "handle": "@tito.aiph",
   "base": "https://jeffd1130.github.io/TitoAi/",
   "weeks": [
@@ -1192,7 +1192,7 @@
           "tag": "Carousel 6 slides · BPO workers · news",
           "note": "Extra news post. Sources: Context.ph (IMF), Philstar (IMD). Slides + captions: content/2026-W49/07-fri-imf-bpo-slides/. Approved by Jeff Dec 3. Scheduled by Claude Code Dec 3 on TikTok (photo mode, AI label on) + FB/IG (Meta Business Suite, no boost). Fri Dec 4, 12:30 PM PHT (Thu 8:30 PM PST). CTA: comment PACK.",
           "date": "Dec 4",
-          "status": "ready",
+          "status": "posted",
           "url": null,
           "boost": null
         },
@@ -1202,7 +1202,7 @@
           "tag": "Reel 30–45 s · job seekers · Gemini free",
           "note": "Series: content/series/libre-ai-totoong-trabaho/episodes.md. CTA: comment PROMPT (free prompt pack + waitlist form). Replaces 'Ginamit ng Anak Ko ang AI sa Assignment' (draft kept in its folder). Jeff screen-records the real free-tool run + voice. Nov 27: Jeff's voice in (raw/voice-jeff-clean.wav, denoised); all lines OK. Says 'Libre' in line 1: keep only if the Gemini recording is a free account. Waiting for the Gemini screen recording. Dec 3: v3 approved (CTA 'Comment PROMPT' on screen from frame 0) and scheduled by Claude Code for Fri Dec 4, 7:00 PM PHT (Fri 3:00 AM PST): TikTok (AI label on), FB + IG reels (separate captions). v2 scheduled posts deleted. Video: docs/media/w49-fri-ep6-cover-letter/ep6-cover-letter-v3.mp4.",
           "date": "Dec 4",
-          "status": "ready",
+          "status": "posted",
           "url": null,
           "boost": null
         },
@@ -1212,7 +1212,7 @@
           "tag": "Carousel 6 slides · families/OFW · scam call",
           "note": "PNP Nov 25: vishing #2 (354 cases). No live line. Slides: content/2026-W49/06-sat-bangko-call-slides/. Draft in Studio Approve & Post (Nov 27), waiting for Jeff. Post Sat Dec 5, 7:00 AM PHT (Fri 3:00 PM PST). CTA: follow. Dec 1: slide 1 hook changed to 'Akala mo, bangko mo ang tumawag? Hindi pala. Ibaba mo muna.'; captions open the same way. Approved by Jeff Dec 1; scheduled by Claude Code Dec 1 for Sat Dec 5, 7:00 AM PHT (Fri 3:00 PM PST): TikTok photo post (AI label on), FB photos + IG carousel (separate captions, no FB story).",
           "date": "Dec 5",
-          "status": "ready",
+          "status": "posted",
           "url": null,
           "boost": null
         }
@@ -1230,7 +1230,7 @@
           "tag": "Carousel 6 slides · free vs paid · B/A",
           "note": "Replaces the class-agenda carousel. Slide 1 proof = Jeff's free ChatGPT recording. Folder: content/2026-W50/01-mon-libre-o-bayad/. Approved by Jeff Dec 3. Scheduled by Claude Code Dec 3 on TikTok (photo mode, AI label on) + FB/IG (Meta Business Suite, no boost). Mon Dec 7, 8:00 PM PHT (Mon 4:00 AM PST). CTA: comment PACK.",
           "date": "Dec 7",
-          "status": "ready",
+          "status": "posted",
           "url": null,
           "boost": null
         },
@@ -1240,17 +1240,17 @@
           "tag": "Carousel 6 slides · small business · news (B/A)",
           "note": "Source: BusinessMirror Dec 2 (AI+ Connectivity Forum, Makati). Folder: content/2026-W50/02-tue-negosyo-slides/. Approved by Jeff Dec 3. Scheduled by Claude Code Dec 3 on TikTok (photo mode, AI label on, SOUND TEST: Commercial Library 'PRODUCTIVE DAY'; W50 Mon stays silent as the control) + FB/IG (Meta Business Suite, no boost). Tue Dec 8, 12:30 PM PHT (Mon 8:30 PM PST). CTA: comment PACK.",
           "date": "Dec 8",
-          "status": "ready",
+          "status": "posted",
           "url": null,
           "boost": null
         },
         {
           "day": "WED",
-          "title": "Seminar Diary (reel)",
-          "tag": "Reel 36 s · proof · A/B · Jeff's voice",
-          "note": "Video: docs/media/w50-wed-seminar-diary/seminar-diary-v1.mp4 (Jeff's voice, denoised, -14 LUFS; CJEF Day 1 footage, faces approved Dec 3; school not named). Captions: content/2026-W50/03-wed-seminar-diary/drafts/captions.md. Approved by Jeff Dec 3; scheduled by Claude Code Dec 3 on TikTok (AI label on) + FB/IG reels (no boost). Post Wed Dec 9, 7:00 PM PHT (Wed 3:00 AM PST). CTA: comment PACK.",
+          "title": "Tito AI Kwento EP1: \"Make it more professional\" (reel)",
+          "tag": "Reel 43 s · Kwento series pilot · AI voices · 7 PM",
+          "note": "Swapped in by Jeff Dec 9 for the Seminar Diary (diary moved to Jan, date TBD). Video: docs/media/kwento-ep1/kwento-ep1-draft-v3.mp4. Captions: content/series/tito-ai-kwento/ep01-captions.md. Jeff posts TikTok/IG; FB by Claude Code at Jeff's request. CTA: PACK.",
           "date": "Dec 9",
-          "status": "ready",
+          "status": "posted",
           "url": null,
           "boost": null
         },
@@ -1260,7 +1260,7 @@
           "tag": "Carousel 6 slides · guro · grading period",
           "note": "Jeff OK'd the idea Dec 3. Slides + captions: content/2026-W50/04-thu-guro-remarks-slides/. Draft in Studio Approve & Post, waiting for Jeff. Post Thu Dec 10, 7:00 AM PHT (Wed 3:00 PM PST). CTA: comment PACK. Codes, not student names.",
           "date": "Dec 10",
-          "status": "draft",
+          "status": "posted",
           "url": null,
           "boost": null
         },
@@ -1270,7 +1270,7 @@
           "tag": "Reel ~40 s · office teams (B/A) · free AI",
           "note": "Libre AI, Totoong Trabaho EP7 (Jeff picked Dec 3). Brief + prompt + script: content/2026-W50/05-fri-ep7-christmas-party/. Reel v1 (Jeff's voice + free Gemini run): docs/media/w50-fri-ep7-christmas-party/ep7-christmas-party-v1.mp4. Approved by Jeff Dec 3; scheduled by Claude Code for Fri Dec 11, 7:00 PM PHT (Fri 3:00 AM PST) on TikTok (AI label on), FB reel and IG reel. Post Fri Dec 11, 7:00 PM PHT (Fri 3:00 AM PST). CTA: comment PACK.",
           "date": "Dec 11",
-          "status": "ready",
+          "status": "posted",
           "url": null,
           "boost": null
         },
@@ -1280,7 +1280,7 @@
           "tag": "Carousel 6 slides · companion to EP7",
           "note": "Companion to EP7, from the same real free Gemini run (Gemini gave 4 games, so 4 not 5). Approved by Jeff Dec 3; scheduled for Sat Dec 12, 7:00 AM PHT (Fri 3:00 PM PST) on TikTok (photo mode, AI label on), IG carousel and FB photos. CTA: comment PACK.",
           "date": "Dec 12",
-          "status": "ready",
+          "status": "posted",
           "url": null,
           "boost": null
         },
@@ -1290,7 +1290,7 @@
           "tag": "Carousel 5 slides · budget · 7 AM",
           "note": "Prompt-only slides (no AI output shown). Folder: content/2026-W50/07-sun-grocery-slides/. Approved by Jeff Dec 9. CTA: PACK.",
           "date": "Dec 13",
-          "status": "ready",
+          "status": "posted",
           "url": null,
           "boost": null
         }
@@ -1308,7 +1308,7 @@
           "tag": "Reel 39 s · Legit Check Lunes · 8 PM",
           "note": "Gemini free recording + Finn AI voice. docs/media/w51-mon-payroll-reel/. Approved Dec 9. Scheduled by Jeff Dec 9 (TikTok, IG, FB).",
           "date": "Dec 14",
-          "status": "ready",
+          "status": "posted",
           "url": null,
           "boost": null
         },
