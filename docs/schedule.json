@@ -1324,6 +1324,16 @@
         },
         {
           "day": "WED",
+          "title": "Tito AI Kwento EP2: 30 \"HM po?\", zero orders (reel)",
+          "tag": "🎬 Reel · Kwento · 12 PM",
+          "note": "Aling May. Missed its Tue Dec 15, 7 PM slot; moved to Wed Dec 16, 12:00 PM PHT (lunch), Jeff Dec 15. v3 approved Dec 11: docs/media/kwento-ep2/kwento-ep2-draft-v3.mp4. Captions: content/series/tito-ai-kwento/ep02-captions.md. Same day as the 7 PM DLL reel. CTA: comment PACK.",
+          "date": "Dec 16",
+          "status": "ready",
+          "url": null,
+          "boost": null
+        },
+        {
+          "day": "WED",
           "title": "Buong linggong DLL, isang prompt (reel)",
           "tag": "Reel 46 s · Guro Miyerkules · 7 PM",
           "note": "Gemini free recording (real MATATAG standards) + Finn AI voice. docs/media/w51-wed-dll-reel/. Approved Dec 9. Scheduled by Jeff Dec 9 (TikTok, IG, FB).",
