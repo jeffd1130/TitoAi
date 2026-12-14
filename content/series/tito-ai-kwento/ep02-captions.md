@@ -2,7 +2,7 @@
 
 Video: `docs/media/kwento-ep2/kwento-ep2-draft-v3.mp4` (43.2 s, cover `kwento-ep2-draft-v3-cover.jpg`). **v3 (Dec 11): moving opening (punch-in zoom, gold highlights on the price and "To order" lines, headline "30 HM PO? · 0 ORDERS / ITO ANG SAGOT" to match the voice). Approved by Jeff, Dec 11.** v2 was approved earlier Dec 11; v3 replaces it after the EP1 check (most TikTok viewers left at 0:01; FB 48 of 240 views reached 3 s).
 AI voices (Aling May = Jori, Tito = Finn, Google AI Studio). Aling May and her shop are fictional. The payoff is Jeff's real free Gemini recording ("Upgrade" visible = free account), so "libre" is accurate. Clipboard area in the recording is blacked out and the profile photo blurred.
-Posting: was Tue Dec 15, 7:00 PM PHT. **Moved to Tue Dec 15, 12:00 PM PHT** (lunch, Jeff Dec 15). FB + IG reels scheduled by Claude Code in Business Suite at Jeff's request (upload copy under 10 MB, same edit). TikTok: Jeff. IG: post the reel from the app with an Instagram trending sound (Dec 10 IG plan; Trial not available until IG has 200 followers).
+Posting: was Tue Dec 15, 7:00 PM PHT. **Moved to Tue Dec 15, 12:00 PM PHT** (lunch, Jeff Dec 15). FB + IG reels scheduled by Claude Code in Business Suite at Jeff's request (upload copy under 10 MB, same edit). TikTok also scheduled by Claude Code (AI-generated label on). All three at 12:00 PM. IG: post the reel from the app with an Instagram trending sound (Dec 10 IG plan; Trial not available until IG has 200 followers).
 
 ## TikTok
 Sagot sa HM po gamit ang AI (libre) 🛒 Libreng prompt pack: comment PACK o i-tap ang link sa bio.
