@@ -1,0 +1,49 @@
+# Tito AI Kwento EP3: "Noche Buena sa Compound" (DRAFT, Dec 14, 2026)
+
+Status: draft for Jeff's review. **Wed Dec 23, 2026, 7:00 PM PHT** (replaces "Magkano ang rate mo?", which moves to January).
+Characters (all fictional; caption says so): Tito AI, Aling May, Tita Cora (new), Mia, plus Mang Ben, Sir Rommel, Bea, Migo and Lillie in the scene shots.
+Audience: families and sellers (Class B/C), seasonal. Job: shares + PACK. Length: about 45 s.
+Payoff: Jeff's real **free Gemini** screen recording of the plan prompt below.
+Keepable: the "Noche Buena salu-salo plan" prompt, repeated on the Thu Dec 24 7 AM slides.
+Hook (result first): the finished plan on screen + "NOCHE BUENA, WALANG GULO."
+
+## Beats
+
+| Time | Picture | Voice | On screen |
+|------|---------|-------|-----------|
+| 0–3 s | Finished plan from the recording (menu + time table), then cut to the compound yard at night, long table, parol | **Tito:** "Noche Buena para sa dalawang pamilya, plano na sa isang prompt." | "NOCHE BUENA, WALANG GULO 🎄" + "Comment PACK o i-tap ang link sa bio" (not over faces) |
+| 3–9 s | Aling May and Tita Cora in the yard, both talking at once (new clip from the Noche Buena scene image) | **Aling May:** "Cora, sino'ng magluluto ng ham? Isang kalan lang ako!" **Tita Cora:** "Ako'ng bahala sa pancit. Pero ang spaghetti?" | "2 PAMILYA. 1 KALAN. 😵" Badge "TITO AI KWENTO · EP3" after 2 s |
+| 9–14 s | Tito chibi (point at laptop) | **Tito:** "Teka lang. Ilagay natin kay Gemini: ilan tayo, budget, at sino'ng may ano." | "ILAN · BUDGET · SINO'NG MAY ANO" |
+| 14–30 s | **Jeff's screen recording** (free Gemini), stills held long enough to read | **Tito:** "Ayan: hati-hati ang ulam, may oras kung kailan lulutuin, at may task ang bawat isa. Si Lillie, sa mesa. Si Migo, sa yelo. Si Bea, sa dessert. Tantya lang ang presyo, i-check pa rin sa palengke." | "MENU · ORAS · TASK NG BAWAT ISA" |
+| 30–35 s | Family scene: everyone at the table, Mang Ben already holding a plate (new clip) | **Mang Ben:** "Kakain na ba?" **Aling May:** "Mamayang alas-dose pa, Ben!" | "ALAS-DOSE PA, BEN 😂" |
+| 35–45 s | Tito CTA clip | **Tito:** "Kayo, ilan kayo sa Noche Buena ngayong taon? I-type ang number. Libreng prompt pack? Comment pack." | PACK |
+
+## Recording prompt for Jeff (free Gemini; screen recording)
+```
+Mag-Noche Buena kami: 2 pamilya, 9 tao (5 matanda, 1 college, 1 high school, 1 batang 11 taon). Pareho kaming may isang kalan at isang oven toaster lang. Budget: ₱4,000 lahat.
+Gusto namin: ham, spaghetti, pancit, isang dessert, at inumin.
+
+Gumawa ka ng plano:
+1. Menu at kung sinong pamilya ang magluluto ng bawat isa (hati ang gastos).
+2. Oras ng pagluluto mula 4 PM hanggang 12 MN, para hindi sabay-sabay sa kalan.
+3. Isang madaling task para sa bawat isa, kasama ang mga bata (walang kutsilyo o kalan para sa 11 taon).
+4. Tantyang gastos kada ulam.
+Maikli at naka-table.
+```
+Start recording, paste, send, let it finish, scroll slowly once, stop. Truth check: say "libre" only if the free account shows ("Upgrade" visible). Caption: "Tantya lang ang presyo. Sample na pamilya lang."
+
+## Clips needed (Flow, ~3 clips = 30 credits)
+1. Aling May + Tita Cora arguing (start frame: Noche Buena scene image, cropped to the two of them).
+2. Whole table, Mang Ben with a plate (start frame: Noche Buena scene image).
+3. Tito point / CTA: reuse existing Tito clips.
+
+## Captions (draft)
+**TikTok:** Noche Buena, walang gulo 🎄 Comment PACK o i-tap ang link sa bio para sa libreng prompt pack. Ilagay kay Gemini (libre): ilan kayo, budget, at sino'ng may ano. Tantya lang ang presyo, i-check pa rin sa palengke. Ilan kayo sa Noche Buena? I-type ang number. (AI voice ang gamit dito. Kathang-isip na mga karakter.) #TitoAIPH #MgaPamangkin #AIParaSaAtin #NocheBuena #PaskoPH
+
+IG / FB: same, with "o kunin dito: bit.ly/titoaipack" on FB.
+
+## Seed comment (pin)
+Ilan kayo sa Noche Buena ngayong taon? I-type ang number 👇 Libreng prompt pack: comment PACK o i-tap ang link sa bio.
+
+## Build log
+- Dec 14: drafted after Jeff's go-ahead (Noche Buena scene, two families). Waiting on: character images approval, Jeff's recording (by Fri Dec 18).
