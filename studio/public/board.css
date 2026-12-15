@@ -261,3 +261,7 @@ a.thumb.vid { text-decoration: none; color: inherit; }
 .task b { display: block; font-size: 14px; color: #1E1E1E; font-weight: 600; }
 .task em { display: block; font-style: normal; font-size: 12px; color: #777; margin-top: 2px; }
 .task.done b { text-decoration: line-through; color: #999; }
+
+/* Side panel close button on desktop too (Jeff, Dec 15) */
+.fg-has-sel .fg-x { display: flex; align-items: center; justify-content: center; position: sticky; top: 0; float: right; margin: -4px -6px 4px 8px; width: 30px; height: 30px; border-radius: 8px; background: #F2F2F2; color: #333; font-size: 20px; z-index: 2; }
+.fg-has-sel .fg-x:hover { background: #E4E4E4; }
