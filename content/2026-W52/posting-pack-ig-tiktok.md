@@ -1,6 +1,6 @@
 # W52 slides: Instagram + TikTok posting pack
 
-Facebook is already scheduled in Business Suite (7 AM / Wed 7 PM). Post these on IG and TikTok with a sound. TikTok: photo mode, add the title below, AI-generated content label on (the chibi is AI-made).
+Facebook and Instagram are both scheduled in Business Suite (7 AM; Wed 7 PM), silent. Don't post IG again: once it's live, add music in the IG app if it lets you. TikTok: Jeff posts or schedules from the app with a sound. The IG captions below are for reference only. TikTok: photo mode, add the title below, AI-generated content label on (the chibi is AI-made).
 
 ## Mon Dec 21, 7:00 AM · Noche Buena
 Slides: docs/media/w52-01-mon-noche-buena-slides/slide-1..6.png
