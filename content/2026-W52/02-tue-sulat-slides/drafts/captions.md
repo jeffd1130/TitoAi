@@ -1,6 +1,9 @@
 # W52 Tue Dec 22, 7:00 AM PHT · Christmas letter kay Nanay sa 1 prompt (slides)
 Proof: real free Gemini output, run by Claude Code Dec 15 (`raw/gemini-output.md`); sample details. Optional: Jeff re-runs it on his phone for a screenshot. TikTok gets a music-library sound in the app.
 
+## TikTok title
+Christmas letter kay Nanay gamit ang AI (libre)
+
 ## TikTok
 Christmas letter para kay Nanay, sa 1 prompt (libre) 💌 Comment PACK o i-tap ang link sa bio para sa libreng prompt pack. Ikaw ang magbibigay ng alaala, si AI ang aayos ng salita. Isulat mo sa card gamit ang sariling kamay. Para kanino mo isusulat? #TitoAIPH #MgaPamangkin #AIParaSaAtin #ChristmasGiftIdeas #PaskoPH
 

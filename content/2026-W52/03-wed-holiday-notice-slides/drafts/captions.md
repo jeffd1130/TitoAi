@@ -1,6 +1,9 @@
 # W52 Wed Dec 23, 7:00 PM PHT · Holiday notice sa customer: 3 message, 1 prompt (slides)
 Takes the Wed slot (reels on hold, Jeff Dec 15). Audience: online sellers (+ VAs). Proof: real free Gemini output, run by Claude Code Dec 15 (`raw/gemini-output.md`); sample store. Post earlier (Tue night or Wed morning) if Jeff wants sellers to use it before Dec 24. TikTok gets a music-library sound in the app.
 
+## TikTok title
+Holiday notice sa customer gamit ang AI, 1 prompt
+
 ## TikTok
 Holiday notice sa customer: post, auto-reply at sagot sa 1 prompt 🎄 Comment PACK o i-tap ang link sa bio para sa libreng prompt pack. Ilagay ang petsa ng sarado, huling order at kailan ang delivery. Tama ba ang petsa? Ikaw pa rin ang mag-check. Sarado ka ba sa Pasko? Oo o hindi? #TitoAIPH #MgaPamangkin #AIParaSaAtin #OnlineSellerPH #SmallBusinessPH
 
