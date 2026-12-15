@@ -533,6 +533,10 @@ function listSchedule() {
 }
 
 const HANDOFF_DIR = path.join(ROOT, 'handoff', 'flow');
+// Jeff's task list (Dec 15): shown under "Waiting on you". Read from disk each time so Claude Code can edit data/tasks.json directly.
+const TASKS_FILE = path.join(DATA, 'tasks.json');
+function listTasks() { return loadJSON(TASKS_FILE, []); }
+function saveTasks(list) { fs.writeFileSync(TASKS_FILE, JSON.stringify(list, null, 1)); broadcast({type: 'tasks'}); }
 const HANDOFF_STATE_FILE = path.join(DATA, 'handoffs-state.json');
 const handoffState = loadJSON(HANDOFF_STATE_FILE, {});
 fs.mkdirSync(HANDOFF_DIR, {recursive: true});
@@ -759,6 +763,7 @@ const server = http.createServer((req, res) => {
   if (req.method === 'GET' && p === '/api/business') return json(res, 200, businessInfo() || {});
   if (req.method === 'GET' && p === '/api/schedule') return json(res, 200, listSchedule());
   if (req.method === 'GET' && p === '/api/handoffs') return json(res, 200, listHandoffs());
+  if (req.method === 'GET' && p === '/api/tasks') return json(res, 200, listTasks());
   if (req.method === 'GET' && p === '/api/board') return json(res, 200, board);
   if (req.method === 'GET' && p === '/api/hub') return json(res, 200, hubInfo());
   if (req.method === 'GET' && p === '/api/posts') return json(res, 200, listPosts());
@@ -785,6 +790,12 @@ const server = http.createServer((req, res) => {
       if (p === '/api/main') {                                // talk to the chief of staff
         const r = talkToMain(String(b.text || '').trim(), {newChat: b.newChat, chatId: b.chatId});
         return r.error ? json(res, r.code, {error: r.error}) : json(res, 200, r.run);
+      }
+      if ((m = p.match(/^\/api\/tasks\/([\w.-]+)\/(done|reopen)$/))) {
+        const list = listTasks(), t = list.find((x) => x.id === m[1]);
+        if (!t) return json(res, 404, {error: 'no task'});
+        t.done = m[2] === 'done'; t.doneAt = t.done ? Date.now() : undefined;
+        saveTasks(list); return json(res, 200, t);
       }
       if ((m = p.match(/^\/api\/handoffs\/([\w.-]+)\/(claude|done|reopen)$/))) {
         const h = listHandoffs().find((x) => x.id === m[1]);

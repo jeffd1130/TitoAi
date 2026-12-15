@@ -9,11 +9,10 @@
 
   // ---------- frames (world coordinates) ----------
   const FRAMES = [
-    {id: 'updates', name: 'Updates · agents + waiting on you', x: 0, y: 0, w: 1720, h: 360},
+    {id: 'updates', name: 'Waiting on you · your tasks', x: 0, y: 0, w: 1720, h: 360},
     {id: 'insights', name: 'Numbers', x: 0, y: 420, w: 1720, h: 540},
     {id: 'flow', name: 'Workflow · live', x: 0, y: 2530, w: 1720, h: 720},
-    {id: 'handoff', name: 'Flow clip inbox', x: 0, y: 3310, w: 840, h: 280},
-    {id: 'approve', name: 'Your approvals · final only', x: 880, y: 3310, w: 840, h: 280},
+    // Flow clip inbox + approvals frames removed Dec 15 (Jeff): approvals show under Waiting on you and in Approve & Post.
     {id: 'cal', name: 'Content calendar', x: 0, y: 1020, w: 1720, h: 1450},
   ];
 
@@ -59,15 +58,13 @@
       '<div class="fg-ph mt">Sticky notes</div><div id="fgNoteLayers"></div>' +
       '<div class="fg-ph mt">Shortcuts</div><div class="fg-keys">Drag or scroll to move<br>⌘ + scroll or pinch to zoom<br>Double-click to add a sticky<br>Press 1 to fit</div>';
     $('#fb-updates').innerHTML = `<div class="ins upd"><div class="ins-col fg-scroll"><div class="fg-ph">⏳ Waiting on you</div><div id="updPending"></div></div>
-      <div class="ins-col fg-scroll"><div class="fg-ph">🤖 Agent activity</div><div id="updActivity"></div></div></div>`;
+      <div class="ins-col fg-scroll"><div class="fg-ph">✅ Your tasks</div><div id="updTasks"></div></div></div>`;
     // Workflow frame
     $('#fb-flow').innerHTML = `<svg class="fg-edges" id="fgEdges" width="1720" height="660"></svg>
       <div class="lane-label" style="left:870px;top:18px">VIDEO LANE · Flow first, Gemini after credits</div>
       <div class="lane-label" style="left:870px;top:478px">CAROUSEL FALLBACK · no video credits</div>
       <div id="fgNodes"></div>`;
-    $('#fb-handoff').innerHTML = '<div class="fg-scroll hand-list" id="handList"></div>';
     $('#fb-insights').innerHTML = '<div class="ins" id="insBody"><div class="hand-empty">Loading results…</div></div>';
-    $('#fb-approve').innerHTML = '<div class="fg-scroll appr-list" id="apprList"></div>';
     $('#fb-cal').innerHTML = `<div class="cal-head"><button class="fg-btn" id="calPrev">‹</button><h3 id="calTitle"></h3><button class="fg-btn" id="calNext">›</button>
       <button class="fg-btn" id="calToday">Today</button><span class="cal-legend"><i class="st-posted"></i>Posted <i class="st-scheduled"></i>Scheduled <i class="st-ready"></i>Ready <i class="st-draft"></i>Draft <i class="st-planned"></i>Planned</span></div>
       <div class="cal-grid" id="calGrid"></div>`;
@@ -136,6 +133,7 @@
   // ---------- handoff ----------
   async function loadHandoffs() { B.handoffs = await api('/api/handoffs'); renderHandoffs(); renderNodes(); renderUpdates(); }
   function renderHandoffs() {
+    if (!$('#handList')) return;
     const LBL = {new: 'New clip', 'with-claude': 'With Claude', done: 'Done'};
     $('#handList').innerHTML = B.handoffs.map((h) => {
       const st = h.state.status || 'new';
@@ -157,9 +155,9 @@
     const soon = new Date(Date.now() + (8 + 7 * 24) * 3600e3).toISOString().slice(0, 16);
     const item = (icon, text, sub, attrs) => `<div class="upd-item" ${attrs}><span>${icon}</span><div><b>${esc(text)}</b><em>${esc(sub)}</em></div></div>`;
     const pending = [
-      ...pendingVideos().map((r) => item('🎬', `Approve video: ${r.title}`, `${who(r.agent)} · ${ago(r.updatedAt)}`, `data-zoom="approve"`)),
+      ...pendingVideos().map((r) => item('🎬', `Approve video: ${r.title}`, `${who(r.agent)} · ${ago(r.updatedAt)}`, `data-goto-post=""`)),
       ...pendingPosts().map((p) => item('📝', `Approve post: ${p.title}`, p.slot ? `Post on ${fmtPHT(p.slot)} PHT` : (p.series || ''), `data-goto-post="${esc(p.id)}"`)),
-      ...B.handoffs.filter((h) => (h.state.status || 'new') === 'new').map((h) => item('🎥', `New Flow clip: ${h.id}`, 'Press Hand to Claude', 'data-zoom="handoff"')),
+      ...B.handoffs.filter((h) => (h.state.status || 'new') === 'new').map((h) => item('🎥', `New Flow clip: ${h.id}`, 'Claude Code checks it', 'data-zoom="flow"')),
       ...(B.schedule || []).filter((p) => p.status === 'planned' && p.date >= today && p.date <= soon.slice(0, 10) && !/^TBD/.test(p.title))
         .map((p) => item('🛠️', `Not made yet: ${p.title}`, `Posts ${p.date.slice(5)} · ask Claude Code to make it`, 'data-zoom="cal"')),
       // "Post it yourself" items removed Dec 15 (Jeff): the calendar shows what's scheduled and posted.
@@ -167,20 +165,31 @@
         .map((r) => item('❗', `Failed: ${r.title}`, `${who(r.agent)} · ${ago(r.updatedAt)} · retry or ask Tito AI`, `data-goto="${r.id}"`)),
     ];
     $('#updPending').innerHTML = pending.join('') || '<div class="hand-empty">Nothing waiting on you. 🎉</div>';
-    const RETIRED = ['tito-publisher'];
-    const feed = [
-      ...Object.values(state.runs).filter((r) => !RETIRED.includes(r.agent)).map((r) => ({at: r.updatedAt, html: item(r.status === 'running' ? '🟢' : r.status === 'failed' ? '🔴' : '⚪', `${who(r.agent)} · ${r.title.replace(/^\[[^\]]*\]\s*/, '')}`,
-        `${STATUS_LABEL[r.status] || r.status} · ${ago(r.updatedAt)}`, r.agent === 'tito-main' ? 'data-goto-main' : `data-goto="${r.id}"`)})),
-      ...(B.activity || []).map((a) => ({at: a.at, html: item('⚪', `${a.emoji} ${a.who} · ${a.title}`, `${a.status === 'done' ? 'Done' : a.status} · ${ago(a.at)}`, a.files[0] ? `data-open-file="${esc(a.files[0])}"` : `data-zoom="flow"`)})),
-    ].sort((a, b) => b.at - a.at).slice(0, 12);
-    $('#updActivity').innerHTML = feed.map((f) => f.html).join('') || '<div class="hand-empty">No agent activity yet.</div>';
+    renderTasks();
   }
+
+  // Jeff's task list (studio/data/tasks.json): tick to mark done; done items stay 2 days, then hide.
+  async function loadTasks() { B.tasks = await api('/api/tasks'); renderTasks(); }
+  function fmtDue(d) { return new Date(d.length > 10 ? d + ':00+08:00' : d + 'T12:00:00+08:00').toLocaleString('en-US', {timeZone: 'Asia/Manila', weekday: 'short', month: 'short', day: 'numeric', ...(d.length > 10 ? {hour: 'numeric', minute: '2-digit'} : {})}); }
+  function renderTasks() {
+    if (!$('#updTasks')) return;
+    const list = (B.tasks || []).filter((t) => !t.done || Date.now() - (t.doneAt || 0) < 2 * 864e5)
+      .sort((a, b) => (!!a.done - !!b.done) || String(a.due || '9').localeCompare(String(b.due || '9')));
+    $('#updTasks').innerHTML = list.map((t) => `<label class="task ${t.done ? 'done' : ''}"><input type="checkbox" data-task="${esc(t.id)}" ${t.done ? 'checked' : ''}>
+      <div><b>${esc(t.title)}</b>${t.due || t.note ? `<em>${t.due ? esc(fmtDue(t.due)) : ''}${t.due && t.note ? ' · ' : ''}${esc(t.note || '')}</em>` : ''}</div></label>`).join('')
+      || '<div class="hand-empty">No tasks. 🎉</div>';
+  }
+  document.addEventListener('change', async (e) => {
+    const c = e.target.closest('[data-task]'); if (!c) return;
+    try { await api(`/api/tasks/${c.dataset.task}/${c.checked ? 'done' : 'reopen'}`, {}); loadTasks(); } catch (err) { toast(err.message); c.checked = !c.checked; }
+  });
 
   // ---------- approvals (final only) ----------
   const link = (f) => `${location.origin}${fileUrl(f)}`;
   const linkBox = (f) => `<a class="thumb vid" href="${esc(link(f))}" target="_blank" rel="noopener" title="Open video">🔗</a>`;
   const linkRow = (f) => `<p class="appr-link"><a href="${esc(link(f))}" target="_blank" rel="noopener">${esc(f.split('/').pop())}</a></p>`;
   function renderApprovals() {
+    if (!$('#apprList')) return;
     const posts = pendingPosts(), vids = pendingVideos();
     $('#apprList').innerHTML = [
       ...vids.map((r) => `<div class="appr">${r.files[0] ? linkBox(r.files[0]) : '<div class="thumb vid">🎬</div>'}<div class="hb"><b>${esc(r.title)}</b><span class="pill st-draft">Final video</span>
@@ -312,8 +321,8 @@
       if (id === 'flow') html += `<div class="fg-ph mt">How Claude Code makes clips</div><ol class="ins-ol"><li>Kuya Sulat writes <code>drafts/flow-prompts.md</code> (one 8s shot per prompt).</li><li>In Claude Code, ask: <i>Make the Flow clips for &lt;slot&gt;</i>. It drives Google Flow in your Tito AI Chrome profile (Veo 3.1 Lite, 9:16, x1, silent ON, approved chibi as Ingredient), then Gemini only after Flow credits run out.</li><li>Each clip lands in <code>handoff/flow/</code> with a same-name <code>.md</code> note. Drifted clips are rejected and regenerated.</li></ol><button class="fg-btn mt" data-copy-flow>Copy Flow prompt</button>`;
       if (id === 'voice') html += '<p class="fg-muted">Claude Code makes the voiceover in Google AI Studio (free Gemini TTS, voice Finn, warm Filipino tito Taglish), checks every word, levels it to -14 LUFS and times the captions. Captions say "AI voice ang gamit dito." Your own recording replaces it whenever you send one.</p>';
       if (id === 'screen-rec') html += '<p class="fg-muted">You record the real AI run (phone or Snagit) and send the file. Claude Code shows the whole window, uncropped, between moving chibi clips. Say "libre" only if it was a free account.</p>';
-      if (id === 'claude') html += '<p class="fg-muted">Claude Code owns the finish: checks the chibi frames, places the file, writes captions, renders and sends it to Lola Suri.</p><button class="fg-btn primary mt" data-zoom="handoff">Open clip inbox</button>';
-      if (id === 'final') html += '<p class="fg-muted">You approve only finished videos and posts. Everything before that flows on automatically.</p><button class="fg-btn primary mt" data-zoom="approve">Open approvals</button>';
+      if (id === 'claude') html += '<p class="fg-muted">Claude Code owns the finish: checks the chibi frames, places the file, writes captions, renders and sends it to Lola Suri.</p>';
+      if (id === 'final') html += '<p class="fg-muted">You approve only finished videos and posts. Everything before that flows on automatically.</p>';
       if (id === 'tito-researcher') html += '<p class="fg-muted">Returns a short task summary, not a long report. No approval needed.</p>';
     } else if (kind === 'post') {
       const [wk, day, date] = id.split('|');
@@ -509,7 +518,7 @@
     renderAll(); inspect(null);
     if (saved && saved.z) { B.view = saved; apply(); } else setTimeout(() => fit(['updates', 'flow']), 120);
     try { const bd = await api('/api/board'); B.notes = bd.notes || []; B.activity = bd.activity || []; renderNotes(); renderAll(); } catch {}
-    loadHandoffs(); loadSchedule(); loadInsights();
+    loadHandoffs(); loadSchedule(); loadInsights(); loadTasks();
     setInterval(loadInsights, 300000);
     setInterval(loadSchedule, 60000);
     const firstShow = !saved;
@@ -518,6 +527,7 @@
   let t = null;
   window.boardUpdate = (msg) => {
     if (msg.type === 'handoffs') return loadHandoffs();
+    if (msg.type === 'tasks') return loadTasks();
     if (msg.type === 'board') { B.activity = msg.board.activity || []; if (!document.activeElement || !document.activeElement.closest('.sticky')) { B.notes = msg.board.notes; renderNotes(); } renderUpdates(); renderNodes(); return; }
     clearTimeout(t); t = setTimeout(renderAll, 120);
   };

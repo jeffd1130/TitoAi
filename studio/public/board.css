@@ -253,3 +253,11 @@ a.thumb.vid { text-decoration: none; color: inherit; }
 .cal-opts { margin: 3px 0 0; padding-left: 16px; font-size: 10.5px; line-height: 1.25; }
 .cal-opts li { margin: 2px 0; }
 .cal-opts li.rec { font-weight: 700; }
+
+/* Jeff's task list (Dec 15) */
+.task { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 8px; cursor: pointer; }
+.task:hover { background: #F5F5F5; }
+.task input { margin-top: 3px; width: 16px; height: 16px; accent-color: #0D9488; flex: none; }
+.task b { display: block; font-size: 14px; color: #1E1E1E; font-weight: 600; }
+.task em { display: block; font-style: normal; font-size: 12px; color: #777; margin-top: 2px; }
+.task.done b { text-decoration: line-through; color: #999; }

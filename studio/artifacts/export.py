@@ -138,6 +138,8 @@ tasks = {
 
 handoffs = get("/api/handoffs")
 tasks["handoffs"] = [h["id"] for h in handoffs if (h.get("state") or {}).get("status", "new") == "new"]
+# Jeff's own task list (studio/data/tasks.json, Dec 15): open items only, soonest first.
+tasks["jeff"] = sorted([{"title": t.get("title"), "due": t.get("due"), "note": t.get("note")} for t in get("/api/tasks") if not t.get("done")], key=lambda t: t.get("due") or "9")
 
 # Workflow nodes (same steps as the Studio board) with each agent's latest run.
 def last_run(agent):
