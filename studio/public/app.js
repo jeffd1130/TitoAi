@@ -163,7 +163,10 @@ async function openFile(p) {
   $('#viewer').showModal();
 }
 
+// Tito AI chat, Agents and Posted tabs removed Dec 15 (Jeff): chat happens in Claude Code, agents are off since Dec 1, the board calendar shows posted vs not.
+const REMOVED_TABS = {main: 'canvas', board: 'canvas', posted: 'canvas'};
 function switchTab(id) {
+  id = REMOVED_TABS[id] || id;
   document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b.dataset.tab === id));
   document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === id));
 }

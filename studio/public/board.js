@@ -156,15 +156,13 @@
     const today = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
     const soon = new Date(Date.now() + (8 + 7 * 24) * 3600e3).toISOString().slice(0, 16);
     const item = (icon, text, sub, attrs) => `<div class="upd-item" ${attrs}><span>${icon}</span><div><b>${esc(text)}</b><em>${esc(sub)}</em></div></div>`;
-    const toPost = state.posts.filter((p) => p.state.approved && p.slot && p.slot <= soon && Object.keys(p.state.posted || {}).length < 3)
-      .sort((a, b) => a.slot.localeCompare(b.slot));
     const pending = [
       ...pendingVideos().map((r) => item('🎬', `Approve video: ${r.title}`, `${who(r.agent)} · ${ago(r.updatedAt)}`, `data-zoom="approve"`)),
       ...pendingPosts().map((p) => item('📝', `Approve post: ${p.title}`, p.slot ? `Post on ${fmtPHT(p.slot)} PHT` : (p.series || ''), `data-goto-post="${esc(p.id)}"`)),
       ...B.handoffs.filter((h) => (h.state.status || 'new') === 'new').map((h) => item('🎥', `New Flow clip: ${h.id}`, 'Press Hand to Claude', 'data-zoom="handoff"')),
       ...(B.schedule || []).filter((p) => p.status === 'planned' && p.date >= today && p.date <= soon.slice(0, 10) && !/^TBD/.test(p.title))
-        .map((p) => item('🛠️', `Not made yet: ${p.title}`, `Posts ${p.date.slice(5)} · say "make ${p.title}" to Claude Code or Tito AI`, 'data-zoom="cal"')),
-      ...toPost.map((p) => item(p.slot.slice(0, 10) < today ? '⚠️' : '📅', `Post it yourself: ${p.title}`, `${p.slot.slice(0, 10) < today ? 'Overdue · was ' : ''}${fmtPHT(p.slot)} PHT`, `data-goto-post="${esc(p.id)}"`)),
+        .map((p) => item('🛠️', `Not made yet: ${p.title}`, `Posts ${p.date.slice(5)} · ask Claude Code to make it`, 'data-zoom="cal"')),
+      // "Post it yourself" items removed Dec 15 (Jeff): the calendar shows what's scheduled and posted.
       ...Object.values(state.runs).filter((r) => r.status === 'failed' && Date.now() - r.updatedAt < 2 * 86400e3)
         .map((r) => item('❗', `Failed: ${r.title}`, `${who(r.agent)} · ${ago(r.updatedAt)} · retry or ask Tito AI`, `data-goto="${r.id}"`)),
     ];

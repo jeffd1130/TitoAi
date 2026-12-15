@@ -37,7 +37,7 @@ Older production notes, audits and health checks (May–Nov 3, 2026) are in `rep
 Local dashboard at http://localhost:4545. It starts at login and restarts itself if it stops (launchd `com.titoai.studio`, log `~/Library/Logs/titoai-studio.log`); after code changes restart it with `launchctl kickstart -k gui/$(id -u)/com.titoai.studio`. `bash studio/start.sh` just opens it. It runs the agents through Claude Code on Jeff's plan (no API). See `studio/README.md`.
 
 - **🗺️ Board**: Updates (waiting on Jeff + agent activity), live workflow, Flow clip inbox, final approvals, content calendar, Results (Tito Numero).
-- **💬 Tito AI**: chief-of-staff chat (`tito-main`). It plans and starts the team (up to 8 steps per message).
+- **Tabs (Dec 15, Jeff):** Board, Approve & Post, Video, Business. The 💬 Tito AI chat, Agents and Posted tabs were removed: chat happens in Claude Code, the agents have been off since Dec 1, and the board calendar shows what's posted, scheduled or still a draft. The Updates panel no longer lists "Post it yourself".
 - **Agents**: 🔎 Tita Saliksik (research, short summary only), ✍️ Kuya Sulat (script + captions), 🎨 Ate Disenyo (carousel fallback), 🎬 Kuya Kamera (render), 🧐 Lola Suri (QA), 📊 Tito Numero (analyst), 💼 Tito Benta (Sales Head, `tito-sales`), 🤝 Ate Kasosyo (Business Development, `tito-bizdev`) in the **Sales & BD** column.
 - **Approve & Post**: unposted posts in calendar order, with captions, Copy, Approve, Mark posted, a 📅 posting-time guide and 📨 Send to Telegram (media + one message per caption).
 - **Posted**: anything marked posted, newest first.
@@ -48,6 +48,19 @@ Local dashboard at http://localhost:4545. It starts at login and restarts itself
 - **Carousel fallback** (no video credits): Ate Disenyo writes `drafts/carousel.json` (`studio/carousel-schema.md`), rendered to 1080×1350 slides with Remotion (`TitoCarousel`).
 
 ---
+
+## Content findings (Jeff, Dec 9, 2026) — apply to all new content
+
+Data (Dec 2–8): TikTok posts stall at about 150–180 views, 9 profile visits a week, +2 followers, 0 PACK comments, 0 pack sign-ups. The leak is at the top (reach and hold), not the offer. So we fix content before adding products. Details: `content/strategy/2026-12-09-professor-glitch-teardown.md` and the Dec 9 metrics pull.
+- **Two audiences for now:** VAs/freelancers and small online sellers (Class B/C). Teachers stay as a secondary lane (Guro slides did well). Avoid one-off topics for a new audience every post; seasonal posts already made can run.
+- **Result in the first 2 seconds:** open on the finished output or the problem, never a diary, recap or intro. Behind-the-scenes and diary posts did worst (69 views, about 3 s watch); don't use them for follower growth. Seminar footage is saved for the January class push.
+- **Something to keep in every post:** a prompt, checklist or template people save or share. Judge posts by average watch time, saves and shares, not views.
+- **Search words:** the first caption line and the S1/hook text use the phrase people would type ("lesson plan maker libre", "sagot sa customer gamit ang AI").
+- **Slides are the strongest format:** slides with sound held 18–20 s vs 3–9 s for reels. TikTok slides always need sound.
+- **Tito AI Kwento series** (`content/series/tito-ai-kwento/`): recurring fictional characters (Mia the VA, Aling May the seller) with Tito, one real free-AI recording as the payoff. EP1 posted Dec 9 in place of the Seminar Diary; it's the test against regular reels. Characters live in `brand/characters/`; every clip starts from the approved image as the first frame.
+- **Page first, no group yet:** grow the FB Page and TikTok. Share each reel to up to 3 matching FB groups the Page has joined (VA: The GUILD, BPO Secret Files, All about BPO; sellers: Legit Online Sellers, Online Sellers Philippines; teachers: DepEd Matatag Teachers' Group). A Tito AI group can come later, as a class-alumni perk.
+- **Instagram (Dec 10):** reach was about 15 accounts a day all month (436 in 28 days), but Account Status is clean (recommendation eligibility ✅). Jeff switched @tito.aiph to a Creator account on Dec 10. From EP2: post IG reels from the app with an Instagram trending sound; IG slides stay scheduled via Business Suite. Compare IG reach after 2 weeks. **Trial reels not available yet (checked Dec 11):** no toggle in the app or on the web; Instagram requires a public professional account with **200+ followers** (we had 95 on Dec 11, read from the IG profile) and recommendation eligibility. Turn Trial on once IG passes 200.
+- **Offer order:** free prompt pack → Class #1 (Jan 21, go/no-go about Jan 4 on the waitlist). Low-ticket kits (₱199–₱299) only after the payment link exists and the pack converts.
 
 ## Weekly schedule (PHT)
 
@@ -64,7 +77,9 @@ Local dashboard at http://localhost:4545. It starts at login and restarts itself
 - `drafts/carousel.json` rendered with Remotion `TitoCarousel` (`npx remotion still TitoCarousel out.png --frame=N --props=<carousel.json>`), 1080×1350, Bebas Neue headlines.
 - Theme: **navy cover** (stands out in the feed, matches the July winners) → **cream step slides** (readable) → one **marigold "secret" slide** → **navy CTA**.
 - Slides: S1 hook + real proof screenshot (`image`, from Jeff's screen recording via ffmpeg, cropped readable) · S2–S3 steps + the exact prompt from the video · S4 the secret/why + second proof shot · S5 check-before-use list · S6 save + one topic-word CTA (e.g. "Comment GURO").
+- **Slide updates (Jeff, Dec 9; see Content findings below):** the design stays (slides are our best format). Changes: (1) S1 headline uses the words people search, e.g. "DLL gamit ang AI (libre)", "Sagot sa HM po", with the result visible on S1. (2) Slides can lead, not only follow a video: they reach about 3.7× more people than our reels, so a strong slide topic may stand alone. (3) Every slide set has one keep-worthy item (prompt, checklist or template) and the last slide says "I-save" plus PACK. (4) TikTok slides always go out with sound; the web scheduler doesn't show whether a sound is attached, so Jeff posts or checks them in the TikTok app.
 - No greeting, no "paid" text; "libre" only if the recording was a free account. Captions for TikTok photo mode, IG carousel, FB photos (5 hashtags each), seed comment, and the DM reply for the CTA word (test that prompt first).
+- **Sound (Jeff, Dec 9):** TikTok photo posts get a Commercial Music Library sound (W50 Tue test: 20.2s avg watch with sound vs 8.8s silent). Jeff adds it in the TikTok app when posting; IG/FB scheduled carousels stay silent unless Jeff posts from the app.
 - Post at 7:00 AM PHT (morning post-time test vs the 7–8 PM videos). Saturdays with a free live: the slides announce the live. Show Jeff before finalizing; Jeff posts.
 
 Jeff's Mac runs on PHT, so cron and post times need no conversion.
@@ -200,3 +215,5 @@ Standing insights (evidence in `reports/history-2026.md`):
 - **Canva not connected:** stop and say how to connect it.
 - **Brand kit not found:** check `brand/README.md`.
 - **One question max**, and only if truly needed.
+
+**CTA placement (Jeff, Dec 7, 2026):** the PACK ask goes up front, not only at the end. **Reels:** "Comment PACK" on screen in the first 3 seconds (with the hook, never over the chibi face) and said once at the end. **Slides:** PACK ask on slide 1 (small line under the hook) and again on the last slide. **Captions:** PACK ask in the first line or two. Still one CTA (PACK), just repeated. **Wording (Jeff, Dec 7):** "Comment PACK o i-tap ang link sa bio" (two ways in, one ask); bios on TikTok and IG already point to bit.ly/titoaipack. Applies to all new posts from Dec 13; W50 posts were approved and scheduled before this.
