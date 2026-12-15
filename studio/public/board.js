@@ -11,10 +11,10 @@
   const FRAMES = [
     {id: 'updates', name: 'Updates · agents + waiting on you', x: 0, y: 0, w: 1720, h: 360},
     {id: 'insights', name: 'Numbers', x: 0, y: 420, w: 1720, h: 540},
-    {id: 'flow', name: 'Workflow · live', x: 0, y: 1040, w: 1720, h: 720},
-    {id: 'handoff', name: 'Flow clip inbox', x: 0, y: 1820, w: 840, h: 280},
-    {id: 'approve', name: 'Your approvals · final only', x: 880, y: 1820, w: 840, h: 280},
-    {id: 'cal', name: 'Content calendar', x: 0, y: 2160, w: 1720, h: 1450},
+    {id: 'flow', name: 'Workflow · live', x: 0, y: 2530, w: 1720, h: 720},
+    {id: 'handoff', name: 'Flow clip inbox', x: 0, y: 3310, w: 840, h: 280},
+    {id: 'approve', name: 'Your approvals · final only', x: 880, y: 3310, w: 840, h: 280},
+    {id: 'cal', name: 'Content calendar', x: 0, y: 1020, w: 1720, h: 1450},
   ];
 
   // ---------- workflow nodes (inside the Workflow frame) ----------
@@ -69,7 +69,7 @@
     $('#fb-insights').innerHTML = '<div class="ins" id="insBody"><div class="hand-empty">Loading results…</div></div>';
     $('#fb-approve').innerHTML = '<div class="fg-scroll appr-list" id="apprList"></div>';
     $('#fb-cal').innerHTML = `<div class="cal-head"><button class="fg-btn" id="calPrev">‹</button><h3 id="calTitle"></h3><button class="fg-btn" id="calNext">›</button>
-      <button class="fg-btn" id="calToday">Today</button><span class="cal-legend"><i class="st-posted"></i>Posted <i class="st-ready"></i>Ready <i class="st-draft"></i>Draft <i class="st-planned"></i>Planned</span></div>
+      <button class="fg-btn" id="calToday">Today</button><span class="cal-legend"><i class="st-posted"></i>Posted <i class="st-scheduled"></i>Scheduled <i class="st-ready"></i>Ready <i class="st-draft"></i>Draft <i class="st-planned"></i>Planned</span></div>
       <div class="cal-grid" id="calGrid"></div>`;
     drawEdges();
   }
@@ -214,7 +214,7 @@
     const metaBy = {};
     (m.meta_posts_ig_fb_crossposted || []).forEach((p) => {
       const k = key(p.post), a = metaBy[k] || (metaBy[k] = {views: 0, comments: 0, fb: null, ig: null, play: []});
-      a.views += Number(p.views) || 0; a.comments += Number(p.comments) || 0;
+      a.views += Number(p.views) || 0; a.comments += Number(p.comments) || 0; a.saves = (a.saves || 0) + (Number(p.saves) || 0);
       if (p.platform === 'facebook' || p.platform === 'crossposted') a.fb = (a.fb || 0) + (Number(p.views) || 0);
       if (p.platform === 'instagram') a.ig = (a.ig || 0) + (Number(p.views) || 0);
       if (has(p.avg_play_s)) a.play.push(p.avg_play_s);
@@ -237,8 +237,8 @@
       </div>
       <div class="fg-scroll ins-col ins-posts">
         <h4>Per post <small>newest first</small></h4>
-        <table><thead><tr><th>Post</th><th>TikTok views</th><th>FB views</th><th>IG views</th><th>Avg watch</th></tr></thead>
-        <tbody>${posts.map((p) => { const mp = metaBy[key(p.post)] || {}; const play = (mp.play || []).length ? Math.round(mp.play.reduce((a, b) => a + b, 0) / mp.play.length) + ' s' : '–'; return `<tr><td>${esc(p.post)}<small>${esc((p.date || '').slice(5, 10))}${p.note ? ' · ' + esc(p.note) : ''}</small></td><td>${n(p.views)}</td><td>${n(mp.fb)}</td><td>${n(mp.ig)}</td><td>${play}</td></tr>`; }).join('')}</tbody></table>
+        <table><thead><tr><th>Post</th><th>TikTok views</th><th>FB views</th><th>IG views</th><th>Saves</th><th>Avg watch</th></tr></thead>
+        <tbody>${posts.map((p) => { const mp = metaBy[key(p.post)] || {}; const play = (mp.play || []).length ? Math.round(mp.play.reduce((a, b) => a + b, 0) / mp.play.length) + ' s' : (p.avg_watch ? Math.round(parseFloat(p.avg_watch)) + ' s' : '–'); return `<tr><td>${esc(p.post)}<small>${esc((p.date || '').slice(5, 10))}${p.note ? ' · ' + esc(p.note) : ''}</small></td><td>${n(p.views)}</td><td>${n(mp.fb)}</td><td>${n(mp.ig)}</td><td>${has(p.saves) || has(mp.saves) ? n((Number(p.saves) || 0) + (mp.saves || 0)) : '–'}</td><td>${play}</td></tr>`; }).join('')}</tbody></table>
       </div>
       <div class="fg-scroll ins-col ins-read">
         <h4>Insights</h4>
@@ -283,6 +283,18 @@
           ${p.thumb ? `<img class="cal-th" src="${fileUrl(p.thumb)}" loading="lazy" alt="">` : ''}${p.options ? `<span class="cal-tt"><b>${esc(p.week)} ${esc(p.day)}</b> ${esc((p.tag || '').split(' · ')[0])} · pick one</span><ol class="cal-opts">${p.options.map((o) => `<li class="${o.startsWith('★') ? 'rec' : ''}">${esc(o)}</li>`).join('')}</ol>` : `<span class="cal-tt"><b>${esc(p.week)} ${esc(p.day)}</b> ${esc(p.title)}</span>`}${calLinks(p)}</div>`).join('')}</div>`;
     }
     $('#calGrid').innerHTML = html;
+    fitCal();
+    $('#calGrid').querySelectorAll('img').forEach((im) => im.complete || im.addEventListener('load', fitCal, {once: true}));
+  }
+
+  // Grow the calendar frame to fit its month (thumbnails can make rows tall) and push the frames below it down.
+  function fitCal() {
+    const cal = FRAMES.find((f) => f.id === 'cal'), fr = document.getElementById('fr-cal'), fb = $('#fb-cal');
+    if (!fr || !fb) return;
+    const head = fb.querySelector('.cal-head'), grid = $('#calGrid');
+    const h = Math.max(cal.h, (head ? head.offsetHeight : 0) + (grid ? grid.offsetHeight : 0) + 12), extra = h - cal.h;
+    fr.style.height = h + 'px';
+    FRAMES.filter((f) => f.y > cal.y).forEach((f) => { const el = document.getElementById('fr-' + f.id); if (el) el.style.top = (f.y + extra) + 'px'; });
   }
 
   // ---------- inspector ----------

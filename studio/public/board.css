@@ -135,6 +135,7 @@
 .cal-post b { font-weight: 700; }
 .cal-post.sel { outline: 2px solid var(--fg-blue); }
 .st-posted { background: #DCFCE7; border-color: #16A34A; } .cal-legend .st-posted { background: #16A34A; }
+.st-scheduled { background: #DBEAFE; border-color: #2563EB; } .cal-legend .st-scheduled { background: #2563EB; }
 .st-ready { background: #CCFBF1; border-color: #0D9488; } .cal-legend .st-ready { background: #0D9488; }
 .st-draft { background: #FEF3C7; border-color: #F59E0B; } .cal-legend .st-draft { background: #F59E0B; }
 .st-planned { background: #F1F5F9; border-color: #94A3B8; } .cal-legend .st-planned { background: #94A3B8; }
@@ -221,7 +222,7 @@ a.thumb.vid { text-decoration: none; color: inherit; }
 .ins-block { margin-bottom: 10px; }
 .ins-block span { display: block; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 3px; }
 .ins-block.good span { color: #188038; } .ins-block.bad span { color: #D93025; } .ins-block.next span { color: #1A5FB4; }
-.ins-block ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; line-height: 1.4; color: #333; }
+.ins-block ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; font-size: 12px; line-height: 1.4; color: #333; }
 
 /* Updates frame: waiting on Jeff + agent activity */
 .upd { display: grid; grid-template-columns: 1fr 1fr; height: 100%; }
