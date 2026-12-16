@@ -1,5 +1,6 @@
 # W51 trend extra: JRU 54 taon · 7-araw na AI game plan para sa online seller (slides)
 
+Approved by Jeff, Dec 16, for 12:00 PM PHT today.
 Trend: JRU beat San Beda 74-65 in Game 3 (NCAA Season 102 Finals, Dec 15), first title since 1972. No logos, player photos or game footage; we only reference the news. Not affiliated with JRU or the NCAA. Gemini output is real, from a free account (Dec 16). Post while the trend is hot (today or tomorrow 7 AM). TikTok: add a Commercial Music Library sound in the app.
 
 ## TikTok
