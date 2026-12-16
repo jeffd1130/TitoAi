@@ -1,0 +1,65 @@
+{
+  "title": "W51 Wed extra · JRU trend: 7-araw na AI game plan para sa online seller (slides)",
+  "series": "W51 · trend extra (JRU 54-year drought) · online sellers · post ASAP, Jeff picks the time",
+  "captions": "content/2026-W51/03b-wed-jru-game-plan-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "54 TAON BAGO ULIT NAG-KAMPEON",
+      "headline": "AI para sa online seller",
+      "highlight": "7 araw · 15 minuto",
+      "body": "Natapos ng JRU ang 54 taong paghihintay. Ikaw, ilang taon mo nang sinasabing \"next year na lang ako mag-AI\"?",
+      "label": "Totoong Gemini output (libre) · sample na tindahan",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · PALITAN ANG NEGOSYO",
+      "headline": "Ang game plan prompt",
+      "prompt": "Online seller ako sa Facebook (kakanin at ulam). Gusto kong matutong gumamit ng AI para sa negosyo ko, pero 15 minuto lang ang oras ko bawat araw. Gawan mo ako ng 7-araw na game plan: isang maliit na task bawat araw na may kinalaman sa negosyo ko, gamit lang ang libreng AI. Sa bawat araw, ibigay ang eksaktong prompt na ita-type ko. Taglish, maikli at simple lang.",
+      "chibi": "none",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS · DAY 1–4",
+      "headline": "Unang apat na araw",
+      "list": [
+        "Day 1: 3 catchy FB caption para sa kakanin mo",
+        "Day 2: Malinis na menu na may presyo at delivery schedule",
+        "Day 3: Reply templates sa \"Magkano? Saan? Paano mag-order?\"",
+        "Day 4: 3 simpleng promo o bundle para sa weekend"
+      ],
+      "label": "Totoong Gemini output (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS · DAY 5–7",
+      "headline": "Huling tatlong araw",
+      "list": [
+        "Day 5: Gawing testimonial post ang review ng customer",
+        "Day 6: Costing check para sa 40% na tubo",
+        "Day 7: 5-day posting plan para next week"
+      ],
+      "label": "Totoong Gemini output (libre) · may kasamang prompt bawat araw",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Hindi kailangan ng 54 taon",
+      "body": "Isang maliit na task bawat araw, 15 minuto lang. Palitan ang nasa [brackets] ng totoong detalye ng paninda mo, at i-check muna bago i-post.",
+      "chibi": "teach"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save. Day 1 bukas.",
+      "highlight": "May 10 prompts pa sa pack",
+      "body": "Libreng prompt pack para sa trabaho, negosyo at bahay. Pagka-submit ng form, lalabas agad ang download link.",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio"
+    }
+  ]
+}
