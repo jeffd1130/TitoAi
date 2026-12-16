@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "handle": "@tito.aiph",
   "base": "https://jeffd1130.github.io/TitoAi/",
   "weeks": [
@@ -1385,8 +1385,8 @@
         {
           "day": "SUN",
           "title": "Tito AI Kwento EP3: Noche Buena plan sa 1 prompt (reel)",
-          "tag": "🎬 Reel · Kwento · 7 PM",
-          "note": "Approved Dec 15. Scheduled by Claude Code: FB + IG reels (Business Suite) and TikTok (Studio, AI label on), Sun Dec 20 7:00 PM PHT.",
+          "tag": "🎬 Reel · Kwento · 12 PM",
+          "note": "Approved Dec 15. Scheduled by Claude Code: FB + IG reels (Business Suite) and TikTok (Studio, AI label on), Sun Dec 20 7:00 PM PHT. Dec 17: moved to 12:00 PM (noon test; EP2 at noon got 328 TikTok views vs EP1 at 7 PM 175). FB + IG already 12:00 PM in Business Suite; TikTok still 7 PM until Jeff moves it in the app.",
           "date": "Dec 20",
           "status": "scheduled",
           "url": null,
@@ -1462,17 +1462,13 @@
         },
         {
           "day": "SUN",
-          "title": "★ Top 5 saved prompts ng 2026 (real data only) (+1 options)",
-          "tag": "🖼 Slides · option ★ · 7 AM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Top 5 saved prompts ng 2026 (real data only) · 2) 🖼 Slides: Tito AI year in review (real numbers only). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "Tito AI Kwento EP4: Magkano ang rate mo? (reel)",
+          "tag": "🎬 Reel · Kwento · VA · 12 PM",
+          "note": "Approved v1 Dec 15 (docs/media/kwento-ep4/kwento-ep4-draft-v1.mp4, captions content/series/tito-ai-kwento/ep04-captions.md). Moved up from Jan 6 by Jeff Dec 17, replacing 'Top 5 saved prompts' (no save data to back it). Not scheduled yet.",
           "date": "Dec 27",
-          "status": "planned",
+          "status": "approved",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Top 5 saved prompts ng 2026 (real data only)",
-            "Tito AI year in review (real numbers only)"
-          ]
+          "boost": null
         }
       ]
     },
