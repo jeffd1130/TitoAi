@@ -5,10 +5,10 @@
   "slides": [
     {
       "bg": "navy",
-      "kicker": "54 TAON BAGO ULIT NAG-KAMPEON",
-      "headline": "AI para sa online seller",
-      "highlight": "7 araw · 15 minuto",
-      "body": "Natapos ng JRU ang 54 taong paghihintay. Ikaw, ilang taon mo nang sinasabing \"next year na lang ako mag-AI\"?",
+      "kicker": "AI PARA SA ONLINE SELLER (LIBRE)",
+      "headline": "JRU: 54 years naghintay",
+      "highlight": "Ikaw, 7 araw lang",
+      "body": "Isang prompt sa libreng Gemini: 7-araw na AI game plan para sa negosyo mo, 15 minuto bawat araw.",
       "label": "Totoong Gemini output (libre) · sample na tindahan",
       "chibi": "none",
       "cta": "Comment PACK o i-tap ang link sa bio 👇"
