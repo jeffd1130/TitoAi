@@ -1464,9 +1464,9 @@
           "day": "SUN",
           "title": "Tito AI Kwento EP4: Magkano ang rate mo? (reel)",
           "tag": "🎬 Reel · Kwento · VA · 12 PM",
-          "note": "Approved v1 Dec 15 (docs/media/kwento-ep4/kwento-ep4-draft-v1.mp4, captions content/series/tito-ai-kwento/ep04-captions.md). Moved up from Jan 6 by Jeff Dec 17, replacing 'Top 5 saved prompts' (no save data to back it). Not scheduled yet.",
+          "note": "Approved v1 Dec 15 (docs/media/kwento-ep4/kwento-ep4-draft-v1.mp4, captions content/series/tito-ai-kwento/ep04-captions.md). Moved up from Jan 6 by Jeff Dec 17, replacing 'Top 5 saved prompts' (no save data to back it). Scheduled by Claude Code Dec 17: TikTok (AI label on) + FB reel, 12:00 PM. IG: Jeff posts from the app with a trending sound.",
           "date": "Dec 27",
-          "status": "approved",
+          "status": "scheduled",
           "url": null,
           "boost": null
         }
