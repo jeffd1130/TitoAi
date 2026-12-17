@@ -1,826 +1,864 @@
 [
- {
-  "id": "2026-w46-01-mon-ai-tip",
-  "title": "W49 Mon · Buy 1 Take 1 Mo… Lugi Pala?",
-  "series": "W47 · Monday 8:00 PM PHT",
-  "type": "carousel",
-  "media": [
-   "content/2026-W46/01-mon-ai-tip/drafts/slides/slide-1.png",
-   "content/2026-W46/01-mon-ai-tip/drafts/slides/slide-2.png",
-   "content/2026-W46/01-mon-ai-tip/drafts/slides/slide-3.png",
-   "content/2026-W46/01-mon-ai-tip/drafts/slides/slide-4.png",
-   "content/2026-W46/01-mon-ai-tip/drafts/slides/slide-5.png"
-  ],
-  "captions": {
-   "file": "content/2026-W46/01-mon-ai-tip/drafts/captions.md"
-  }
- },
- {
-  "id": "origin-p1",
-  "title": "Origin story · Part 1 — Tatay, nasa Silicon Valley?",
-  "series": "W45 · Wednesday 7:00 PM PHT · Origin recut Part 1",
-  "type": "video",
-  "media": [
-   "docs/media/tito-ai-origin-recut/part-1-chibi-final.mp4"
-  ],
-  "cover": "docs/media/tito-ai-origin-recut/part-1-chibi-cover.jpg",
-  "captions": {
-   "file": "content/2026-W45/bonus-origin-recut/captions.md",
-   "section": "Part 1 — animated chibi version"
-  }
- },
- {
-  "id": "origin-p2",
-  "title": "Origin story · Part 2 — Website? AI ang tinanong ko.",
-  "series": "W45 · Friday 7:00 PM PHT · Origin recut Part 2",
-  "type": "video",
-  "media": [
-   "docs/media/tito-ai-origin-recut/flow-part-2/part-2-chibi-codex-review.mp4"
-  ],
-  "cover": "docs/media/tito-ai-origin-recut/flow-part-2/part-2-chibi-codex-review-cover.jpg",
-  "captions": {
-   "file": "content/2026-W45/bonus-origin-recut/captions.md",
-   "section": "Part 2 — animated chibi version"
-  }
- },
- {
-  "id": "origin-p3",
-  "title": "Origin story · Part 3 — Wala akong background.",
-  "series": "W46 · Monday 8:00 PM PHT · Origin recut Part 3",
-  "type": "video",
-  "media": [
-   "docs/media/tito-ai-origin-recut/part-3-chibi-final-v2.mp4"
-  ],
-  "captions": {
-   "file": "content/2026-W45/bonus-origin-recut/captions.md",
-   "section": "Part 3 — animated chibi version"
+  {
+    "id": "2026-w46-01-mon-ai-tip",
+    "title": "W49 Mon · Buy 1 Take 1 Mo… Lugi Pala?",
+    "series": "W47 · Monday 8:00 PM PHT",
+    "type": "carousel",
+    "media": [
+      "content/2026-W46/01-mon-ai-tip/drafts/slides/slide-1.png",
+      "content/2026-W46/01-mon-ai-tip/drafts/slides/slide-2.png",
+      "content/2026-W46/01-mon-ai-tip/drafts/slides/slide-3.png",
+      "content/2026-W46/01-mon-ai-tip/drafts/slides/slide-4.png",
+      "content/2026-W46/01-mon-ai-tip/drafts/slides/slide-5.png"
+    ],
+    "captions": {
+      "file": "content/2026-W46/01-mon-ai-tip/drafts/captions.md"
+    }
   },
-  "cover": "docs/media/tito-ai-origin-recut/part-3-chibi-cover-v2.jpg"
- },
- {
-  "id": "origin-p4",
-  "title": "Origin story · Part 4 — Trial and error? Oo naman.",
-  "series": "W46 · Wednesday 7:00 PM PHT · Origin recut Part 4",
-  "type": "video",
-  "media": [
-   "docs/media/tito-ai-origin-recut/part-4-chibi-final-v2.mp4"
-  ],
-  "cover": "docs/media/tito-ai-origin-recut/part-4-chibi-cover-v2.jpg",
-  "captions": {
-   "file": "content/2026-W45/bonus-origin-recut/captions.md",
-   "section": "Part 4 — animated chibi version"
-  }
- },
- {
-  "id": "origin-p5",
-  "title": "Origin story · Part 5 — AI ang tulong, tao ang galaw.",
-  "series": "W46 · Friday 7:00 PM PHT · Origin recut Part 5",
-  "type": "video",
-  "media": [
-   "docs/media/tito-ai-origin-recut/part-5-chibi-final-v2.mp4"
-  ],
-  "cover": "docs/media/tito-ai-origin-recut/part-5-chibi-cover-v2.jpg",
-  "captions": {
-   "file": "content/2026-W45/bonus-origin-recut/captions.md",
-   "section": "Part 5 — animated chibi version"
-  }
- },
- {
-  "id": "w45-mon",
-  "title": "W45 Mon · “HM po?” Hindi Presyo Lang ang Sagot",
-  "series": "W45 · Monday 8:00 PM PHT",
-  "type": "carousel",
-  "media": [
-   "content/2026-W45/01-mon-ai-tip/drafts/slide-1.png",
-   "content/2026-W45/01-mon-ai-tip/drafts/slide-2.png",
-   "content/2026-W45/01-mon-ai-tip/drafts/slide-3.png",
-   "content/2026-W45/01-mon-ai-tip/drafts/slide-4.png",
-   "content/2026-W45/01-mon-ai-tip/drafts/slide-5.png"
-  ],
-  "captions": {
-   "file": "content/2026-W45/01-mon-ai-tip/drafts/draft.md"
-  }
- },
- {
-  "id": "w47-wed-takip-o-ayos",
-  "title": "W47 Wed · Takip o Ayos? (ASEAN Summit satire)",
-  "series": "W47 · Wednesday 7:00 PM PHT · satire reel",
-  "slot": "2026-11-18T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/asean-takip-o-ayos/takip-o-ayos-chatgpt-warm.mp4"
-  ],
-  "cover": "docs/media/asean-takip-o-ayos/takip-o-ayos-cover.jpg",
-  "captions": {
-   "file": "content/2026-W47/02b-wed-asean-satire/drafts/captions.md",
-   "section": "Takip o Ayos"
-  }
- },
- {
-  "id": "w47-fri-claude-plan",
-  "title": "W47 Fri · Isang Prompt, Isang Linggong Plano (Claude)",
-  "series": "W47 · Friday 7:00 PM PHT · reel",
-  "slot": "2026-11-20T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w47-fri-claude-plan/claude-plan-reel-v3.mp4"
-  ],
-  "cover": "docs/media/w47-fri-claude-plan/claude-plan-reel-v3-cover.jpg",
-  "captions": {
-   "file": "content/2026-W47/03b-fri-claude-story/drafts/captions.md"
-  }
- },
- {
-  "id": "w48-mon-ep1-resume",
-  "title": "W48 Mon · EP1 Resume sa 5 Minuto (ChatGPT)",
-  "series": "W48 · Monday 8:00 PM PHT · reel · Libre AI, Totoong Trabaho EP1",
-  "slot": "2026-11-23T20:00",
-  "type": "video",
-  "media": [
-   "docs/media/w48-mon-ep1-resume/resume-reel-v3.mp4"
-  ],
-  "cover": "docs/media/w48-mon-ep1-resume/resume-reel-v3-cover.jpg",
-  "captions": {
-   "file": "content/2026-W48/01-mon-ep1-resume/drafts/captions.md"
-  }
- },
- {
-  "id": "w48-wed-ep2-guro-quiz",
-  "title": "W48 Wed · EP2 Guro? Quiz sa 1 Minuto (Gemini)",
-  "series": "W48 · Wednesday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP2",
-  "slot": "2026-11-25T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w48-wed-ep2-guro-quiz/quiz-reel-v2.mp4"
-  ],
-  "cover": "docs/media/w48-wed-ep2-guro-quiz/quiz-reel-v2-cover.jpg",
-  "captions": {
-   "file": "content/2026-W48/02-wed-ep2-guro-quiz/drafts/captions.md"
-  }
- },
- {
-  "id": "w48-thu-guro-slides",
-  "title": "W48 Thu · Guro: Quiz + Answer Key sa 1 Minuto (slides)",
-  "series": "W48 · Thursday 7:00 AM PHT · carousel · companion to EP2 (morning test)",
-  "slot": "2026-11-26T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W48/04-thu-guro-slides/drafts/slides/s1.png",
-   "content/2026-W48/04-thu-guro-slides/drafts/slides/s2.png",
-   "content/2026-W48/04-thu-guro-slides/drafts/slides/s3.png",
-   "content/2026-W48/04-thu-guro-slides/drafts/slides/s4.png",
-   "content/2026-W48/04-thu-guro-slides/drafts/slides/s5.png",
-   "content/2026-W48/04-thu-guro-slides/drafts/slides/s6.png"
-  ],
-  "cover": "content/2026-W48/04-thu-guro-slides/drafts/slides/s1.png",
-  "captions": {
-   "file": "content/2026-W48/04-thu-guro-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w48-thu-13th-month",
-  "title": "W48 Thu · 13th Month Mo, Saan Mapupunta? (Gemini)",
-  "series": "W48 · Thursday 7:00 PM PHT · reel · 13th month",
-  "slot": "2026-11-26T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w48-thu-13th-month/thirteenth-reel-v1.mp4"
-  ],
-  "cover": "docs/media/w48-thu-13th-month/thirteenth-reel-v1-cover.jpg",
-  "captions": {
-   "file": "content/2026-W48/04b-thu-13th-month/drafts/captions.md"
-  }
- },
- {
-  "id": "w48-fri-ep3-galit-customer",
-  "title": "W48 Fri · EP3 Galit si Customer? Kalmado Ka (Gemini)",
-  "series": "W48 · Friday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP3",
-  "slot": "2026-11-27T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w48-fri-ep3-galit-customer/galit-reel-v2.mp4"
-  ],
-  "cover": "docs/media/w48-fri-ep3-galit-customer/galit-reel-v2-cover.jpg",
-  "captions": {
-   "file": "content/2026-W48/03-fri-ep3-galit-customer/drafts/captions.md"
-  }
- },
- {
-  "id": "w48-sat-scam-slides",
-  "title": "W48 Sat · Peke ba ang Video? PhilHealth Cash Payout (slides)",
-  "series": "W48 · Saturday 7:00 AM PHT · carousel · scam check",
-  "slot": "2026-11-28T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W48/06-sat-scam-slides/drafts/slides/s1.png",
-   "content/2026-W48/06-sat-scam-slides/drafts/slides/s2.png",
-   "content/2026-W48/06-sat-scam-slides/drafts/slides/s3.png",
-   "content/2026-W48/06-sat-scam-slides/drafts/slides/s4.png",
-   "content/2026-W48/06-sat-scam-slides/drafts/slides/s5.png",
-   "content/2026-W48/06-sat-scam-slides/drafts/slides/s6.png"
-  ],
-  "cover": "content/2026-W48/06-sat-scam-slides/drafts/slides/s1.png",
-  "captions": {
-   "file": "content/2026-W48/06-sat-scam-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w49-sun-bts-reel",
-  "title": "W49 Sun · Behind the Scenes: Paano Ginagawa ang Tito AI",
-  "series": "W49 · Sunday 7:00 PM PHT · reel · behind the scenes",
-  "slot": "2026-11-29T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w49-bts-reel/bts-reel-v5.mp4"
-  ],
-  "cover": "docs/media/w49-bts-reel/bts-reel-cover.jpg",
-  "captions": {
-   "file": "content/2026-W49/bts-ai-posts/drafts/captions.md"
-  }
- },
- {
-  "id": "w49-mon-ep4-caption-paninda",
-  "title": "W49 Mon · EP4 3 Caption para sa Paninda (ChatGPT)",
-  "series": "W49 · Monday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP4",
-  "slot": "2026-11-30T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w49-mon-ep4-caption-paninda/ep4-reel-v2.mp4"
-  ],
-  "cover": "docs/media/w49-mon-ep4-caption-paninda/ep4-reel-v2-cover.jpg",
-  "captions": {
-   "file": "content/2026-W49/01-mon-ep4-caption-paninda/drafts/captions.md"
-  }
- },
- {
-  "id": "w49-tue-legit-check-slides",
-  "title": "W49 Tue · Legit Check Bago Mag-order (slides)",
-  "series": "W49 · Tuesday 7:00 AM PHT · carousel · companion to EP4",
-  "slot": "2026-12-01T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-1.png",
-   "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-2.png",
-   "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-3.png",
-   "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-4.png",
-   "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-5.png",
-   "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-6.png"
-  ],
-  "cover": "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W49/02-tue-legit-check-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w49-wed-ep5-13th-month",
-  "title": "W49 Wed · EP5 13th Month? Huwag Muna Gastusin (Claude)",
-  "series": "W49 · Wednesday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP5",
-  "slot": "2026-12-02T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w49-wed-ep5/ep5-13th-month-v1.mp4"
-  ],
-  "cover": "docs/media/w49-wed-ep5/ep5-13th-month-v1-cover.jpg",
-  "captions": {
-   "file": "content/2026-W49/03-wed-ep5-13th-month/drafts/captions.md"
-  }
- },
- {
-  "id": "w49-thu-regalo-slides",
-  "title": "W49 Thu · Regalo List sa ₱3,000 (slides)",
-  "series": "W49 · Thursday 7:00 AM PHT · carousel · companion to EP5",
-  "slot": "2026-12-03T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-1.png",
-   "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-2.png",
-   "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-3.png",
-   "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-4.png",
-   "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-5.png",
-   "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-6.png",
-   "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-7.png"
-  ],
-  "cover": "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W49/04-thu-regalo-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w49-fri-imf-bpo-slides",
-  "title": "Sabi ng IMF: BPO at AI (slides)",
-  "series": "W49 · Friday extra news post · BPO",
-  "slot": "2026-12-04T12:30",
-  "type": "carousel",
-  "media": [
-   "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-1.png",
-   "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-2.png",
-   "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-3.png",
-   "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-4.png",
-   "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-5.png",
-   "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-6.png"
-  ],
-  "cover": "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W49/07-fri-imf-bpo-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w49-fri-ep6-cover-letter",
-  "title": "W49 Fri · EP6 Cover Letter para sa BPO (Gemini)",
-  "series": "W49 · Friday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP6",
-  "slot": "2026-12-04T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w49-fri-ep6-cover-letter/ep6-cover-letter-v3.mp4"
-  ],
-  "cover": "docs/media/w49-fri-ep6-cover-letter/ep6-cover.jpg",
-  "captions": {
-   "file": "content/2026-W49/05-fri-ep6-cover-letter/drafts/captions.md"
-  }
- },
- {
-  "id": "w49-sat-bangko-call-slides",
-  "title": "W49 Sat · Tumawag ang 'Bangko' Mo? (slides)",
-  "series": "W49 · Saturday 7:00 AM PHT · carousel · scam check",
-  "slot": "2026-12-05T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-1.png",
-   "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-2.png",
-   "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-3.png",
-   "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-4.png",
-   "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-5.png",
-   "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-6.png"
-  ],
-  "cover": "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W49/06-sat-bangko-call-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w50-mon-libre-o-bayad",
-  "title": "W50 Mon · Libre Pa Ba o Oras Na Mag-bayad? (slides)",
-  "series": "W50 · Monday 8:00 PM PHT · carousel · Class #1 push",
-  "slot": "2026-12-07T20:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-1.png",
-   "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-2.png",
-   "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-3.png",
-   "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-4.png",
-   "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-5.png",
-   "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-6.png"
-  ],
-  "cover": "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W50/01-mon-libre-o-bayad/drafts/captions.md"
-  }
- },
- {
-  "id": "w50-tue-negosyo-slides",
-  "title": "AI sa Maliit na Negosyo (slides)",
-  "series": "W50 · Tuesday extra news post · MSME",
-  "slot": "2026-12-08T12:30",
-  "type": "carousel",
-  "media": [
-   "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-1.png",
-   "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-2.png",
-   "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-3.png",
-   "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-4.png",
-   "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-5.png",
-   "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-6.png"
-  ],
-  "cover": "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W50/02-tue-negosyo-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w50-wed-seminar-diary",
-  "title": "W50 Wed · Seminar Diary (reel, Jeff's voice)",
-  "series": "Moved from Dec 9 (Jeff, Dec 9) · proposed Tue Jan 12, 2027, 7 PM PHT for the Class #1 push",
-  "slot": "2027-01-12T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w50-wed-seminar-diary/seminar-diary-v1.mp4"
-  ],
-  "cover": "docs/media/w50-wed-seminar-diary/seminar-diary-cover.jpg",
-  "captions": {
-   "file": "content/2026-W50/03-wed-seminar-diary/drafts/captions.md"
-  }
- },
- {
-  "id": "w50-thu-guro-remarks-slides",
-  "title": "Report Card Remarks sa 5 Minuto (slides)",
-  "series": "W50 · Thursday 7:00 AM PHT · guro",
-  "slot": "2026-12-10T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-1.png",
-   "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-2.png",
-   "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-3.png",
-   "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-4.png",
-   "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-5.png",
-   "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-6.png"
-  ],
-  "cover": "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W50/04-thu-guro-remarks-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w50-fri-ep7-christmas-party",
-  "title": "W50 Fri · EP7 Christmas Party Plan (reel, Jeff's voice)",
-  "series": "W50 · Friday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP7",
-  "slot": "2026-12-11T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w50-fri-ep7-christmas-party/ep7-christmas-party-v1.mp4"
-  ],
-  "cover": "docs/media/w50-fri-ep7-christmas-party/ep7-cover.jpg",
-  "captions": {
-   "file": "content/2026-W50/05-fri-ep7-christmas-party/drafts/captions.md"
-  }
- },
- {
-  "id": "w50-sat-party-games-slides",
-  "title": "W50 Sat · 4 Party Games + Host Lines (slides)",
-  "series": "W50 · Saturday 7:00 AM PHT · slides · companion to EP7",
-  "slot": "2026-12-12T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-1.png",
-   "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-2.png",
-   "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-3.png",
-   "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-4.png",
-   "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-5.png",
-   "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-6.png"
-  ],
-  "cover": "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W50/06-sat-party-games-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w50-sun-grocery-slides",
-  "title": "Pamaskong handa sa ₱1,500: grocery list sa 1 prompt (slides)",
-  "series": "W50 · Sunday 7:00 AM PHT · budget",
-  "slot": "2026-12-13T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-1.png",
-   "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-2.png",
-   "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-3.png",
-   "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-4.png",
-   "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-5.png"
-  ],
-  "cover": "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W50/07-sun-grocery-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w51-mon-payroll-reel",
-  "title": "13th month sa link? Scam (reel)",
-  "series": "W51 · Monday 8:00 PM PHT · scam",
-  "slot": "2026-12-14T20:00",
-  "type": "video",
-  "media": [
-   "docs/media/w51-mon-payroll-reel/w51-mon-payroll-reel-v1.mp4"
-  ],
-  "captions": {
-   "file": "content/2026-W51/01-mon-payroll-reel/drafts/captions.md"
+  {
+    "id": "origin-p1",
+    "title": "Origin story · Part 1 — Tatay, nasa Silicon Valley?",
+    "series": "W45 · Wednesday 7:00 PM PHT · Origin recut Part 1",
+    "type": "video",
+    "media": [
+      "docs/media/tito-ai-origin-recut/part-1-chibi-final.mp4"
+    ],
+    "cover": "docs/media/tito-ai-origin-recut/part-1-chibi-cover.jpg",
+    "captions": {
+      "file": "content/2026-W45/bonus-origin-recut/captions.md",
+      "section": "Part 1 — animated chibi version"
+    }
   },
-  "cover": "docs/media/w51-mon-payroll-reel/w51-mon-payroll-reel-v1-cover.jpg"
- },
- {
-  "id": "w51-tue-payroll-scam-slides",
-  "title": "5 senyales na scam ang 13th month message (slides)",
-  "series": "W51 · Tuesday 7:00 AM PHT · scam",
-  "slot": "2026-12-15T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-1.png",
-   "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-2.png",
-   "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-3.png",
-   "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-4.png",
-   "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-5.png",
-   "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-6.png"
-  ],
-  "cover": "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W51/02-tue-payroll-scam-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w51-wed-dll-reel",
-  "title": "Buong linggong DLL, isang prompt (reel)",
-  "series": "W51 · Wednesday 7:00 PM PHT · guro",
-  "slot": "2026-12-16T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w51-wed-dll-reel/w51-wed-dll-reel-v1.mp4"
-  ],
-  "captions": {
-   "file": "content/2026-W51/03-wed-dll-reel/drafts/captions.md"
+  {
+    "id": "origin-p2",
+    "title": "Origin story · Part 2 — Website? AI ang tinanong ko.",
+    "series": "W45 · Friday 7:00 PM PHT · Origin recut Part 2",
+    "type": "video",
+    "media": [
+      "docs/media/tito-ai-origin-recut/flow-part-2/part-2-chibi-codex-review.mp4"
+    ],
+    "cover": "docs/media/tito-ai-origin-recut/flow-part-2/part-2-chibi-codex-review-cover.jpg",
+    "captions": {
+      "file": "content/2026-W45/bonus-origin-recut/captions.md",
+      "section": "Part 2 — animated chibi version"
+    }
   },
-  "cover": "docs/media/w51-wed-dll-reel/w51-wed-dll-reel-v1-cover.jpg"
- },
- {
-  "id": "w51-thu-dll-slides",
-  "title": "DLL sa 1 minuto (slides)",
-  "series": "W51 · Thursday 7:00 AM PHT · guro",
-  "slot": "2026-12-17T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-1.png",
-   "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-2.png",
-   "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-3.png",
-   "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-4.png",
-   "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-5.png",
-   "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-6.png"
-  ],
-  "cover": "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W51/04-thu-dll-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w51-fri-claude-reel",
-  "title": "Claude sa Tagalog EP1: sagot sa customer (reel)",
-  "series": "W51 · Friday 7:00 PM PHT · Claude",
-  "slot": "2026-12-18T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/w51-fri-claude-reel/w51-fri-claude-reel-v1.mp4"
-  ],
-  "captions": {
-   "file": "content/2026-W51/05-fri-claude-reel/drafts/captions.md"
+  {
+    "id": "origin-p3",
+    "title": "Origin story · Part 3 — Wala akong background.",
+    "series": "W46 · Monday 8:00 PM PHT · Origin recut Part 3",
+    "type": "video",
+    "media": [
+      "docs/media/tito-ai-origin-recut/part-3-chibi-final-v2.mp4"
+    ],
+    "captions": {
+      "file": "content/2026-W45/bonus-origin-recut/captions.md",
+      "section": "Part 3 — animated chibi version"
+    },
+    "cover": "docs/media/tito-ai-origin-recut/part-3-chibi-cover-v2.jpg"
   },
-  "cover": "docs/media/w51-fri-claude-reel/w51-fri-claude-reel-v1-cover.jpg"
- },
- {
-  "id": "w51-sat-pack-slides",
-  "title": "3 prompts mula sa libreng pack (slides)",
-  "series": "W51 · Saturday 7:00 AM PHT · pack",
-  "slot": "2026-12-19T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-1.png",
-   "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-2.png",
-   "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-3.png",
-   "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-4.png",
-   "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-5.png",
-   "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-6.png"
-  ],
-  "cover": "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W51/06-sat-pack-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w51-sat-signup-slides",
-  "title": "Sagot sa customer: prompt #8 mula sa libreng pack (slides)",
-  "series": "W51 · Saturday 7:00 AM PHT · sign-ups",
-  "slot": "2026-12-19T07:00",
-  "type": "carousel",
-  "media": [
-   "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-1.png",
-   "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-2.png",
-   "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-3.png",
-   "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-4.png",
-   "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-5.png"
-  ],
-  "cover": "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W51/07-sat-signup-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "kwento-ep1",
-  "title": "Tito AI Kwento EP1: \"Make it more professional\" (reel)",
-  "series": "Tito AI Kwento EP1 · Wed Dec 9, 7:00 PM PHT (replaces Seminar Diary)",
-  "slot": "2026-12-09T19:00",
-  "type": "video",
-  "media": [
-   "docs/media/kwento-ep1/kwento-ep1-draft-v3.mp4"
-  ],
-  "captions": {
-   "file": "content/series/tito-ai-kwento/ep01-captions.md"
+  {
+    "id": "origin-p4",
+    "title": "Origin story · Part 4 — Trial and error? Oo naman.",
+    "series": "W46 · Wednesday 7:00 PM PHT · Origin recut Part 4",
+    "type": "video",
+    "media": [
+      "docs/media/tito-ai-origin-recut/part-4-chibi-final-v2.mp4"
+    ],
+    "cover": "docs/media/tito-ai-origin-recut/part-4-chibi-cover-v2.jpg",
+    "captions": {
+      "file": "content/2026-W45/bonus-origin-recut/captions.md",
+      "section": "Part 4 — animated chibi version"
+    }
   },
-  "cover": "docs/media/kwento-ep1/kwento-ep1-draft-v3-cover.jpg"
- },
- {
-  "id": "kwento-ep2",
-  "title": "Tito AI Kwento EP2: 30 \"HM po?\", zero orders (reel)",
-  "series": "Tito AI Kwento EP2 · Tue Dec 15, 12:00 PM PHT · TikTok + FB + IG scheduled by Claude Code",
-  "slot": "2026-12-15T12:00",
-  "type": "video",
-  "media": [
-   "docs/media/kwento-ep2/kwento-ep2-draft-v3.mp4"
-  ],
-  "captions": {
-   "file": "content/series/tito-ai-kwento/ep02-captions.md"
+  {
+    "id": "origin-p5",
+    "title": "Origin story · Part 5 — AI ang tulong, tao ang galaw.",
+    "series": "W46 · Friday 7:00 PM PHT · Origin recut Part 5",
+    "type": "video",
+    "media": [
+      "docs/media/tito-ai-origin-recut/part-5-chibi-final-v2.mp4"
+    ],
+    "cover": "docs/media/tito-ai-origin-recut/part-5-chibi-cover-v2.jpg",
+    "captions": {
+      "file": "content/2026-W45/bonus-origin-recut/captions.md",
+      "section": "Part 5 — animated chibi version"
+    }
   },
-  "cover": "docs/media/kwento-ep2/kwento-ep2-draft-v3-cover.jpg"
- },
- {
-  "id": "w51-wed-jru-game-plan-slides",
-  "title": "JRU trend: 7-araw na AI game plan para sa online seller (slides)",
-  "series": "W51 trend extra · proposed Wed Dec 16, 12:00 PM PHT (lunch) · online sellers",
-  "slot": "2026-12-16T12:00",
-  "type": "carousel",
-  "media": [
-   "docs/media/w51-03b-wed-jru-game-plan-slides/slide-1.png",
-   "docs/media/w51-03b-wed-jru-game-plan-slides/slide-2.png",
-   "docs/media/w51-03b-wed-jru-game-plan-slides/slide-3.png",
-   "docs/media/w51-03b-wed-jru-game-plan-slides/slide-4.png",
-   "docs/media/w51-03b-wed-jru-game-plan-slides/slide-5.png",
-   "docs/media/w51-03b-wed-jru-game-plan-slides/slide-6.png"
-  ],
-  "cover": "docs/media/w51-03b-wed-jru-game-plan-slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W51/03b-wed-jru-game-plan-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "kwento-ep4",
-  "title": "Tito AI Kwento EP4: Magkano ang rate mo? (reel)",
-  "series": "Tito AI Kwento EP4 · Sun Dec 27, 12:00 PM PHT · scheduled TikTok + FB (Claude, Dec 17); IG from app (Jeff)",
-  "type": "video",
-  "media": [
-   "docs/media/kwento-ep4/kwento-ep4-draft-v1.mp4"
-  ],
-  "captions": {
-   "file": "content/series/tito-ai-kwento/ep04-captions.md"
+  {
+    "id": "w45-mon",
+    "title": "W45 Mon · “HM po?” Hindi Presyo Lang ang Sagot",
+    "series": "W45 · Monday 8:00 PM PHT",
+    "type": "carousel",
+    "media": [
+      "content/2026-W45/01-mon-ai-tip/drafts/slide-1.png",
+      "content/2026-W45/01-mon-ai-tip/drafts/slide-2.png",
+      "content/2026-W45/01-mon-ai-tip/drafts/slide-3.png",
+      "content/2026-W45/01-mon-ai-tip/drafts/slide-4.png",
+      "content/2026-W45/01-mon-ai-tip/drafts/slide-5.png"
+    ],
+    "captions": {
+      "file": "content/2026-W45/01-mon-ai-tip/drafts/draft.md"
+    }
   },
-  "slot": "2026-12-27T12:00",
-  "cover": "docs/media/kwento-ep4/kwento-ep4-draft-v1-cover.jpg"
- },
- {
-  "id": "kwento-ep3",
-  "title": "Tito AI Kwento EP3: Noche Buena sa Compound (reel)",
-  "series": "Tito AI Kwento EP3 · Sun Dec 20, 12:00 PM PHT (noon test; FB/IG set in Business Suite, TikTok to move from 7 PM)",
-  "slot": "2026-12-20T12:00",
-  "type": "video",
-  "media": [
-   "docs/media/kwento-ep3/kwento-ep3-draft-v4.mp4"
-  ],
-  "captions": {
-   "file": "content/series/tito-ai-kwento/ep03-noche-buena.md"
+  {
+    "id": "w47-wed-takip-o-ayos",
+    "title": "W47 Wed · Takip o Ayos? (ASEAN Summit satire)",
+    "series": "W47 · Wednesday 7:00 PM PHT · satire reel",
+    "slot": "2026-11-18T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/asean-takip-o-ayos/takip-o-ayos-chatgpt-warm.mp4"
+    ],
+    "cover": "docs/media/asean-takip-o-ayos/takip-o-ayos-cover.jpg",
+    "captions": {
+      "file": "content/2026-W47/02b-wed-asean-satire/drafts/captions.md",
+      "section": "Takip o Ayos"
+    }
   },
-  "cover": "docs/media/kwento-ep3/kwento-ep3-cover.jpg"
- },
- {
-  "id": "w52-mon-noche-buena-slides",
-  "title": "Noche Buena plan sa 1 prompt (slides)",
-  "series": "W52 · Monday Dec 21, 7:00 AM PHT · companion to EP3",
-  "slot": "2026-12-21T07:00",
-  "type": "carousel",
-  "media": [
-   "docs/media/w52-01-mon-noche-buena-slides/slide-1.png",
-   "docs/media/w52-01-mon-noche-buena-slides/slide-2.png",
-   "docs/media/w52-01-mon-noche-buena-slides/slide-3.png",
-   "docs/media/w52-01-mon-noche-buena-slides/slide-4.png",
-   "docs/media/w52-01-mon-noche-buena-slides/slide-5.png",
-   "docs/media/w52-01-mon-noche-buena-slides/slide-6.png"
-  ],
-  "cover": "docs/media/w52-01-mon-noche-buena-slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W52/01-mon-noche-buena-slides/drafts/captions.md"
+  {
+    "id": "w47-fri-claude-plan",
+    "title": "W47 Fri · Isang Prompt, Isang Linggong Plano (Claude)",
+    "series": "W47 · Friday 7:00 PM PHT · reel",
+    "slot": "2026-11-20T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w47-fri-claude-plan/claude-plan-reel-v3.mp4"
+    ],
+    "cover": "docs/media/w47-fri-claude-plan/claude-plan-reel-v3-cover.jpg",
+    "captions": {
+      "file": "content/2026-W47/03b-fri-claude-story/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w48-mon-ep1-resume",
+    "title": "W48 Mon · EP1 Resume sa 5 Minuto (ChatGPT)",
+    "series": "W48 · Monday 8:00 PM PHT · reel · Libre AI, Totoong Trabaho EP1",
+    "slot": "2026-11-23T20:00",
+    "type": "video",
+    "media": [
+      "docs/media/w48-mon-ep1-resume/resume-reel-v3.mp4"
+    ],
+    "cover": "docs/media/w48-mon-ep1-resume/resume-reel-v3-cover.jpg",
+    "captions": {
+      "file": "content/2026-W48/01-mon-ep1-resume/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w48-wed-ep2-guro-quiz",
+    "title": "W48 Wed · EP2 Guro? Quiz sa 1 Minuto (Gemini)",
+    "series": "W48 · Wednesday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP2",
+    "slot": "2026-11-25T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w48-wed-ep2-guro-quiz/quiz-reel-v2.mp4"
+    ],
+    "cover": "docs/media/w48-wed-ep2-guro-quiz/quiz-reel-v2-cover.jpg",
+    "captions": {
+      "file": "content/2026-W48/02-wed-ep2-guro-quiz/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w48-thu-guro-slides",
+    "title": "W48 Thu · Guro: Quiz + Answer Key sa 1 Minuto (slides)",
+    "series": "W48 · Thursday 7:00 AM PHT · carousel · companion to EP2 (morning test)",
+    "slot": "2026-11-26T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W48/04-thu-guro-slides/drafts/slides/s1.png",
+      "content/2026-W48/04-thu-guro-slides/drafts/slides/s2.png",
+      "content/2026-W48/04-thu-guro-slides/drafts/slides/s3.png",
+      "content/2026-W48/04-thu-guro-slides/drafts/slides/s4.png",
+      "content/2026-W48/04-thu-guro-slides/drafts/slides/s5.png",
+      "content/2026-W48/04-thu-guro-slides/drafts/slides/s6.png"
+    ],
+    "cover": "content/2026-W48/04-thu-guro-slides/drafts/slides/s1.png",
+    "captions": {
+      "file": "content/2026-W48/04-thu-guro-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w48-thu-13th-month",
+    "title": "W48 Thu · 13th Month Mo, Saan Mapupunta? (Gemini)",
+    "series": "W48 · Thursday 7:00 PM PHT · reel · 13th month",
+    "slot": "2026-11-26T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w48-thu-13th-month/thirteenth-reel-v1.mp4"
+    ],
+    "cover": "docs/media/w48-thu-13th-month/thirteenth-reel-v1-cover.jpg",
+    "captions": {
+      "file": "content/2026-W48/04b-thu-13th-month/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w48-fri-ep3-galit-customer",
+    "title": "W48 Fri · EP3 Galit si Customer? Kalmado Ka (Gemini)",
+    "series": "W48 · Friday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP3",
+    "slot": "2026-11-27T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w48-fri-ep3-galit-customer/galit-reel-v2.mp4"
+    ],
+    "cover": "docs/media/w48-fri-ep3-galit-customer/galit-reel-v2-cover.jpg",
+    "captions": {
+      "file": "content/2026-W48/03-fri-ep3-galit-customer/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w48-sat-scam-slides",
+    "title": "W48 Sat · Peke ba ang Video? PhilHealth Cash Payout (slides)",
+    "series": "W48 · Saturday 7:00 AM PHT · carousel · scam check",
+    "slot": "2026-11-28T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W48/06-sat-scam-slides/drafts/slides/s1.png",
+      "content/2026-W48/06-sat-scam-slides/drafts/slides/s2.png",
+      "content/2026-W48/06-sat-scam-slides/drafts/slides/s3.png",
+      "content/2026-W48/06-sat-scam-slides/drafts/slides/s4.png",
+      "content/2026-W48/06-sat-scam-slides/drafts/slides/s5.png",
+      "content/2026-W48/06-sat-scam-slides/drafts/slides/s6.png"
+    ],
+    "cover": "content/2026-W48/06-sat-scam-slides/drafts/slides/s1.png",
+    "captions": {
+      "file": "content/2026-W48/06-sat-scam-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w49-sun-bts-reel",
+    "title": "W49 Sun · Behind the Scenes: Paano Ginagawa ang Tito AI",
+    "series": "W49 · Sunday 7:00 PM PHT · reel · behind the scenes",
+    "slot": "2026-11-29T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w49-bts-reel/bts-reel-v5.mp4"
+    ],
+    "cover": "docs/media/w49-bts-reel/bts-reel-cover.jpg",
+    "captions": {
+      "file": "content/2026-W49/bts-ai-posts/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w49-mon-ep4-caption-paninda",
+    "title": "W49 Mon · EP4 3 Caption para sa Paninda (ChatGPT)",
+    "series": "W49 · Monday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP4",
+    "slot": "2026-11-30T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w49-mon-ep4-caption-paninda/ep4-reel-v2.mp4"
+    ],
+    "cover": "docs/media/w49-mon-ep4-caption-paninda/ep4-reel-v2-cover.jpg",
+    "captions": {
+      "file": "content/2026-W49/01-mon-ep4-caption-paninda/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w49-tue-legit-check-slides",
+    "title": "W49 Tue · Legit Check Bago Mag-order (slides)",
+    "series": "W49 · Tuesday 7:00 AM PHT · carousel · companion to EP4",
+    "slot": "2026-12-01T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-1.png",
+      "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-2.png",
+      "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-3.png",
+      "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-4.png",
+      "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-5.png",
+      "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W49/02-tue-legit-check-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W49/02-tue-legit-check-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w49-wed-ep5-13th-month",
+    "title": "W49 Wed · EP5 13th Month? Huwag Muna Gastusin (Claude)",
+    "series": "W49 · Wednesday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP5",
+    "slot": "2026-12-02T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w49-wed-ep5/ep5-13th-month-v1.mp4"
+    ],
+    "cover": "docs/media/w49-wed-ep5/ep5-13th-month-v1-cover.jpg",
+    "captions": {
+      "file": "content/2026-W49/03-wed-ep5-13th-month/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w49-thu-regalo-slides",
+    "title": "W49 Thu · Regalo List sa ₱3,000 (slides)",
+    "series": "W49 · Thursday 7:00 AM PHT · carousel · companion to EP5",
+    "slot": "2026-12-03T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-1.png",
+      "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-2.png",
+      "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-3.png",
+      "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-4.png",
+      "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-5.png",
+      "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-6.png",
+      "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-7.png"
+    ],
+    "cover": "content/2026-W49/04-thu-regalo-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W49/04-thu-regalo-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w49-fri-imf-bpo-slides",
+    "title": "Sabi ng IMF: BPO at AI (slides)",
+    "series": "W49 · Friday extra news post · BPO",
+    "slot": "2026-12-04T12:30",
+    "type": "carousel",
+    "media": [
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-1.png",
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-2.png",
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-3.png",
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-4.png",
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-5.png",
+      "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W49/07-fri-imf-bpo-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W49/07-fri-imf-bpo-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w49-fri-ep6-cover-letter",
+    "title": "W49 Fri · EP6 Cover Letter para sa BPO (Gemini)",
+    "series": "W49 · Friday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP6",
+    "slot": "2026-12-04T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w49-fri-ep6-cover-letter/ep6-cover-letter-v3.mp4"
+    ],
+    "cover": "docs/media/w49-fri-ep6-cover-letter/ep6-cover.jpg",
+    "captions": {
+      "file": "content/2026-W49/05-fri-ep6-cover-letter/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w49-sat-bangko-call-slides",
+    "title": "W49 Sat · Tumawag ang 'Bangko' Mo? (slides)",
+    "series": "W49 · Saturday 7:00 AM PHT · carousel · scam check",
+    "slot": "2026-12-05T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-1.png",
+      "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-2.png",
+      "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-3.png",
+      "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-4.png",
+      "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-5.png",
+      "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W49/06-sat-bangko-call-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W49/06-sat-bangko-call-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w50-mon-libre-o-bayad",
+    "title": "W50 Mon · Libre Pa Ba o Oras Na Mag-bayad? (slides)",
+    "series": "W50 · Monday 8:00 PM PHT · carousel · Class #1 push",
+    "slot": "2026-12-07T20:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-1.png",
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-2.png",
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-3.png",
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-4.png",
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-5.png",
+      "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W50/01-mon-libre-o-bayad/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W50/01-mon-libre-o-bayad/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w50-tue-negosyo-slides",
+    "title": "AI sa Maliit na Negosyo (slides)",
+    "series": "W50 · Tuesday extra news post · MSME",
+    "slot": "2026-12-08T12:30",
+    "type": "carousel",
+    "media": [
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-1.png",
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-2.png",
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-3.png",
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-4.png",
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-5.png",
+      "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W50/02-tue-negosyo-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W50/02-tue-negosyo-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w50-wed-seminar-diary",
+    "title": "W50 Wed · Seminar Diary (reel, Jeff's voice)",
+    "series": "Moved from Dec 9 (Jeff, Dec 9) · proposed Tue Jan 12, 2027, 7 PM PHT for the Class #1 push",
+    "slot": "2027-01-12T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w50-wed-seminar-diary/seminar-diary-v1.mp4"
+    ],
+    "cover": "docs/media/w50-wed-seminar-diary/seminar-diary-cover.jpg",
+    "captions": {
+      "file": "content/2026-W50/03-wed-seminar-diary/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w50-thu-guro-remarks-slides",
+    "title": "Report Card Remarks sa 5 Minuto (slides)",
+    "series": "W50 · Thursday 7:00 AM PHT · guro",
+    "slot": "2026-12-10T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-1.png",
+      "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-2.png",
+      "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-3.png",
+      "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-4.png",
+      "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-5.png",
+      "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W50/04-thu-guro-remarks-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W50/04-thu-guro-remarks-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w50-fri-ep7-christmas-party",
+    "title": "W50 Fri · EP7 Christmas Party Plan (reel, Jeff's voice)",
+    "series": "W50 · Friday 7:00 PM PHT · reel · Libre AI, Totoong Trabaho EP7",
+    "slot": "2026-12-11T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w50-fri-ep7-christmas-party/ep7-christmas-party-v1.mp4"
+    ],
+    "cover": "docs/media/w50-fri-ep7-christmas-party/ep7-cover.jpg",
+    "captions": {
+      "file": "content/2026-W50/05-fri-ep7-christmas-party/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w50-sat-party-games-slides",
+    "title": "W50 Sat · 4 Party Games + Host Lines (slides)",
+    "series": "W50 · Saturday 7:00 AM PHT · slides · companion to EP7",
+    "slot": "2026-12-12T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-1.png",
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-2.png",
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-3.png",
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-4.png",
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-5.png",
+      "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W50/06-sat-party-games-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W50/06-sat-party-games-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w50-sun-grocery-slides",
+    "title": "Pamaskong handa sa ₱1,500: grocery list sa 1 prompt (slides)",
+    "series": "W50 · Sunday 7:00 AM PHT · budget",
+    "slot": "2026-12-13T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-1.png",
+      "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-2.png",
+      "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-3.png",
+      "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-4.png",
+      "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-5.png"
+    ],
+    "cover": "content/2026-W50/07-sun-grocery-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W50/07-sun-grocery-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w51-mon-payroll-reel",
+    "title": "13th month sa link? Scam (reel)",
+    "series": "W51 · Monday 8:00 PM PHT · scam",
+    "slot": "2026-12-14T20:00",
+    "type": "video",
+    "media": [
+      "docs/media/w51-mon-payroll-reel/w51-mon-payroll-reel-v1.mp4"
+    ],
+    "captions": {
+      "file": "content/2026-W51/01-mon-payroll-reel/drafts/captions.md"
+    },
+    "cover": "docs/media/w51-mon-payroll-reel/w51-mon-payroll-reel-v1-cover.jpg"
+  },
+  {
+    "id": "w51-tue-payroll-scam-slides",
+    "title": "5 senyales na scam ang 13th month message (slides)",
+    "series": "W51 · Tuesday 7:00 AM PHT · scam",
+    "slot": "2026-12-15T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-1.png",
+      "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-2.png",
+      "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-3.png",
+      "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-4.png",
+      "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-5.png",
+      "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W51/02-tue-payroll-scam-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W51/02-tue-payroll-scam-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w51-wed-dll-reel",
+    "title": "Buong linggong DLL, isang prompt (reel)",
+    "series": "W51 · Wednesday 7:00 PM PHT · guro",
+    "slot": "2026-12-16T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w51-wed-dll-reel/w51-wed-dll-reel-v1.mp4"
+    ],
+    "captions": {
+      "file": "content/2026-W51/03-wed-dll-reel/drafts/captions.md"
+    },
+    "cover": "docs/media/w51-wed-dll-reel/w51-wed-dll-reel-v1-cover.jpg"
+  },
+  {
+    "id": "w51-thu-dll-slides",
+    "title": "DLL sa 1 minuto (slides)",
+    "series": "W51 · Thursday 7:00 AM PHT · guro",
+    "slot": "2026-12-17T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-1.png",
+      "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-2.png",
+      "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-3.png",
+      "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-4.png",
+      "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-5.png",
+      "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W51/04-thu-dll-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W51/04-thu-dll-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w51-fri-claude-reel",
+    "title": "Claude sa Tagalog EP1: sagot sa customer (reel)",
+    "series": "W51 · Friday 7:00 PM PHT · Claude",
+    "slot": "2026-12-18T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/w51-fri-claude-reel/w51-fri-claude-reel-v1.mp4"
+    ],
+    "captions": {
+      "file": "content/2026-W51/05-fri-claude-reel/drafts/captions.md"
+    },
+    "cover": "docs/media/w51-fri-claude-reel/w51-fri-claude-reel-v1-cover.jpg"
+  },
+  {
+    "id": "w51-sat-pack-slides",
+    "title": "3 prompts mula sa libreng pack (slides)",
+    "series": "W51 · Saturday 7:00 AM PHT · pack",
+    "slot": "2026-12-19T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-1.png",
+      "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-2.png",
+      "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-3.png",
+      "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-4.png",
+      "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-5.png",
+      "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-6.png"
+    ],
+    "cover": "content/2026-W51/06-sat-pack-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W51/06-sat-pack-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w51-sat-signup-slides",
+    "title": "Sagot sa customer: prompt #8 mula sa libreng pack (slides)",
+    "series": "W51 · Saturday 7:00 AM PHT · sign-ups",
+    "slot": "2026-12-19T07:00",
+    "type": "carousel",
+    "media": [
+      "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-1.png",
+      "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-2.png",
+      "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-3.png",
+      "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-4.png",
+      "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-5.png"
+    ],
+    "cover": "content/2026-W51/07-sat-signup-slides/drafts/slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W51/07-sat-signup-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "kwento-ep1",
+    "title": "Tito AI Kwento EP1: \"Make it more professional\" (reel)",
+    "series": "Tito AI Kwento EP1 · Wed Dec 9, 7:00 PM PHT (replaces Seminar Diary)",
+    "slot": "2026-12-09T19:00",
+    "type": "video",
+    "media": [
+      "docs/media/kwento-ep1/kwento-ep1-draft-v3.mp4"
+    ],
+    "captions": {
+      "file": "content/series/tito-ai-kwento/ep01-captions.md"
+    },
+    "cover": "docs/media/kwento-ep1/kwento-ep1-draft-v3-cover.jpg"
+  },
+  {
+    "id": "kwento-ep2",
+    "title": "Tito AI Kwento EP2: 30 \"HM po?\", zero orders (reel)",
+    "series": "Tito AI Kwento EP2 · Tue Dec 15, 12:00 PM PHT · TikTok + FB + IG scheduled by Claude Code",
+    "slot": "2026-12-15T12:00",
+    "type": "video",
+    "media": [
+      "docs/media/kwento-ep2/kwento-ep2-draft-v3.mp4"
+    ],
+    "captions": {
+      "file": "content/series/tito-ai-kwento/ep02-captions.md"
+    },
+    "cover": "docs/media/kwento-ep2/kwento-ep2-draft-v3-cover.jpg"
+  },
+  {
+    "id": "w51-wed-jru-game-plan-slides",
+    "title": "JRU trend: 7-araw na AI game plan para sa online seller (slides)",
+    "series": "W51 trend extra · proposed Wed Dec 16, 12:00 PM PHT (lunch) · online sellers",
+    "slot": "2026-12-16T12:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w51-03b-wed-jru-game-plan-slides/slide-1.png",
+      "docs/media/w51-03b-wed-jru-game-plan-slides/slide-2.png",
+      "docs/media/w51-03b-wed-jru-game-plan-slides/slide-3.png",
+      "docs/media/w51-03b-wed-jru-game-plan-slides/slide-4.png",
+      "docs/media/w51-03b-wed-jru-game-plan-slides/slide-5.png",
+      "docs/media/w51-03b-wed-jru-game-plan-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w51-03b-wed-jru-game-plan-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W51/03b-wed-jru-game-plan-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "kwento-ep4",
+    "title": "Tito AI Kwento EP4: Magkano ang rate mo? (reel)",
+    "series": "Tito AI Kwento EP4 · Sun Dec 27, 12:00 PM PHT · scheduled TikTok + FB (Claude, Dec 17); IG from app (Jeff)",
+    "type": "video",
+    "media": [
+      "docs/media/kwento-ep4/kwento-ep4-draft-v1.mp4"
+    ],
+    "captions": {
+      "file": "content/series/tito-ai-kwento/ep04-captions.md"
+    },
+    "slot": "2026-12-27T12:00",
+    "cover": "docs/media/kwento-ep4/kwento-ep4-draft-v1-cover.jpg"
+  },
+  {
+    "id": "kwento-ep3",
+    "title": "Tito AI Kwento EP3: Noche Buena sa Compound (reel)",
+    "series": "Tito AI Kwento EP3 · Sun Dec 20, 12:00 PM PHT (noon test; FB/IG set in Business Suite, TikTok to move from 7 PM)",
+    "slot": "2026-12-20T12:00",
+    "type": "video",
+    "media": [
+      "docs/media/kwento-ep3/kwento-ep3-draft-v4.mp4"
+    ],
+    "captions": {
+      "file": "content/series/tito-ai-kwento/ep03-noche-buena.md"
+    },
+    "cover": "docs/media/kwento-ep3/kwento-ep3-cover.jpg"
+  },
+  {
+    "id": "w52-mon-noche-buena-slides",
+    "title": "Noche Buena plan sa 1 prompt (slides)",
+    "series": "W52 · Monday Dec 21, 7:00 AM PHT · companion to EP3",
+    "slot": "2026-12-21T07:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w52-01-mon-noche-buena-slides/slide-1.png",
+      "docs/media/w52-01-mon-noche-buena-slides/slide-2.png",
+      "docs/media/w52-01-mon-noche-buena-slides/slide-3.png",
+      "docs/media/w52-01-mon-noche-buena-slides/slide-4.png",
+      "docs/media/w52-01-mon-noche-buena-slides/slide-5.png",
+      "docs/media/w52-01-mon-noche-buena-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w52-01-mon-noche-buena-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W52/01-mon-noche-buena-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w52-tue-sulat-slides",
+    "title": "Christmas letter kay Nanay sa 1 prompt (slides)",
+    "series": "W52 · Tuesday Dec 22, 7:00 AM PHT · lahat",
+    "slot": "2026-12-22T07:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w52-02-tue-sulat-slides/slide-1.png",
+      "docs/media/w52-02-tue-sulat-slides/slide-2.png",
+      "docs/media/w52-02-tue-sulat-slides/slide-3.png",
+      "docs/media/w52-02-tue-sulat-slides/slide-4.png",
+      "docs/media/w52-02-tue-sulat-slides/slide-5.png",
+      "docs/media/w52-02-tue-sulat-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w52-02-tue-sulat-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W52/02-tue-sulat-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w52-wed-holiday-notice-slides",
+    "title": "Holiday notice sa customer: 3 message, 1 prompt (slides)",
+    "series": "W52 · Wednesday Dec 23, 7:00 PM PHT · online sellers",
+    "slot": "2026-12-23T19:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w52-03-wed-holiday-notice-slides/slide-1.png",
+      "docs/media/w52-03-wed-holiday-notice-slides/slide-2.png",
+      "docs/media/w52-03-wed-holiday-notice-slides/slide-3.png",
+      "docs/media/w52-03-wed-holiday-notice-slides/slide-4.png",
+      "docs/media/w52-03-wed-holiday-notice-slides/slide-5.png",
+      "docs/media/w52-03-wed-holiday-notice-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w52-03-wed-holiday-notice-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W52/03-wed-holiday-notice-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w52-thu-toka-slides",
+    "title": "Toka-toka sa Noche Buena, 1 prompt (slides + Christmas greeting)",
+    "series": "W52 · Thursday Dec 24, 7:00 AM PHT · bahay",
+    "slot": "2026-12-24T07:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w52-04-thu-toka-slides/slide-1.png",
+      "docs/media/w52-04-thu-toka-slides/slide-2.png",
+      "docs/media/w52-04-thu-toka-slides/slide-3.png",
+      "docs/media/w52-04-thu-toka-slides/slide-4.png",
+      "docs/media/w52-04-thu-toka-slides/slide-5.png",
+      "docs/media/w52-04-thu-toka-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w52-04-thu-toka-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W52/04-thu-toka-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w52-fri-pabalot-slides",
+    "title": "Plano sa tirang handa: pabalot, ubusin, i-ref (slides + Christmas greeting)",
+    "series": "W52 · Friday Dec 25, 10:00 AM PHT · bahay",
+    "slot": "2026-12-25T10:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w52-05-fri-pabalot-slides/slide-1.png",
+      "docs/media/w52-05-fri-pabalot-slides/slide-2.png",
+      "docs/media/w52-05-fri-pabalot-slides/slide-3.png",
+      "docs/media/w52-05-fri-pabalot-slides/slide-4.png",
+      "docs/media/w52-05-fri-pabalot-slides/slide-5.png",
+      "docs/media/w52-05-fri-pabalot-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w52-05-fri-pabalot-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W52/05-fri-pabalot-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w52-sat-tira-slides",
+    "title": "3 ulam mula sa tirang handa (slides)",
+    "series": "W52 · Saturday Dec 26, 7:00 AM PHT · bahay",
+    "slot": "2026-12-26T07:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w52-06-sat-tira-slides/slide-1.png",
+      "docs/media/w52-06-sat-tira-slides/slide-2.png",
+      "docs/media/w52-06-sat-tira-slides/slide-3.png",
+      "docs/media/w52-06-sat-tira-slides/slide-4.png",
+      "docs/media/w52-06-sat-tira-slides/slide-5.png",
+      "docs/media/w52-06-sat-tira-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w52-06-sat-tira-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W52/06-sat-tira-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w53-mon-rate-slides",
+    "title": "Magkano rate mo? Sagot sa client, 1 prompt (slides)",
+    "series": "W53 · Monday Dec 28, 7:00 AM PHT · VAs/freelancers (EP4 companion)",
+    "slot": "2026-12-28T07:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w53-01-mon-rate-slides/slide-1.png",
+      "docs/media/w53-01-mon-rate-slides/slide-2.png",
+      "docs/media/w53-01-mon-rate-slides/slide-3.png",
+      "docs/media/w53-01-mon-rate-slides/slide-4.png",
+      "docs/media/w53-01-mon-rate-slides/slide-5.png",
+      "docs/media/w53-01-mon-rate-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w53-01-mon-rate-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W53/01-mon-rate-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w53-tue-raffle-scam-slides",
+    "title": "New Year raffle scam: 4 na senyales (slides)",
+    "series": "W53 · Tuesday Dec 29, 7:00 AM PHT · everyone",
+    "slot": "2026-12-29T07:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w53-02-tue-raffle-scam-slides/slide-1.png",
+      "docs/media/w53-02-tue-raffle-scam-slides/slide-2.png",
+      "docs/media/w53-02-tue-raffle-scam-slides/slide-3.png",
+      "docs/media/w53-02-tue-raffle-scam-slides/slide-4.png",
+      "docs/media/w53-02-tue-raffle-scam-slides/slide-5.png",
+      "docs/media/w53-02-tue-raffle-scam-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w53-02-tue-raffle-scam-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W53/02-tue-raffle-scam-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w53-wed-seller-calendar-slides",
+    "title": "2027 sales calendar ng online seller, 1 prompt (slides)",
+    "series": "W53 · Wednesday Dec 30, 7:00 AM PHT · online sellers (Rizal Day)",
+    "slot": "2026-12-30T07:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w53-03-wed-seller-calendar-slides/slide-1.png",
+      "docs/media/w53-03-wed-seller-calendar-slides/slide-2.png",
+      "docs/media/w53-03-wed-seller-calendar-slides/slide-3.png",
+      "docs/media/w53-03-wed-seller-calendar-slides/slide-4.png",
+      "docs/media/w53-03-wed-seller-calendar-slides/slide-5.png",
+      "docs/media/w53-03-wed-seller-calendar-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w53-03-wed-seller-calendar-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W53/03-wed-seller-calendar-slides/drafts/captions.md"
+    }
+  },
+  {
+    "id": "w53-thu-new-year-prompts-slides",
+    "title": "5 prompt para sa Bagong Taon (slides)",
+    "series": "W53 · Thursday Dec 31, 7:00 AM PHT · everyone",
+    "slot": "2026-12-31T07:00",
+    "type": "carousel",
+    "media": [
+      "docs/media/w53-04-thu-new-year-prompts-slides/slide-1.png",
+      "docs/media/w53-04-thu-new-year-prompts-slides/slide-2.png",
+      "docs/media/w53-04-thu-new-year-prompts-slides/slide-3.png",
+      "docs/media/w53-04-thu-new-year-prompts-slides/slide-4.png",
+      "docs/media/w53-04-thu-new-year-prompts-slides/slide-5.png",
+      "docs/media/w53-04-thu-new-year-prompts-slides/slide-6.png"
+    ],
+    "cover": "docs/media/w53-04-thu-new-year-prompts-slides/slide-1.png",
+    "captions": {
+      "file": "content/2026-W53/04-thu-new-year-prompts-slides/drafts/captions.md"
+    }
   }
- },
- {
-  "id": "w52-tue-sulat-slides",
-  "title": "Christmas letter kay Nanay sa 1 prompt (slides)",
-  "series": "W52 · Tuesday Dec 22, 7:00 AM PHT · lahat",
-  "slot": "2026-12-22T07:00",
-  "type": "carousel",
-  "media": [
-   "docs/media/w52-02-tue-sulat-slides/slide-1.png",
-   "docs/media/w52-02-tue-sulat-slides/slide-2.png",
-   "docs/media/w52-02-tue-sulat-slides/slide-3.png",
-   "docs/media/w52-02-tue-sulat-slides/slide-4.png",
-   "docs/media/w52-02-tue-sulat-slides/slide-5.png",
-   "docs/media/w52-02-tue-sulat-slides/slide-6.png"
-  ],
-  "cover": "docs/media/w52-02-tue-sulat-slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W52/02-tue-sulat-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w52-wed-holiday-notice-slides",
-  "title": "Holiday notice sa customer: 3 message, 1 prompt (slides)",
-  "series": "W52 · Wednesday Dec 23, 7:00 PM PHT · online sellers",
-  "slot": "2026-12-23T19:00",
-  "type": "carousel",
-  "media": [
-   "docs/media/w52-03-wed-holiday-notice-slides/slide-1.png",
-   "docs/media/w52-03-wed-holiday-notice-slides/slide-2.png",
-   "docs/media/w52-03-wed-holiday-notice-slides/slide-3.png",
-   "docs/media/w52-03-wed-holiday-notice-slides/slide-4.png",
-   "docs/media/w52-03-wed-holiday-notice-slides/slide-5.png",
-   "docs/media/w52-03-wed-holiday-notice-slides/slide-6.png"
-  ],
-  "cover": "docs/media/w52-03-wed-holiday-notice-slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W52/03-wed-holiday-notice-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w52-sat-tira-slides",
-  "title": "3 ulam mula sa tirang handa (slides)",
-  "series": "W52 · Saturday Dec 26, 7:00 AM PHT · bahay",
-  "slot": "2026-12-26T07:00",
-  "type": "carousel",
-  "media": [
-   "docs/media/w52-06-sat-tira-slides/slide-1.png",
-   "docs/media/w52-06-sat-tira-slides/slide-2.png",
-   "docs/media/w52-06-sat-tira-slides/slide-3.png",
-   "docs/media/w52-06-sat-tira-slides/slide-4.png",
-   "docs/media/w52-06-sat-tira-slides/slide-5.png",
-   "docs/media/w52-06-sat-tira-slides/slide-6.png"
-  ],
-  "cover": "docs/media/w52-06-sat-tira-slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W52/06-sat-tira-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w53-mon-rate-slides",
-  "title": "Magkano rate mo? Sagot sa client, 1 prompt (slides)",
-  "series": "W53 · Monday Dec 28, 7:00 AM PHT · VAs/freelancers (EP4 companion)",
-  "slot": "2026-12-28T07:00",
-  "type": "carousel",
-  "media": [
-   "docs/media/w53-01-mon-rate-slides/slide-1.png",
-   "docs/media/w53-01-mon-rate-slides/slide-2.png",
-   "docs/media/w53-01-mon-rate-slides/slide-3.png",
-   "docs/media/w53-01-mon-rate-slides/slide-4.png",
-   "docs/media/w53-01-mon-rate-slides/slide-5.png",
-   "docs/media/w53-01-mon-rate-slides/slide-6.png"
-  ],
-  "cover": "docs/media/w53-01-mon-rate-slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W53/01-mon-rate-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w53-tue-raffle-scam-slides",
-  "title": "New Year raffle scam: 4 na senyales (slides)",
-  "series": "W53 · Tuesday Dec 29, 7:00 AM PHT · everyone",
-  "slot": "2026-12-29T07:00",
-  "type": "carousel",
-  "media": [
-   "docs/media/w53-02-tue-raffle-scam-slides/slide-1.png",
-   "docs/media/w53-02-tue-raffle-scam-slides/slide-2.png",
-   "docs/media/w53-02-tue-raffle-scam-slides/slide-3.png",
-   "docs/media/w53-02-tue-raffle-scam-slides/slide-4.png",
-   "docs/media/w53-02-tue-raffle-scam-slides/slide-5.png",
-   "docs/media/w53-02-tue-raffle-scam-slides/slide-6.png"
-  ],
-  "cover": "docs/media/w53-02-tue-raffle-scam-slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W53/02-tue-raffle-scam-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w53-wed-seller-calendar-slides",
-  "title": "2027 sales calendar ng online seller, 1 prompt (slides)",
-  "series": "W53 · Wednesday Dec 30, 7:00 AM PHT · online sellers (Rizal Day)",
-  "slot": "2026-12-30T07:00",
-  "type": "carousel",
-  "media": [
-   "docs/media/w53-03-wed-seller-calendar-slides/slide-1.png",
-   "docs/media/w53-03-wed-seller-calendar-slides/slide-2.png",
-   "docs/media/w53-03-wed-seller-calendar-slides/slide-3.png",
-   "docs/media/w53-03-wed-seller-calendar-slides/slide-4.png",
-   "docs/media/w53-03-wed-seller-calendar-slides/slide-5.png",
-   "docs/media/w53-03-wed-seller-calendar-slides/slide-6.png"
-  ],
-  "cover": "docs/media/w53-03-wed-seller-calendar-slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W53/03-wed-seller-calendar-slides/drafts/captions.md"
-  }
- },
- {
-  "id": "w53-thu-new-year-prompts-slides",
-  "title": "5 prompt para sa Bagong Taon (slides)",
-  "series": "W53 · Thursday Dec 31, 7:00 AM PHT · everyone",
-  "slot": "2026-12-31T07:00",
-  "type": "carousel",
-  "media": [
-   "docs/media/w53-04-thu-new-year-prompts-slides/slide-1.png",
-   "docs/media/w53-04-thu-new-year-prompts-slides/slide-2.png",
-   "docs/media/w53-04-thu-new-year-prompts-slides/slide-3.png",
-   "docs/media/w53-04-thu-new-year-prompts-slides/slide-4.png",
-   "docs/media/w53-04-thu-new-year-prompts-slides/slide-5.png",
-   "docs/media/w53-04-thu-new-year-prompts-slides/slide-6.png"
-  ],
-  "cover": "docs/media/w53-04-thu-new-year-prompts-slides/slide-1.png",
-  "captions": {
-   "file": "content/2026-W53/04-thu-new-year-prompts-slides/drafts/captions.md"
-  }
- }
 ]
