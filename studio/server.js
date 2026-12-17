@@ -871,8 +871,8 @@ Follow .claude/skills/schedule-post/SKILL.md. Schedule only; never post now or b
         const st = postState[m[1]] || (postState[m[1]] = {approved: false, posted: {}, notes: ''});
         if (m[2] === 'approve') { st.approved = true; st.approvedAt = Date.now(); }
         if (m[2] === 'unapprove') st.approved = false;
-        if (m[2] === 'posted') st.posted[b.platform] = {at: Date.now(), link: (b.link || '').slice(0, 300)};
-        if (m[2] === 'unposted') delete st.posted[b.platform];
+        if (m[2] === 'posted') (st.posted ||= {})[b.platform || 'unknown'] = {at: Date.now(), link: (b.link || '').slice(0, 300)};
+        if (m[2] === 'unposted') delete (st.posted ||= {})[b.platform];
         if (m[2] === 'notes') st.notes = String(b.notes || '').slice(0, 2000);
         savePostState();
         return json(res, 200, st);

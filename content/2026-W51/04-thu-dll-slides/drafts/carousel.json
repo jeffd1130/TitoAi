@@ -1,0 +1,62 @@
+{
+  "title": "W51 Thu · DLL sa 1 minuto (slides)",
+  "series": "W51 · Thursday 7:00 AM PHT · Guro Miyerkules companion · guro",
+  "captions": "content/2026-W51/04-thu-dll-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "MA'AM, SIR",
+      "headline": "DLL sa 1 minuto?",
+      "highlight": "Ito ang prompt.",
+      "body": "Buong linggong plano mula sa isang prompt. Ikaw pa rin ang huling check.",
+      "chibi": "wave",
+      "label": "Comment PACK o i-tap ang link sa bio ▼"
+    },
+    {
+      "bg": "cream",
+      "kicker": "STEP 1",
+      "headline": "Ihanda ito",
+      "list": [
+        "Grade at subject",
+        "Competency mula sa MATATAG curriculum guide",
+        "Ilang araw at ilang minuto bawat araw"
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "STEP 2 · I-COPY ITO",
+      "headline": "Ang prompt",
+      "prompt": "Gumawa ka ng Daily Lesson Log para sa Grade [__] [subject], 5 araw, [__] minuto bawat araw. Competency: [i-paste mula sa MATATAG curriculum guide]. Bawat araw: layunin, activity at maikling assessment. Gawing table. Huwag mag-imbento ng competency na wala sa binigay ko.",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "I-paste ang competency",
+      "highlight": "mula mismo sa guide",
+      "body": "Kapag hinulaan ng AI ang competency, puwedeng mali. Ibigay mo ang eksaktong text, at doon lang siya kukuha.",
+      "chibi": "surprised"
+    },
+    {
+      "bg": "cream",
+      "kicker": "HUWAG ILAGAY SA AI",
+      "headline": "Protektahan ang bata",
+      "list": [
+        "Pangalan o grades ng estudyante",
+        "Address, contact o info ng magulang",
+        "Litrato ng bata"
+      ],
+      "body": "DepEd Order 003, s.2026: katulong lang ang AI, ang guro pa rin ang nagche-check.",
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save mo",
+      "highlight": "para sa Lunes",
+      "body": "May 10 libreng prompts pa sa pack.",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇",
+      "chibi": "teach"
+    }
+  ]
+}

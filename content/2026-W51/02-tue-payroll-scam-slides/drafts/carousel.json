@@ -1,0 +1,64 @@
+{
+  "title": "W51 Tue · 5 senyales na scam ang 13th month message (slides)",
+  "series": "W51 · Tuesday 7:00 AM PHT · Legit Check companion · scam",
+  "captions": "content/2026-W51/02-tue-payroll-scam-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "LEGIT CHECK",
+      "headline": "May link para sa 13th month mo?",
+      "highlight": "Hinay muna.",
+      "body": "5 senyales na scam ang payroll message, at ano ang gagawin mo.",
+      "chibi": "surprised",
+      "label": "Comment PACK o i-tap ang link sa bio ▼"
+    },
+    {
+      "bg": "cream",
+      "kicker": "RED FLAGS 1–4",
+      "headline": "Kahina-hinala kapag…",
+      "list": [
+        "May link na pinapa-click para \"ma-release\" ang pera",
+        "Humihingi ng bank details, OTP o password",
+        "Hindi galing sa HR o payroll na kilala mo",
+        "Mali-mali ang spelling o pangalan ng company"
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "RED FLAG #5",
+      "headline": "Pinapamadali ka",
+      "highlight": "\"Ngayong araw lang!\"",
+      "body": "Kapag minamadali ka, gusto nilang hindi ka na mag-isip. Huminto, huminga, mag-verify.",
+      "chibi": "surprised"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · LIBRENG AI",
+      "headline": "Ipa-check kay AI",
+      "prompt": "Nakatanggap ako ng message: \"[i-paste ang message, tanggalin ang pangalan at number mo]\". Ano ang mga red flag dito, at ano ang tamang gawin bago ako mag-reply?",
+      "chibi": "none",
+      "label": "Huwag i-paste ang personal info mo"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANO ANG GAGAWIN",
+      "headline": "Bago mag-reply",
+      "list": [
+        "Huwag i-click ang link",
+        "Tawagan ang HR o payroll sa number na alam mo na",
+        "I-report sa CICC hotline 1326",
+        "Sabihan ang pamilya at katrabaho"
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-share mo",
+      "highlight": "sa group chat ng opisina",
+      "body": "I-save ito. May 10 libreng prompts pa sa pack.",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇",
+      "chibi": "wave"
+    }
+  ]
+}

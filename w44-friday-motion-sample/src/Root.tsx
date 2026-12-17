@@ -18,6 +18,8 @@ import { MonEp4ReelComposition } from "./MonEp4Reel";
 import { WedEp5ReelComposition } from "./WedEp5Reel";
 import { FriEp6ReelComposition } from "./FriEp6Reel";
 import { FriEp7ReelComposition } from "./FriEp7Reel";
+import { W51Compositions } from "./W51Reels";
+import { KwentoCompositions } from "./KwentoEp1";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -42,6 +44,8 @@ export const RemotionRoot: React.FC = () => {
       <FriEp6ReelComposition />
       <FriEp7ReelComposition />
       <WedSeminarDiaryComposition />
+      <W51Compositions />
+      <KwentoCompositions />
     </>
   );
 };

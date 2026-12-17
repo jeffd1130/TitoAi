@@ -27,7 +27,7 @@ Market: Class B and C first, some Class A. Write so a BPO worker and a business 
 - Add "(AI voice ang gamit dito.)" to each caption when the AI voice is used.
 
 ## Captions
-Write separate TikTok, Instagram, and Facebook captions. Follow the hashtag count in the most recent dated note in `CLAUDE.md` (recent posts use five per platform) and always include `#TitoAIPH #MgaPamangkin #AIParaSaAtin`. One CTA each.
+Write separate TikTok, Instagram, and Facebook captions. Follow the hashtag count in the most recent dated note in `CLAUDE.md` (recent posts use five per platform) and always include `#TitoAIPH #MgaPamangkin #AIParaSaAtin`. One CTA each. **CTA placement (Dec 7):** wording "Comment PACK o i-tap ang link sa bio"; put "Comment PACK" in the first 3 seconds of reels (on-screen text with the hook, never over the chibi face) and repeat at the end; on slide 1 of carousels (small line under the hook) and the last slide; and in the first line or two of each caption.
 
 ## Output
 Save to the slot's `drafts/`: `script.md` (slide-by-slide or timed script) and `captions.md`. Return the file paths, the hook, and any placeholders Jeff still needs to fill. Do not touch Canva, Telegram, Buffer, or `schedule.json`.

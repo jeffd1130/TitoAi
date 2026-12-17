@@ -36,9 +36,9 @@ const coral = '#FF6B4A';
 const font = 'Arial, Helvetica, sans-serif';
 
 const THEMES = {
-  cream: {bg: cream, text: navy, accent: teal, logo: 'carousel-logo-light.png', pipOn: navy, pipOff: '#0A0F1E40'},
-  marigold: {bg: marigold, text: navy, accent: navy, logo: 'carousel-logo-gold.png', pipOn: navy, pipOff: '#0A0F1E40'},
-  navy: {bg: navy, text: cream, accent: marigold, logo: 'tito-logo-on-dark.png', pipOn: marigold, pipOff: '#FFF8E740'},
+  cream: {bg: cream, text: navy, accent: teal, logo: 'tito-logo-chibi-ph.png', pipOn: navy, pipOff: '#0A0F1E40'},
+  marigold: {bg: marigold, text: navy, accent: navy, logo: 'tito-logo-chibi-ph.png', pipOn: navy, pipOff: '#0A0F1E40'},
+  navy: {bg: navy, text: cream, accent: marigold, logo: 'tito-logo-chibi-ph.png', pipOn: marigold, pipOff: '#FFF8E740'},
 };
 
 // Shrink long headlines so they never overflow.
@@ -82,7 +82,7 @@ const SlideView = ({slide, index, total}: {slide: Slide; index: number; total: n
     {slide.label ? <div style={{position: 'absolute', left: 80, bottom: 150, backgroundColor: '#FFFFFFE6', color: navy, border: `2px solid ${teal}`, borderRadius: 999, padding: '6px 16px', font: `700 22px ${font}`}}>{slide.label}</div> : null}
 
     {/* footer: logo + page dots */}
-    <Img src={staticFile(t.logo)} style={{position: 'absolute', left: 70, bottom: 48, height: 64, objectFit: 'contain'}} />
+    <Img src={staticFile(t.logo)} style={{position: 'absolute', left: 70, bottom: 40, height: 84, objectFit: 'contain'}} />
     <div style={{position: 'absolute', right: 70, bottom: 70, display: 'flex', gap: 12}}>
       {Array.from({length: total}).map((_, i) => <div key={i} style={{width: 16, height: 16, borderRadius: '50%', backgroundColor: i === index ? t.pipOn : 'transparent', border: `3px solid ${i === index ? t.pipOn : t.pipOff}`}} />)}
     </div>

@@ -42,3 +42,6 @@ Write `content/<YYYY-W##>/<slot>/drafts/chatgpt-slide-pack.md` containing:
 5. **After ChatGPT:** save PNGs to `docs/slides/<W##>-<day>/s1.png … s5.png`
 
 Return the file path and a 2-line summary. You do not call ChatGPT, Canva, Telegram, or Buffer.
+
+
+**CTA placement (Jeff, Dec 7, 2026):** slide 1 carries a small "Comment PACK o i-tap ang link sa bio" line under the hook; the last slide repeats it (captions use the same wording). Never place text over the chibi face.

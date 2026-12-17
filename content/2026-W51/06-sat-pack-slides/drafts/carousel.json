@@ -1,0 +1,57 @@
+{
+  "title": "W51 Sat · 3 prompts + laman ng libreng pack (slides)",
+  "series": "W51 · Saturday 7:00 AM PHT · pack",
+  "captions": "content/2026-W51/06-sat-pack-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "MULA SA LIBRENG PACK",
+      "headline": "3 prompts",
+      "highlight": "na magagamit mo ngayon",
+      "body": "Galing sa libreng Tito AI prompt pack. Subukan sa libreng ChatGPT, Gemini o Claude.",
+      "chibi": "wave",
+      "label": "Comment PACK o i-tap ang link sa bio ▼"
+    },
+    {
+      "bg": "cream",
+      "kicker": "PARA SA GURO",
+      "headline": "Quiz mula sa lesson mo",
+      "prompt": "Gumawa ng 10-item multiple choice quiz mula LANG sa text na ito: [i-paste ang lesson]. Para sa Grade [__]. Lagyan ng answer key sa dulo. Huwag magdagdag ng impormasyon na wala sa text.",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "PARA SA BPO AT OFFICE",
+      "headline": "Magulong notes → action items",
+      "prompt": "Ito ang magulong notes ko mula sa meeting/call: [i-paste]. Gawing table na may TASK, SINO, at DEADLINE. Kung walang nakasulat na sino o deadline, isulat ang \"?\" — huwag hulaan.",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "PARA SA MALIIT NA NEGOSYO",
+      "headline": "Caption para sa paninda",
+      "prompt": "Produkto: [ano], presyo: [₱__], para kay: [sino ang bibili]. Gumawa ng 3 maikling Taglish caption: isang nakakatawa, isang diretso, isang may promo. Huwag mag-claim ng hindi totoo tungkol sa produkto.",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Kulang ang sagot?",
+      "highlight": "Sabihin lang ito",
+      "list": [
+        "\"Mas maikli\"",
+        "\"Mas simple\"",
+        "\"Gawin mong table\""
+      ],
+      "chibi": "surprised"
+    },
+    {
+      "bg": "navy",
+      "headline": "10 prompts, libre",
+      "highlight": "guro · BPO · negosyo · career",
+      "body": "Nasa libreng pack ang 7 pa. Ikaw pa rin ang huling check sa sagot ng AI.",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇",
+      "chibi": "teach"
+    }
+  ]
+}

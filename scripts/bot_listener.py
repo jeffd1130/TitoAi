@@ -248,7 +248,7 @@ def handle_chat(text: str) -> str:
     except Exception:
         return "⚠️ Tito AI Studio isn't running on the Mac. Start it with <code>bash studio/start.sh</code>."
     threading.Thread(target=_watch_reply, args=(run["id"], len(run.get("events") or [])), daemon=True).start()
-    return "🎙️ Got it. Tito AI is working on it; the reply will come here."
+    return ""  # no acknowledgement (Jeff, Dec 8); the reply arrives when ready
 
 
 COMMAND_MAP = {
@@ -262,6 +262,31 @@ COMMAND_MAP = {
 
 
 # ── Main loop ───────────────────────────────────────────────────────────────────
+
+RECORDINGS_DIR = Path("/Users/jeff/Documents/Claude/TItoAi/handoff/recordings")
+
+def handle_media(msg: dict) -> str:
+    """Save a video Jeff sends (video, document or video note) to handoff/recordings/."""
+    media = msg.get("video") or msg.get("document") or msg.get("video_note")
+    if not media:
+        return ""
+    if media.get("file_size", 0) > 20 * 1024 * 1024:
+        return ("⚠️ That file is over 20 MB, the Telegram bot download limit. "
+                "Send it to Claude another way (Google Drive link, or plug in the phone).")
+    info = _call("getFile", {"file_id": media["file_id"]})["result"]
+    name = media.get("file_name") or Path(info["file_path"]).name
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+    RECORDINGS_DIR.mkdir(parents=True, exist_ok=True)
+    dest = RECORDINGS_DIR / f"{stamp}-{name}"
+    url = f"https://api.telegram.org/file/bot{BOT_TOKEN}/{info['file_path']}"
+    with urllib.request.urlopen(url, timeout=120) as r, open(dest, "wb") as f:
+        f.write(r.read())
+    note = (msg.get("caption") or "").strip()
+    if note:
+        dest.with_suffix(dest.suffix + ".txt").write_text(note)
+    log.info("Saved recording %s", dest)
+    return f"✅ Saved for Claude: <code>{dest.name}</code> ({media.get('file_size', 0)//1024} KB)"
+
 def main() -> None:
     log.info("Bot listener starting up.")
     send_message("🤖 Tito AI bot online · Send /help for commands")
@@ -281,6 +306,14 @@ def main() -> None:
                 from_chat = msg.get("chat", {}).get("id")
                 if from_chat != CHAT_ID:
                     log.info("Ignored message from chat_id=%s", from_chat)
+                    continue
+
+                if msg.get("video") or msg.get("document") or msg.get("video_note"):
+                    try:
+                        send_message(handle_media(msg))
+                    except Exception:
+                        log.error("Media save failed:\n%s", traceback.format_exc())
+                        send_message("❌ Couldn't save that file. Claude will check the bot log.")
                     continue
 
                 text = (msg.get("text") or "").strip()
@@ -303,7 +336,9 @@ def main() -> None:
                         f"❓ Unknown command: <code>{command}</code>\n\nSend /help for the list."
                     )
                 elif text:
-                    send_message(handle_chat(text))
+                    reply = handle_chat(text)
+                    if reply:
+                        send_message(reply)
 
         except KeyboardInterrupt:
             log.info("Interrupted — shutting down.")

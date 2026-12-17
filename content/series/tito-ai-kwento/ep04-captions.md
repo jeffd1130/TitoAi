@@ -1,6 +1,6 @@
 # Tito AI Kwento EP4: "Magkano ang rate mo?" (captions)
 
-Video: `docs/media/kwento-ep4/kwento-ep4-draft-v1.mp4` (44.6 s, -14 LUFS, cover `kwento-ep4-draft-v1-cover.jpg`). **Draft v1, Dec 15. Approved by Jeff, Dec 15. No post date.** Reels are on hold (Jeff, Dec 15); the series continues in January only if EP2/EP3 beat regular reels (Dec 28 review). Earliest slot: Wed Jan 6, 2027, 7:00 PM PHT.
+Video: `docs/media/kwento-ep4/kwento-ep4-draft-v1.mp4` (44.6 s, -14 LUFS, cover `kwento-ep4-draft-v1-cover.jpg`). **Draft v1, Dec 15. Approved by Jeff, Dec 15. Post date: Sun Dec 27, 2026, 12:00 PM PHT (moved up from Jan 6 by Jeff, Dec 17).**
 Script: `ep03-magkano-rate-mo.md` (written as EP3, moved when Noche Buena took that slot). Raw: `ep04-raw/` (voices) and `ep03-raw/screen-recording.mp4` (Jeff's recording).
 AI voices (Mia = Nika, Tito = Finn, Google AI Studio, Dec 15). Mia is fictional. The payoff is Jeff's real free Gemini recording (Dec 10, "Upgrade" visible = free account), so "libre" is accurate. The frame showing the clipboard (private codes) is not used; the profile photo is blurred. The $6/hour rate is a labeled sample.
 

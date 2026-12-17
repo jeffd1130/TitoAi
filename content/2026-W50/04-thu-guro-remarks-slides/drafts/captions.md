@@ -44,3 +44,6 @@ Same PACK reply as the W50 Mon post (prompt pack link).
 
 ## Before posting
 - Test the slide 3 prompt once on a free account (3 sample codes, no names) to confirm it doesn't invent details. If it does, tighten the prompt before Thu.
+
+## Sound
+- TikTok: add a Commercial Music Library sound when posting (Jeff, Dec 9). IG/FB: sound only if posted from the app.

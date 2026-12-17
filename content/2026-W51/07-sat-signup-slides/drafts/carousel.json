@@ -1,0 +1,52 @@
+{
+  "title": "W51 Sat · Sagot sa customer: prompt #8 mula sa libreng pack (slides)",
+  "series": "W51 · Saturday 7:00 AM PHT · sign-ups",
+  "captions": "content/2026-W51/07-sat-signup-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "PROMPT #8 MULA SA LIBRENG PACK",
+      "headline": "Sagot sa customer",
+      "highlight": "sa 10 segundo",
+      "image": "w51sat/proof-reply.png",
+      "imageLabel": "Totoong Claude output · sample na tindahan",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · LIBRENG AI",
+      "headline": "Ang prompt",
+      "prompt": "Ito ang tanong ng customer: [i-paste]. Ito ang totoong info ng tindahan ko: [presyo, delivery, oras]. Gumawa ng magalang at maikling Taglish na sagot gamit LANG ang info na binigay ko.",
+      "chibi": "teach",
+      "label": "Subukan sa libreng ChatGPT, Gemini o Claude"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "\"Gamitin LANG ang info ko\"",
+      "body": "Kapag hindi mo ito sinabi, puwedeng manghula ang AI ng presyo o delivery. Ikaw pa rin ang mag-check bago i-send.",
+      "chibi": "surprised"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANO PA ANG NASA PACK",
+      "headline": "10 prompts, libre",
+      "list": [
+        "Guro: quiz at lesson plan",
+        "BPO: sagot sa galit na customer",
+        "Office: email sa boss at weekly report",
+        "Career: resume at interview practice"
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "Kunin ang libreng pack",
+      "highlight": "ilang tanong lang",
+      "body": "Pagka-submit ng form, lalabas agad ang download link. May waitlist din para sa January class.",
+      "chibi": "wave",
+      "label": "Comment PACK o i-tap ang link sa bio"
+    }
+  ]
+}

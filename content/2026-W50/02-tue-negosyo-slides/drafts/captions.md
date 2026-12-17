@@ -50,3 +50,9 @@ Same PACK reply as the W50 Mon post (prompt pack link).
 - Control: W50 Mon "Libre pa ba" (TikTok, silent, Mon Dec 7 8 PM).
 - Compare at 24 h: TikTok views, average watch time, % viewed all slides. Note the time-slot difference (Tue 12:30 PM holiday vs Mon 8 PM) when reading the result.
 - IG/FB: no sound (Meta Business Suite can't add music to scheduled carousels).
+
+## Sound test result (Dec 9, ~1 day in)
+- TikTok WITH sound (this post): 156 views, avg watch 20.17s, 7.7% watched full, 5 likes, 2 shares.
+- TikTok silent control (W50 Mon): 166 views, avg watch 8.82s, 4.2% watched full, 3 likes, 1 share.
+- Sound post held viewers about 2.3x longer. Views about the same. One test, different time slots, so not proof yet; repeat with W50 Thu/Sat.
+- IG: not compared. IG web does not show whether a carousel has music or its per-post insights; check in the IG app.

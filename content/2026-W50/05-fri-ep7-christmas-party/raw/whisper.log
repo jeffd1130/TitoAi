@@ -1,0 +1,15 @@
+/Users/jeff/Library/Python/3.9/lib/python/site-packages/whisper/transcribe.py:126: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+[00:01.000 --> 00:03.340]  Christmas party ng opisina?
+[00:05.040 --> 00:06.900]  Ano yan sa isang prob?
+[00:07.860 --> 00:10.000]  Program, games, at script.
+[00:11.400 --> 00:13.380]  Script pa ng host. Libre.
+[00:13.720 --> 00:19.400]  Pano? Sabihin mo kung ilan kayo, ilang oras, at magkano ang budget.
+[00:20.460 --> 00:24.640]  Tapos ang sekreto, sabihin mong hindi nakakahiyang games.
+[00:25.780 --> 00:27.800]  Tingnan mo, may oras bawad part.
+[00:27.800 --> 00:30.860]  May games, may linya pa ang host.
+[00:31.340 --> 00:32.460]  Ikaw pa rin mag-aayos.
+[00:32.660 --> 00:35.540]  Check ang budget at ilagay ang pangalan nyo.
+[00:36.220 --> 00:37.740]  Gusto mo ng prompt? Comment pack.
+[00:38.860 --> 00:41.220]  Ikaw, may Christmas party ba kayong ngayong taon?
+[00:41.940 --> 00:42.580]  Meron na wala.

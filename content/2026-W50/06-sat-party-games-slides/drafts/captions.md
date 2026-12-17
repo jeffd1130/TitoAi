@@ -42,3 +42,6 @@ Alin ang lalaruin n'yo? Type 1, 2, 3 o 4 👇
 ## Notes
 - Measurable job: saves + PACK comments (target 3+).
 - Hypothesis: a "ready to use" games list gets more saves than the how-to slides.
+
+## Sound
+- TikTok: add a Commercial Music Library sound when posting (Jeff, Dec 9). IG/FB: sound only if posted from the app.

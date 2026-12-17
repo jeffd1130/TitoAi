@@ -1,0 +1,12 @@
+{
+  "title": "W50 Sun · Pamaskong handa sa ₱1,500: grocery list sa 1 prompt (slides)",
+  "series": "W50 · Sunday 7:00 AM PHT · budget",
+  "captions": "content/2026-W50/07-sun-grocery-slides/drafts/captions.md",
+  "slides": [
+    {"bg": "navy", "kicker": "LINGGO NG PAMIMILI", "headline": "Handa sa ₱1,500?", "highlight": "Grocery list sa 1 prompt", "body": "Ilista muna bago mamalengke.", "cta": "Comment PACK o i-tap ang link sa bio 👇", "chibi": "wave"},
+    {"bg": "cream", "kicker": "I-COPY ITO · LIBRENG AI", "headline": "Ang prompt", "prompt": "Pamaskong handa para sa [ilang tao], ₱[1,500] ang budget. Ito ang gusto kong lutuin: [ilista, o \"ikaw na ang pumili ng 3 ulam\"]. Ito ang meron na sa bahay: [bigas, mantika...]. Gumawa ng grocery list na naka-grupo: palengke, grocery, sari-sari store. Lagyan ng dami at tantyang presyo bawat item, at total. Kung lalampas sa budget, sabihin kung ano ang puwedeng palitan.", "chibi": "none", "label": "Subukan sa libreng ChatGPT, Gemini o Claude"},
+    {"bg": "marigold", "kicker": "ANG SIKRETO", "headline": "Sabihin kung ilan kayo", "highlight": "at ano ang meron na", "body": "Mas tama ang dami kapag alam ng AI kung ilan ang kakain. Para hindi madoble ang bibilhin, ilista ang meron na sa bahay.", "chibi": "surprised"},
+    {"bg": "cream", "kicker": "BAGO MAMALENGKE", "headline": "I-check muna", "list": ["Tantya lang ang presyo ng AI. Iba-iba sa palengke", "Burahin ang meron na sa bahay", "Mag-iwan ng kaunting sobra sa budget", "I-screenshot ang list sa phone"], "chibi": "none"},
+    {"bg": "navy", "headline": "May 10 libreng prompts pa", "highlight": "sa libreng pack", "body": "Para sa guro, BPO, office, negosyo at career. Ilang tanong lang sa form, lalabas agad ang download link.", "chibi": "teach", "label": "Comment PACK o i-tap ang link sa bio"}
+  ]
+}

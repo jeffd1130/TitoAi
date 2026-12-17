@@ -1,0 +1,323 @@
+{
+  "pulled": "2026-12-09",
+  "pulled_by": "Claude Code, Wed Dec 9 (TikTok Studio + Meta Business Suite, Tito Ai PH). Meta data runs to Dec 7. IG numbers carried from the Dec 7 pull.",
+  "tiktok_account_7d": {
+    "window": "Dec 2 - Dec 8, 2026",
+    "video_views": 1900,
+    "video_views_display": "1.9K",
+    "video_views_change": "-28.6%",
+    "profile_views": 9,
+    "profile_views_change": "+125%",
+    "likes": 21,
+    "likes_change": "-47.5%",
+    "comments": 1,
+    "shares": 1,
+    "net_followers": 2,
+    "traffic": {
+      "for_you": "93.7%",
+      "profile": "3.2%",
+      "search": "3%"
+    },
+    "search_queries": [
+      "google gemini using google mail",
+      "Tito ai",
+      "lesson plan maker guro free app",
+      "november ai video philhealth",
+      "3k budget for christmas"
+    ]
+  },
+  "tiktok_posts": [
+    {
+      "post": "Negosyo slides",
+      "date": "2026-12-08",
+      "views": 156,
+      "avg_watch": "20.17s",
+      "watched_full": "7.7%",
+      "likes": 5,
+      "note": "with sound"
+    },
+    {
+      "post": "Libre o Bayad",
+      "date": "2026-12-07",
+      "views": 166,
+      "avg_watch": "8.82s",
+      "watched_full": "4.2%",
+      "likes": 3,
+      "note": "silent"
+    },
+    {
+      "post": "Bangko call slides",
+      "date": "2026-12-05",
+      "views": 173
+    },
+    {
+      "post": "EP6 Cover Letter",
+      "date": "2026-12-04",
+      "views": 180,
+      "likes": 7,
+      "comments": 0,
+      "saves": 2,
+      "avg_watch": "5.6s",
+      "watched_full": "1.9%"
+    },
+    {
+      "post": "IMF BPO slides",
+      "date": "2026-12-04",
+      "views": 161,
+      "likes": 1,
+      "comments": 0,
+      "saves": 0,
+      "avg_watch": "8.22s",
+      "watched_full": "8.7%"
+    },
+    {
+      "post": "Regalo slides",
+      "date": "2026-12-03",
+      "views": 157,
+      "likes": 1,
+      "comments": 0,
+      "saves": 0,
+      "avg_watch": "18.55s",
+      "watched_full": "8%"
+    },
+    {
+      "post": "EP5 13th month",
+      "date": "2026-12-02",
+      "views": 169,
+      "likes": 2,
+      "comments": 1,
+      "saves": 0,
+      "avg_watch": "6.68s",
+      "watched_full": "3.2%"
+    },
+    {
+      "post": "Legit Check slides",
+      "date": "2026-12-01",
+      "views": 406,
+      "likes": 4,
+      "comments": 1,
+      "saves": 1,
+      "avg_watch": "6.16s",
+      "watched_full": "8.1%"
+    },
+    {
+      "post": "EP4 Caption paninda",
+      "date": "2026-11-30",
+      "views": 101,
+      "likes": 1,
+      "comments": 1,
+      "saves": 0,
+      "avg_watch": "3.44s",
+      "watched_full": "0.7%"
+    }
+  ],
+  "issues": [
+    "Tue Negosyo slides on IG twice (DgrJjJawcsW kept, DgrHekZoze6 duplicate) and on FB twice (12:12 + 12:30)",
+    "FB \"Your story\" posted again Dec 7 and Dec 8 (Your story toggle still on)"
+  ],
+  "new_followers": {
+    "window": "Dec 2 - Dec 8",
+    "tiktok": {
+      "net": 2,
+      "source": "TikTok Studio followers, last 7 days"
+    },
+    "facebook": {
+      "follows": 1,
+      "change": "",
+      "source": "Business Suite daily follows Nov 29–Dec 5"
+    },
+    "instagram": {
+      "window": "95 total (94 on Dec 4)"
+    }
+  },
+  "meta_instagram_28d": {
+    "window": "Nov 8 - Dec 5, 2026",
+    "views": "2.4K",
+    "views_change": "+41.5%",
+    "views_from_followers": "44.3%",
+    "week_views_nov29_dec5": 574,
+    "week_views_nov22_28": 326,
+    "reach": 451,
+    "interactions": 69,
+    "follows": "-- (Meta hides under 100 followers)",
+    "reach_change": "+252.3%",
+    "reach_from_followers": 51,
+    "reach_from_non_followers": 406,
+    "interactions_change": "+283.3%",
+    "new_followers": "+1"
+  },
+  "meta_facebook_28d": {
+    "window": "Nov 10 - Dec 7",
+    "views": "3.6K",
+    "change": "+191.7%",
+    "from_non_followers": "94.7%",
+    "viewers": 2527,
+    "follows": 5,
+    "unfollows": 1,
+    "net": 4,
+    "visits": 36,
+    "interactions": 69,
+    "three_sec": 631,
+    "watch_time": "2h 36m",
+    "week_views_nov29_dec5": 1849,
+    "week_views_nov22_28": 971,
+    "follows_this_week": 1,
+    "views_change": "+191.7%",
+    "viewers_change": "+143.9%",
+    "interactions_change": "+392.9%",
+    "follows_change": "+400%"
+  },
+  "meta_posts_ig_fb_crossposted": [
+    {
+      "post": "Negosyo slides",
+      "date": "2026-12-08",
+      "platform": "facebook",
+      "views": 19,
+      "interactions": 2
+    },
+    {
+      "post": "Libre o Bayad",
+      "date": "2026-12-07",
+      "platform": "facebook",
+      "views": 30,
+      "interactions": 2
+    },
+    {
+      "post": "Bangko call slides",
+      "date": "2026-12-05",
+      "platform": "instagram",
+      "views": 41,
+      "reach": 20,
+      "interactions": 5,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "post": "Bangko call slides",
+      "date": "2026-12-05",
+      "platform": "facebook",
+      "views": 26,
+      "viewers": 14,
+      "interactions": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "post": "EP6 Cover Letter",
+      "date": "2026-12-04",
+      "platform": "crossposted",
+      "views": 247,
+      "viewers": 219,
+      "avg_play_s": 3,
+      "note": "IG reel shared to FB 7:09 PM",
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "post": "EP6 Cover Letter",
+      "date": "2026-12-04",
+      "platform": "facebook",
+      "views": 226,
+      "viewers": 211,
+      "avg_play_s": 4,
+      "note": "scheduled FB copy 7:00 PM (duplicate)",
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "post": "IMF BPO slides",
+      "date": "2026-12-04",
+      "platform": "facebook",
+      "views": 60,
+      "viewers": 26,
+      "interactions": 5,
+      "saves": 0,
+      "shares": 4
+    },
+    {
+      "post": "IMF BPO slides",
+      "date": "2026-12-04",
+      "platform": "instagram",
+      "views": 31,
+      "reach": 11,
+      "note": "posted 11:50 AM without caption; caption added Dec 7",
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "post": "Regalo slides",
+      "date": "2026-12-03",
+      "platform": "instagram",
+      "views": 28,
+      "reach": 9,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "post": "Regalo slides",
+      "date": "2026-12-03",
+      "platform": "facebook",
+      "views": 45,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "post": "EP5 13th month",
+      "date": "2026-12-02",
+      "platform": "facebook",
+      "views": 265,
+      "avg_play_s": 5,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "post": "EP5 13th month",
+      "date": "2026-12-02",
+      "platform": "instagram",
+      "views": 18,
+      "reach": 15,
+      "saves": 0,
+      "shares": 0
+    }
+  ],
+  "business": {
+    "class_seats_sold": 0,
+    "waitlist": 0,
+    "leads": 0,
+    "note": "0 PACK/keyword comments seen Nov 30–Dec 6; sales open Jan 4"
+  },
+  "insights": {
+    "headline": "Sound helped on TikTok: Tue slides with sound held 20s vs 8.8s silent. Views still flat (1.9K, −29%), +2 followers. FB 3.6K (28d) keeps growing.",
+    "working": [
+      "Sound on TikTok slides: 2.3× watch time, 7.7% vs 4.2% watched to the end.",
+      "FB reach keeps growing: 3.6K views (+192%), 95% non-followers.",
+      "Search is showing up: \"Tito ai\", \"lesson plan maker guro free app\"."
+    ],
+    "problems": [
+      "Followers flat: TikTok +2, FB +1. TikTok views down 29%.",
+      "Tue post went up twice on IG and FB; FB \"Your story\" posted again Dec 7 and 8.",
+      "IG per-post numbers not pulled (web shows none; check in app)."
+    ],
+    "next": [
+      "Add sound to every TikTok slide post (W50 Thu/Sat, W51).",
+      "Live on hold: W51 CTA is the free pack only.",
+      "Archive the IG/FB duplicates and turn off FB Stories."
+    ]
+  },
+  "followers": {
+    "as_of": "2026-12-09",
+    "baseline_date": "2026-11-18",
+    "tiktok": {
+      "total": 1010,
+      "baseline": 1012,
+      "change": -2,
+      "note": "TikTok profile, Dec 9 (1,009 on Dec 7)"
+    },
+    "instagram": {
+      "total": 95,
+      "baseline": 93,
+      "change": 2
+    }
+  },
+  "tiktok_followers": 1009
+}

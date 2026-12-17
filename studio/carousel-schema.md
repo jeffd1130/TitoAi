@@ -43,5 +43,6 @@ Save it as `content/<YYYY-W##>/<slot>/drafts/carousel.json`. Write the captions 
 
 ## Rules
 - Use 3–7 slides (5 is standard): hook → problem → prompt → result → CTA.
+- (Dec 9 findings, see CLAUDE.md) Slide 1 headline uses the words people search and shows the result; one slide holds something worth saving (prompt, checklist or template); the last slide says "I-save" plus the PACK ask. Stay with the current audiences: VAs/freelancers, online sellers, then teachers.
 - Write in Taglish, free tools only, and never invent results. If the AI output hasn't been tested, say so or leave it out.
 - One CTA per post, and five hashtags per platform in `captions.md`.

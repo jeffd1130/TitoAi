@@ -24,7 +24,7 @@ Read `CLAUDE.md` (Voice, Content pillars, Brand system, and every dated note —
 
 **Fixes (should fix)**
 - Voice: forced Taglish, lecturing or salesy tone, missing opener/closer on videos, reel over 90s
-- Captions: not split per platform, wrong hashtag count, missing `#TitoAIPH #MgaPamangkin #AIParaSaAtin`, more than one CTA, more than 3 emoji
+- Captions: not split per platform, wrong hashtag count, missing `#TitoAIPH #MgaPamangkin #AIParaSaAtin`, more than one CTA, more than 3 emoji, PACK ask missing from the first 3 s of a reel / slide 1 of a carousel / first two lines of the caption (rule from Dec 7)
 - Screen-demo reels: screen recording cropped/zoomed so content is cut, still PNG chibi instead of moving Flow chibi, captions out of sync with the voice
 - Slides: not 5 slides, on-slide text differs from script, typos, off-palette colors, chibi drift (facial hair, belt strap, tablet facing wrong way)
 
