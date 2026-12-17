@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "handle": "@tito.aiph",
   "base": "https://jeffd1130.github.io/TitoAi/",
   "weeks": [
@@ -1434,9 +1434,9 @@
           "day": "THU",
           "title": "Toka-toka sa Noche Buena, 1 prompt (slides + Christmas greeting)",
           "tag": "🖼 Slides · 7 AM",
-          "note": "Built Dec 17 at Jeff's request: family task list by age from real free Gemini, last slide = Tito's Christmas greeting (\"Regalo ni Tito: itong prompt\"). Different from the Mon Dec 21 budget plan. Waiting on Jeff's approval. Files: content/2026-W52/04-thu-toka-slides/.",
+          "note": "Built Dec 17 at Jeff's request: family task list by age from real free Gemini, last slide = Tito's Christmas greeting (\"Regalo ni Tito: itong prompt\"). Different from the Mon Dec 21 budget plan. Files: content/2026-W52/04-thu-toka-slides/. Approved Dec 17. Scheduled 7:00 AM: FB+IG via Business Suite (customized captions, no bit.ly on FB), TikTok via TikTok Studio with sound \"Christmas - Axby\".",
           "date": "Dec 24",
-          "status": "draft",
+          "status": "scheduled",
           "url": null,
           "boost": null
         },
@@ -1444,9 +1444,9 @@
           "day": "FRI",
           "title": "Plano sa tirang handa: pabalot, ubusin, i-ref (slides + Christmas greeting)",
           "tag": "🖼 Slides · 10 AM",
-          "note": "Built Dec 17 at Jeff's request (keep Dec 26 recipes): pabalot + ref plan from real free Gemini, last slide = Tito's Merry Christmas greeting. Waiting on Jeff's approval. Files: content/2026-W52/05-fri-pabalot-slides/. Reels still on hold.",
+          "note": "Built Dec 17 at Jeff's request (keep Dec 26 recipes): pabalot + ref plan from real free Gemini, last slide = Tito's Merry Christmas greeting. Files: content/2026-W52/05-fri-pabalot-slides/. Reels still on hold. Approved Dec 17. Scheduled 10:00 AM: FB+IG via Business Suite (customized captions, no bit.ly on FB), TikTok via TikTok Studio with sound \"We Wish You a Merry Christmas (cover) - neozilla\".",
           "date": "Dec 25",
-          "status": "draft",
+          "status": "scheduled",
           "url": null,
           "boost": null
         },
