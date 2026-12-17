@@ -1,0 +1,326 @@
+{
+  "pulled": "2026-12-18",
+  "pulled_by": "Claude Code, Fri Dec 18 ~12:20 AM PHT (TikTok Studio analytics + Meta Business Suite results/Ad Center + IG and FB profiles; read from page text). TikTok analytics still end Dec 16. FB 28d Nov 19 - Dec 16.",
+  "tiktok_account_7d": {
+    "window": "Last 7 days (TikTok Studio, to Dec 16)",
+    "video_views": 1600,
+    "video_views_display": "1.6K",
+    "video_views_change": "-14.2%",
+    "profile_views": 3,
+    "profile_views_change": "-70%",
+    "likes": 16,
+    "likes_change": "-33.3%",
+    "comments": 1,
+    "shares": 0,
+    "traffic": {
+      "for_you": "88.1%",
+      "search": "10.6%",
+      "profile": "1.2%",
+      "following": "0.1%"
+    },
+    "search_queries": [
+      "Tito at pamangkin ai bembang story",
+      "ai tito",
+      "host for christmas party script",
+      "report card tagalog comments",
+      "prompt christmas party invitation ideas gemini"
+    ]
+  },
+  "tiktok_posts": [
+    {
+      "post": "W51 Wed JRU slides (trend)",
+      "date": "2026-12-16",
+      "views": 98,
+      "note": "~14 h in; posted 4:55 PM from web with royalty-free sound"
+    },
+    {
+      "post": "W51 Wed DLL reel",
+      "date": "2026-12-16",
+      "views": 83,
+      "note": "live (id 7717123049610300724); ~12 h in"
+    },
+    {
+      "post": "Kwento EP2 (Sagot sa HM po)",
+      "date": "2026-12-15",
+      "views": 328,
+      "note": "best TikTok post this month"
+    },
+    {
+      "post": "W51 Tue scam slides (Hinay muna)",
+      "date": "2026-12-15",
+      "views": 238
+    },
+    {
+      "post": "W51 Mon payroll scam reel",
+      "date": "2026-12-14",
+      "views": 89
+    },
+    {
+      "post": "Sun grocery slides",
+      "date": "2026-12-13",
+      "views": 138
+    },
+    {
+      "post": "Sat Party Games slides",
+      "date": "2026-12-12",
+      "views": 239
+    },
+    {
+      "post": "Fri EP7 Christmas party reel",
+      "date": "2026-12-11",
+      "views": 176
+    },
+    {
+      "post": "Thu Guro remarks slides",
+      "date": "2026-12-10",
+      "views": 141
+    },
+    {
+      "post": "Wed Kwento EP1 (Mia)",
+      "date": "2026-12-09",
+      "views": 175,
+      "note": "pinned"
+    }
+  ],
+  "meta_facebook_28d": {
+    "window": "Nov 19 - Dec 16",
+    "views": "5.0K",
+    "views_change": "+218.1%",
+    "viewers": "3.1K",
+    "viewers_change": "+132.3%",
+    "interactions": 128,
+    "interactions_change": "+652.9%",
+    "visits": 61,
+    "visits_change": "+134.6%",
+    "follows": 8,
+    "follows_change": "+300%",
+    "link_clicks": 2
+  },
+  "meta_instagram_28d": {
+    "window": "Nov 16 - Dec 13",
+    "views": "2.0K",
+    "views_change": "+13.6%",
+    "reach": 529,
+    "reach_change": "+158%",
+    "interactions": 84,
+    "interactions_change": "+200%",
+    "visits": 20,
+    "visits_change": "+16.7%",
+    "link_clicks": 0
+  },
+  "meta_posts": [
+    {
+      "post": "W51 Wed DLL reel",
+      "date": "2026-12-16",
+      "platform": "facebook",
+      "views": 198,
+      "viewers": 176,
+      "interactions": 3,
+      "comments": 1,
+      "shares": 2,
+      "avg_play": "3s",
+      "three_sec": 30
+    },
+    {
+      "post": "W51 Wed DLL reel",
+      "date": "2026-12-16",
+      "platform": "instagram",
+      "views": 6,
+      "reach": 6,
+      "interactions": 1,
+      "comments": 1,
+      "avg_play": "9s",
+      "note": "~12 h in"
+    },
+    {
+      "post": "W51 Wed JRU slides",
+      "date": "2026-12-16",
+      "platform": "facebook",
+      "views": 33,
+      "viewers": 10,
+      "interactions": 6,
+      "comments": 1,
+      "shares": 5
+    },
+    {
+      "post": "W51 Wed JRU slides",
+      "date": "2026-12-16",
+      "platform": "instagram",
+      "views": 22,
+      "reach": 6,
+      "interactions": 1,
+      "comments": 1
+    },
+    {
+      "post": "Kwento EP2",
+      "date": "2026-12-15",
+      "platform": "facebook",
+      "views": 203,
+      "viewers": 192,
+      "interactions": 5,
+      "comments": 1,
+      "shares": 4,
+      "avg_play": "4s",
+      "three_sec": 44
+    },
+    {
+      "post": "Kwento EP2",
+      "date": "2026-12-15",
+      "platform": "instagram",
+      "views": 121,
+      "reach": 108,
+      "interactions": 3,
+      "comments": 1,
+      "avg_play": "7s"
+    },
+    {
+      "post": "W51 Tue scam slides",
+      "date": "2026-12-15",
+      "platform": "facebook",
+      "views": 10,
+      "viewers": 3,
+      "interactions": 1,
+      "shares": 1
+    },
+    {
+      "post": "W51 Tue scam slides",
+      "date": "2026-12-15",
+      "platform": "instagram",
+      "views": 16,
+      "reach": 6
+    },
+    {
+      "post": "W51 Mon payroll reel",
+      "date": "2026-12-14",
+      "platform": "facebook",
+      "views": 51,
+      "viewers": 45,
+      "interactions": 2,
+      "comments": 1,
+      "shares": 1,
+      "avg_play": "3s",
+      "three_sec": 10
+    },
+    {
+      "post": "W51 Mon payroll reel",
+      "date": "2026-12-14",
+      "platform": "instagram",
+      "views": 10,
+      "reach": 9,
+      "interactions": 2,
+      "comments": 1,
+      "avg_play": "8s"
+    },
+    {
+      "post": "Sun grocery slides",
+      "date": "2026-12-13",
+      "platform": "facebook",
+      "views": 45,
+      "viewers": 18,
+      "interactions": 3,
+      "shares": 3
+    },
+    {
+      "post": "Sun grocery slides",
+      "date": "2026-12-13",
+      "platform": "instagram",
+      "views": 33,
+      "reach": 8,
+      "interactions": 1
+    },
+    {
+      "post": "Sat Party Games slides",
+      "date": "2026-12-12",
+      "platform": "facebook",
+      "views": 58,
+      "viewers": 21,
+      "interactions": 7,
+      "comments": 1,
+      "shares": 6
+    },
+    {
+      "post": "Sat Party Games slides",
+      "date": "2026-12-12",
+      "platform": "instagram",
+      "views": 30,
+      "reach": 15,
+      "interactions": 2,
+      "comments": 1
+    }
+  ],
+  "followers": {
+    "as_of": "2026-12-18",
+    "tiktok": {
+      "total": 1008,
+      "previous": 1008,
+      "change": 0
+    },
+    "instagram": {
+      "total": 97,
+      "previous": 96,
+      "change": 1,
+      "note": "Goal before the class push: 200 IG + 20 pack sign-ups"
+    },
+    "facebook": {
+      "page_followers": 42,
+      "previous": 33,
+      "change": 9,
+      "note": "Up from 33 on Dec 17 when the EP1 boost started",
+      "follows_28d": 8
+    },
+    "facebook_profile_tito_ai": {
+      "total": 116,
+      "note": "Separate personal profile 'Tito Ai' (professional mode), from Jeff's screenshot Dec 18; followers don't carry to the Page"
+    },
+    "baseline_date": "2026-12-17",
+    "all": {
+      "total": 1147,
+      "previous": 1137,
+      "change": 10
+    }
+  },
+  "business": {
+    "note": "Jeff (Dec 15): zero prompt-pack downloads and zero sign-ups so far. Lead capture needs a rethink (Dec 28 review).",
+    "pack_signups": 0,
+    "pack_downloads": 0
+  },
+  "issues": [
+    "TikTok Studio analytics still end Dec 16 (no new per-post data)",
+    "IG 28d account totals not refreshed this pull",
+    "Pack sign-ups not re-checked (Google Form): still 0 as of last report"
+  ],
+  "insights": {
+    "headline": "FB Page 33 -> 42 followers since the EP1 boost started (Dec 17): 26 Page visits for PHP29.93 (PHP1.15 each). IG 97, TikTok 1,008 flat. 0 pack sign-ups so far.",
+    "working": [
+      "EP1 FB boost: 256 views, 26 Page visits, PHP1.15 per visit in ~30 hours; FB Page +9 followers in the same window.",
+      "FB 28d views 5.0K (+218%), visits 61, follows 8, first 2 link clicks.",
+      "Kwento EP2 is still the best TikTok this month (328 views)."
+    ],
+    "problems": [
+      "IG stuck at 97: the boost runs on FB only; 103 more needed for the 200 goal.",
+      "TikTok followers flat at 1,008; profile views 3 in 7 days.",
+      "0 pack sign-ups so far."
+    ],
+    "next": [
+      "Let the EP1 boost run to Dec 24, then compare (task boost-ep1-review).",
+      "Move the 116 'Tito Ai' profile followers toward the Page: invite profile friends to like the Page + a pinned profile post pointing to the Page.",
+      "IG: consider an IG boost on the Dec 28 rate slides (no copyrighted music) if Jeff OKs."
+    ]
+  },
+  "boost": {
+    "post": "Kwento EP1 (FB reel)",
+    "started": "2026-12-17",
+    "goal": "Facebook Page visits",
+    "budget": "PHP64.37/day x 7",
+    "as_of": "2026-12-18 00:20",
+    "views": 256,
+    "viewers": 216,
+    "page_visits": 26,
+    "spent": "PHP29.93",
+    "cost_per_visit": "PHP1.15",
+    "baseline": {
+      "fb_page_followers": 33,
+      "ig_followers": 96
+    }
+  }
+}
