@@ -70,7 +70,7 @@ const Festive = () => {
 const SlideView = ({slide, index, total}: {slide: Slide; index: number; total: number}) => {
   const t = THEMES[slide.bg || 'cream'] || THEMES.cream;
   const chibi = slide.chibi && slide.chibi !== 'none' ? slide.chibi : null;
-  const textRight = chibi ? 330 : slide.festive ? 240 : 80;
+  const textRight = chibi ? (slide.festive ? 420 : 330) : slide.festive ? 240 : 80;
   return <AbsoluteFill style={{backgroundColor: t.bg, color: t.text, fontFamily: font, overflow: 'hidden'}}>
     {/* soft accent shapes */}
     <div style={{position: 'absolute', width: 620, height: 620, borderRadius: '50%', right: -170, bottom: 120, backgroundColor: slide.bg === 'marigold' ? '#FFF8E755' : '#FFB80033'}} />

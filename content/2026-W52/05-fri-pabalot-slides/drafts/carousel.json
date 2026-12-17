@@ -1,0 +1,68 @@
+{
+  "title": "W52 Fri · Plano sa tirang handa: pabalot, ubusin, i-ref (slides)",
+  "series": "W52 · Friday Dec 25, 10:00 AM PHT · lahat (bahay) · Christmas greeting",
+  "captions": "content/2026-W52/05-fri-pabalot-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "festive": true,
+      "kicker": "LIBRENG GEMINI · 1 PROMPT",
+      "headline": "Plano sa tirang handa",
+      "highlight": "Pabalot at ref",
+      "image": "w52/pabalot-proof.png",
+      "imageLabel": "Totoong Gemini output (libre)",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · PALITAN ANG TIRA",
+      "headline": "Ang prompt",
+      "prompt": "Tapos na ang Noche Buena. Natira: kalahating hamon, isang kaldero ng spaghetti, kalahating bilao ng pancit, isang pitsel ng fruit salad, 6 na piraso ng lechon manok, at isang bilao ng puto. 5 kami sa bahay, at may 3 bisitang uuwi mamaya na gusto naming pabaunan.\n\nGumawa ka ng plano sa tira:\n1) ano ang ipapabalot sa bisita at paano i-pack,\n2) ano ang uubusin muna ngayong Pasko,\n3) ano ang ilalagay sa ref o freezer at hanggang kailan puwede.\nGawin mong checklist. Dagdag: 3 paalala para hindi masira ang tira.\nMaikli at Taglish.",
+      "chibi": "none",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS",
+      "headline": "Pabalot sa bisita",
+      "list": [
+        "Fruit salad: hatiin sa 3 malinis na container, i-seal.",
+        "Pancit: palamigin muna bago takpan.",
+        "Puto: huwag i-seal habang mainit.",
+        "Natirang fruit salad: ubusin agad, ito ang pinakamabilis masira."
+      ],
+      "label": "Mula sa sagot ni Gemini (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Ilista ang tira at bisita",
+      "body": "Sabihin kung ano ang natira, ilan kayo at ilan ang pababaunan. Doon iaangkop ng AI ang hatian, para walang masayang.",
+      "chibi": "surprised"
+    },
+    {
+      "bg": "cream",
+      "kicker": "PARA HINDI MASIRA",
+      "headline": "3 paalala",
+      "list": [
+        "2-hour rule: i-ref ang hindi kakainin sa loob ng 2 oras.",
+        "Malinis at tuyong sandok, walang double dip.",
+        "I-reheat lang ang kakainin, isang beses lang.",
+        "Maasim, mabula o kakaiba ang amoy? Itapon na."
+      ],
+      "label": "Mula sa sagot ni Gemini (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "festive": true,
+      "headline": "Merry Christmas, mga Pamangkin!",
+      "body": "I-save at i-share sa pamilya. Ang pinakamagandang pabaon: oras na magkasama. Salamat sa pagsama kay Tito ngayong 2026!",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio",
+      "kicker": "🎁 REGALO NI TITO: ITONG PROMPT"
+    }
+  ]
+}

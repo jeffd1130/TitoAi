@@ -1,0 +1,68 @@
+{
+  "title": "W52 Thu · Toka-toka sa Noche Buena, 1 prompt (slides)",
+  "series": "W52 · Thursday Dec 24, 7:00 AM PHT · lahat (bahay) · Christmas greeting",
+  "captions": "content/2026-W52/04-thu-toka-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "festive": true,
+      "kicker": "LIBRENG GEMINI · 1 PROMPT",
+      "headline": "Toka-toka sa Noche Buena",
+      "highlight": "8 tao, 1 prompt",
+      "image": "w52/toka-proof.png",
+      "imageLabel": "Totoong Gemini output (libre)",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · PALITAN ANG DETALYE",
+      "headline": "Ang prompt",
+      "prompt": "Noche Buena na mamaya. 8 kami sa bahay: si Lola (78, hindi na puwedeng magbuhat), Nanay, Tatay, Tita Bing, dalawang teenager (16 at 14), batang 9 taon, at ako. Handa: spaghetti, hamon, pancit at fruit salad. Simula 10 AM hanggang 12 midnight.\n\nGumawa ka ng toka-toka: sino ang gagawa ng ano at kailan (pamamalengke, luto, ayos ng mesa, linis, hugas). Bagay sa edad: walang kalan o kutsilyo para sa bata, upo lang si Lola. Gawin mong table na may oras.\nDagdag: 1 gawaing pang-bonding ng buong pamilya bago mag-12.\nMaikli at Taglish.",
+      "chibi": "none",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS",
+      "headline": "May toka ang lahat",
+      "list": [
+        "10 AM: Tatay at Nanay sa palengke.",
+        "12:30 PM: Ikaw at Tita Bing sa hugas at hiwa.",
+        "1 PM: Bata, halo ng fruit salad (may gabay).",
+        "5 PM: Teens sa linis at hugas. Si Lola, upo lang."
+      ],
+      "label": "Mula sa sagot ni Gemini (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Sabihin ang edad at kaya",
+      "body": "Si Lola upo lang, ang bata walang kalan o kutsilyo. Kapag sinabi mo, doon iaangkop ng AI ang toka para walang mabibigatan.",
+      "chibi": "surprised"
+    },
+    {
+      "bg": "cream",
+      "kicker": "BAGO I-SEND SA GC",
+      "headline": "I-check muna",
+      "list": [
+        "Matanda ang magbubukas ng lata (matalim ang takip).",
+        "I-adjust sa oras ng palengke ninyo.",
+        "Tanungin ang pamilya kung okay ang toka.",
+        "Huwag laktawan ang bonding bago mag-12."
+      ],
+      "label": "Paalala ni Tito",
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "festive": true,
+      "headline": "Maligayang Pasko, mga Pamangkin!",
+      "body": "I-save at i-share sa GC ng pamilya. Salamat sa pagsama kay Tito ngayong 2026!",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio",
+      "kicker": "🎁 REGALO NI TITO: ITONG PROMPT"
+    }
+  ]
+}
