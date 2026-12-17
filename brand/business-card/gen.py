@@ -19,7 +19,7 @@ body{font-family:'DM Sans',sans-serif}
 def badge(x,y,d,ring='#F59E0B',w=3):
     return (f'<div class="ring" style="left:{x-w-2}px;top:{y-w-2}px;width:{d+2*w+4}px;height:{d+2*w+4}px;border:{w}px solid {ring}"></div>'
             f'<div class="badge" style="left:{x}px;top:{y}px;width:{d}px;height:{d}px"><img src="chibi.png"></div>')
-CONTACT=[('Mobile','0998 537 0573','Viber · WhatsApp'),('Email','jeffdelasarmas@gmail.com',''),('IG · TikTok','@tito.aiph',''),('Facebook','Tito AI PH','')]
+CONTACT=[('Mobile','0998 537 0573','Viber · WhatsApp'),('Email','jeffdelasarmas@gmail.com',''),('IG · TikTok','@tito.aiph',''),('Facebook','Tito AI PH',''),('Website','tito-ai-ph.web.app','')]
 def rows(kc,vc,sc):
     out='<div class="rows">'
     for k,v,s in CONTACT:
