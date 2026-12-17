@@ -16,7 +16,7 @@ Ipon, client, customer, pamilya at bagong skill. Isang maliit na habit lang, hin
 Prompt #1: isang 5-minute habit para makaipon, may plano para sa 4 na linggo ng Enero (totoong sagot ng libreng Gemini sa slide 3). Palitan lang ang nasa [ ]. I-save para sa Enero 1 📌 #TitoAIPH #MgaPamangkin #AIParaSaAtin #BagongTaon #NewYear2027
 
 ## Facebook
-5 AI prompt para sa Bagong Taon 2027. Comment PACK at ise-send namin sa Messenger mo ang 10 pa, libre 👇 O kunin agad: bit.ly/titoaipack
+5 AI prompt para sa Bagong Taon 2027. Comment PACK at ise-send namin sa Messenger mo ang 10 pa, libre 👇
 
 Ipon, client, customer, pamilya at bagong skill. Isang maliit na habit lang, hindi sampung resolution. Palitan lang ang nasa [ ]. Happy New Year, mga Pamangkin! #TitoAIPH #MgaPamangkin #AIParaSaAtin #BagongTaon #NewYear2027
 

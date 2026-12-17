@@ -16,7 +16,7 @@ Isang promo idea bawat buwan, kasama ang 15th at 30th na sweldo. Palitan lang an
 Nasa slide 2 ang prompt: ilagay ang produkto mo at kung saan ka nagbebenta. Ang sikreto: payday ang laging okasyon. I-save para sa buong 2027 📌 (Sample na tindahan.) #TitoAIPH #MgaPamangkin #AIParaSaAtin #OnlineSellerPH #SmallBusinessPH
 
 ## Facebook
-2027 sales calendar para sa online seller? Comment PACK at ise-send namin sa Messenger mo ang 10 libreng AI prompt 👇 O kunin agad: bit.ly/titoaipack
+2027 sales calendar para sa online seller? Comment PACK at ise-send namin sa Messenger mo ang 10 libreng AI prompt 👇
 
 Nasa slide 2 ang prompt. Palitan lang ang produkto, tapos may promo idea ka na bawat buwan, kasama ang 15th at 30th na sweldo. I-check pa rin ang petsa ng holiday bago mag-post. (Sample na tindahan.) #TitoAIPH #MgaPamangkin #AIParaSaAtin #OnlineSellerPH #SmallBusinessPH
 

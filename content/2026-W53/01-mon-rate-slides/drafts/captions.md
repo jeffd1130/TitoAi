@@ -16,7 +16,7 @@ Magkano rate mo? Comment PACK at ise-send namin sa DM mo ang 10 libreng AI promp
 Nasa slide 2 ang prompt: rate, minimum, kasama at hindi kasama. Tumawad ang client? Huwag ibaba ang rate (slide 4). I-save para sa next client 📌 (Sample na rate lang.) #TitoAIPH #MgaPamangkin #AIParaSaAtin #VirtualAssistantPH #FreelancerPH
 
 ## Facebook
-Magkano rate mo? Comment PACK at ise-send namin sa Messenger mo ang 10 libreng AI prompt 👇 O kunin agad: bit.ly/titoaipack
+Magkano rate mo? Comment PACK at ise-send namin sa Messenger mo ang 10 libreng AI prompt 👇
 
 Nasa slide 2 ang prompt. Ikaw ang magpapasya ng rate, hindi si AI. Tumawad ang client? Mag-offer ng mas kaunting oras o tasks, hindi mas mababang rate. (Sample na rate lang. Galing sa Tito AI Kwento EP4.) #TitoAIPH #MgaPamangkin #AIParaSaAtin #VirtualAssistantPH #FreelancerPH
 

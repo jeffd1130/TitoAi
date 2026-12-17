@@ -16,7 +16,7 @@ New Year raffle scam? Comment PACK at ise-send namin sa DM mo ang 10 libreng AI 
 Walang totoong premyo na kailangan mong bayaran para ma-release. Huwag i-click ang link, huwag magpadala sa GCash, i-block at i-report. I-share sa pamilya 📌 (Kathang-isip na sample na text.) #TitoAIPH #MgaPamangkin #AIParaSaAtin #ScamAlertPH #BagongTaon
 
 ## Facebook
-New Year raffle scam? Comment PACK at ise-send namin sa Messenger mo ang 10 libreng AI prompt 👇 O kunin agad: bit.ly/titoaipack
+New Year raffle scam? Comment PACK at ise-send namin sa Messenger mo ang 10 libreng AI prompt 👇
 
 Nasa slide 2 ang prompt para i-check kay AI ang kahit anong kahina-hinalang text. Huwag i-click ang link, huwag magpadala ng pera, i-block at i-report. I-share sa pamilya bago sila mag-click. (Kathang-isip na sample na text.) #TitoAIPH #MgaPamangkin #AIParaSaAtin #ScamAlertPH #BagongTaon
 
