@@ -9,11 +9,11 @@
 
   // ---------- frames (world coordinates) ----------
   const FRAMES = [
-    {id: 'updates', name: 'Waiting on you · your tasks', x: 0, y: 0, w: 1720, h: 360},
-    {id: 'insights', name: 'Numbers', x: 0, y: 420, w: 1720, h: 540},
-    {id: 'flow', name: 'Workflow · live', x: 0, y: 2530, w: 1720, h: 720},
+    // 'Waiting on you · your tasks' frame removed Dec 18 (Jeff): he asks Claude Code for the day's list each morning. tasks.json stays.
+    {id: 'insights', name: 'Numbers', x: 0, y: 0, w: 1720, h: 540},
+    {id: 'flow', name: 'Workflow · live', x: 0, y: 2110, w: 1720, h: 720},
     // Flow clip inbox + approvals frames removed Dec 15 (Jeff): approvals show under Waiting on you and in Approve & Post.
-    {id: 'cal', name: 'Content calendar', x: 0, y: 1020, w: 1720, h: 1450},
+    {id: 'cal', name: 'Content calendar', x: 0, y: 600, w: 1720, h: 1450},
   ];
 
   // ---------- workflow nodes (inside the Workflow frame) ----------
@@ -57,7 +57,7 @@
     $('#fgLayers').innerHTML = '<div class="fg-ph">Layers</div>' + FRAMES.map((f) => `<div class="fg-layer" data-zoom="${f.id}"><span class="fg-hash">#</span>${esc(f.name)}</div>`).join('') +
       '<div class="fg-ph mt">Sticky notes</div><div id="fgNoteLayers"></div>' +
       '<div class="fg-ph mt">Shortcuts</div><div class="fg-keys">Drag or scroll to move<br>⌘ + scroll or pinch to zoom<br>Double-click to add a sticky<br>Press 1 to fit</div>';
-    $('#fb-updates').innerHTML = `<div class="ins upd"><div class="ins-col fg-scroll"><div class="fg-ph">⏳ Waiting on you</div><div id="updPending"></div></div>
+    if ($('#fb-updates')) $('#fb-updates').innerHTML = `<div class="ins upd"><div class="ins-col fg-scroll"><div class="fg-ph">⏳ Waiting on you</div><div id="updPending"></div></div>
       <div class="ins-col fg-scroll"><div class="fg-ph">✅ Your tasks</div><div id="updTasks"></div></div></div>`;
     // Workflow frame
     $('#fb-flow').innerHTML = `<svg class="fg-edges" id="fgEdges" width="1720" height="660"></svg>
@@ -516,13 +516,13 @@
     const saved = load('fg-view4');
     B.ready = true;
     renderAll(); inspect(null);
-    if (saved && saved.z) { B.view = saved; apply(); } else setTimeout(() => fit(['updates', 'flow']), 120);
+    if (saved && saved.z) { B.view = saved; apply(); } else setTimeout(() => fit(['insights', 'flow']), 120);
     try { const bd = await api('/api/board'); B.notes = bd.notes || []; B.activity = bd.activity || []; renderNotes(); renderAll(); } catch {}
     loadHandoffs(); loadSchedule(); loadInsights(); loadTasks();
     setInterval(loadInsights, 300000);
     setInterval(loadSchedule, 60000);
     const firstShow = !saved;
-    document.querySelector('.tab[data-tab="canvas"]').addEventListener('click', () => { if (firstShow) requestAnimationFrame(() => fit(['updates', 'flow'])); });
+    document.querySelector('.tab[data-tab="canvas"]').addEventListener('click', () => { if (firstShow) requestAnimationFrame(() => fit(['insights', 'flow'])); });
   };
   let t = null;
   window.boardUpdate = (msg) => {
