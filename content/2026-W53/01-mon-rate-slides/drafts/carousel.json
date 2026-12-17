@@ -1,0 +1,65 @@
+{
+  "title": "W53 Mon · Magkano rate mo? Sagot sa client, 1 prompt (slides, EP4 companion)",
+  "series": "W53 · Monday Dec 28, 7:00 AM PHT · VAs/freelancers",
+  "captions": "content/2026-W53/01-mon-rate-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "PARA SA VA AT FREELANCER",
+      "headline": "Magkano rate mo?",
+      "highlight": "Sagot sa client, 1 prompt",
+      "body": "\"My rate is $6/hour with a 20-hour weekly minimum.\"",
+      "label": "Totoong Gemini output (libre) · sample na rate",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · PALITAN ANG RATE MO",
+      "headline": "Ang prompt",
+      "prompt": "VA ako. Tinanong ng bagong client kung magkano ang rate ko.\nRate ko: [$ kada oras], minimum [oras] kada linggo.\nKasama: [mga task].\nHindi kasama: [mga hindi mo gagawin].\n\nGumawa ng maikli, magalang at confident na reply sa English. Huwag humingi ng tawad, huwag baguhin ang rate ko, at tapusin sa isang tanong para sa susunod na step.",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS",
+      "headline": "Malinaw, walang sorry",
+      "list": [
+        "Rate at minimum: \"$6/hour with a 20-hour weekly minimum.\"",
+        "Kasama: inbox at email, calendar, data entry.",
+        "Hindi kasama: graphic design at calls na lampas 30 minuto.",
+        "Tanong sa dulo: \"Does this setup align with what you need?\""
+      ],
+      "label": "Totoong Gemini output (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "KAPAG TUMAWAD ANG CLIENT",
+      "headline": "Huwag ibaba ang rate",
+      "body": "I-follow up: \"Can you do $4/hour?\" Huwag ibaba ang rate ko. Mag-offer ng mas kaunting oras o tasks.\n\nSagot ni Gemini: \"My rate stays firm at $6/hour... we could adjust the setup to 13 hours per week.\"",
+      "chibi": "teach"
+    },
+    {
+      "bg": "cream",
+      "kicker": "BAGO I-SEND",
+      "headline": "I-check muna",
+      "list": [
+        "Ikaw ang magpapasya ng rate, hindi si AI.",
+        "Ilista ang kasama at hindi kasama.",
+        "Palitan ang [Client's Name] at basahin ulit.",
+        "Walang \"sorry\" o \"kung okay lang po\"."
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save bago ang next client",
+      "highlight": "May 10 prompts pa sa pack",
+      "body": "Libreng prompt pack para sa trabaho, negosyo at bahay. Pagka-submit ng form, lalabas agad ang download link.",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio"
+    }
+  ]
+}

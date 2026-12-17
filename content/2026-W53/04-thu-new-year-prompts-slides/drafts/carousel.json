@@ -1,0 +1,67 @@
+{
+  "title": "W53 Thu · 5 prompt para sa Bagong Taon (slides)",
+  "series": "W53 · Thursday Dec 31, 7:00 AM PHT · everyone (VAs, sellers, families)",
+  "captions": "content/2026-W53/04-thu-new-year-prompts-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "BAGONG TAON",
+      "headline": "5 prompt para sa 2027",
+      "highlight": "I-save ngayon",
+      "body": "#1 sa libreng Gemini: \"Tuwing gabi... ilipat agad kahit ₱20 o ₱50 lang sa savings.\"",
+      "label": "Totoong Gemini output (libre)",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "PROMPT #1 · IPON",
+      "headline": "Isang habit lang",
+      "prompt": "Ang goal ko sa 2027: [goal mo]. Pero ilang beses na akong nag-resolution at hindi natuloy.\n\nBigyan mo ako ng ISANG maliit na habit lang na kaya kong gawin araw-araw sa loob ng 5 minuto, at isang simpleng plano para sa unang 4 na linggo ng Enero (isang linya bawat linggo). Taglish, maikli.",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS · GOAL: MAKAIPON",
+      "headline": "5 minuto bawat gabi",
+      "list": [
+        "Linggo 1: tuwing gabi, tingnan ang gastos at ilipat kahit ₱20 o ₱50 sa savings.",
+        "Linggo 2: ilipat sa hiwalay na account o alkansiya.",
+        "Linggo 3: bawasan ang isang madalas na gastos.",
+        "Linggo 4: i-total at i-adjust ang daily amount."
+      ],
+      "label": "Totoong Gemini output (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "PROMPT #2–#3 · TRABAHO AT NEGOSYO",
+      "headline": "Para sa client at customer",
+      "list": [
+        "VA: \"Gumawa ng maikling New Year message sa client ko: salamat sa 2026, at ang schedule ko sa unang linggo ng Enero. English, warm.\"",
+        "Seller: \"Gumawa ng New Year post para sa page ko ng [produkto]: salamat sa customers at ang unang promo ko sa Enero. Taglish, maikli.\""
+      ],
+      "label": "Palitan ang nasa [ ]",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "PROMPT #4–#5 · BAHAY AT SARILI",
+      "headline": "Para sa pamilya at sa'yo",
+      "list": [
+        "\"Gumawa ng 1-week tipid na ulam plan para sa [ilang tao], ₱[budget], gamit ang mabibili sa palengke.\"",
+        "\"Pumili ng ISANG skill na pag-aaralan ko sa Enero para sa trabaho ko bilang [trabaho]. 4-week plan, 20 minuto bawat araw.\""
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "Happy New Year, mga Pamangkin!",
+      "highlight": "May 10 prompts pa sa pack",
+      "body": "Libreng prompt pack para sa trabaho, negosyo at bahay. Pagka-submit ng form, lalabas agad ang download link.",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio"
+    }
+  ]
+}

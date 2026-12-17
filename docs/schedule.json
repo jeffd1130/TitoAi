@@ -1475,68 +1475,48 @@
     {
       "id": "W53",
       "range": "Dec 28–Jan 3",
-      "theme": "New Year · comment PACK · topic options (pick 1 per day)",
+      "theme": "New Year week · slides only · comment PACK",
       "boost": null,
       "posts": [
         {
           "day": "MON",
-          "title": "★ New Year's resolution na kaya: 1-habit plan (+2 options)",
-          "tag": "🎬 Reel · option ★ · 7–8 PM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: New Year's resolution na kaya: 1-habit plan · 2) 🎬 Reel: 2027 budget plan sa 1 prompt (B) · 3) 🎬 Reel: Business owner: 2027 goals sa isang pahina (A). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "Magkano rate mo? Sagot sa client, 1 prompt (slides)",
+          "tag": "Carousel 6 slides · VA · EP4 companion · 7 AM",
+          "note": "content/2026-W53/01-mon-rate-slides/. Built by Claude Code Dec 17 (real free Gemini output). Waiting on Jeff's approval.",
           "date": "Dec 28",
-          "status": "planned",
+          "status": "draft",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ New Year's resolution na kaya: 1-habit plan",
-            "2027 budget plan sa 1 prompt (B)",
-            "Business owner: 2027 goals sa isang pahina (A)"
-          ]
+          "boost": null
         },
         {
           "day": "TUE",
-          "title": "★ Companion slides ng Mon reel (+2 options)",
-          "tag": "🖼 Slides · option ★ · 7 AM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: Companion slides ng Mon reel · 2) 🖼 Slides: 12 buwan, 12 maliit na goals · 3) 🖼 Slides: Fake New Year promo/raffle scams. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "New Year raffle scam: 4 na senyales (slides)",
+          "tag": "Carousel 6 slides · scam · 7 AM",
+          "note": "content/2026-W53/02-tue-raffle-scam-slides/. Built by Claude Code Dec 17 (real free Gemini output). Waiting on Jeff's approval.",
           "date": "Dec 29",
-          "status": "planned",
+          "status": "draft",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Companion slides ng Mon reel",
-            "12 buwan, 12 maliit na goals",
-            "Fake New Year promo/raffle scams"
-          ]
+          "boost": null
         },
         {
           "day": "WED",
-          "title": "★ Tito AI 2026: ano ang natutunan namin (real only) (+2 options)",
-          "tag": "🎬 Reel · option ★ · 7–8 PM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🎬 Reel: Tito AI 2026: ano ang natutunan namin (real only) · 2) 🎬 Reel: Media Noche menu sa ₱1,500 · 3) 🎬 Reel: Ano ang matututunan mo sa January class (waitlist). Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "2027 sales calendar ng online seller, 1 prompt (slides)",
+          "tag": "Carousel 6 slides · sellers · 7 AM (holiday)",
+          "note": "content/2026-W53/03-wed-seller-calendar-slides/. Built by Claude Code Dec 17 (real free Gemini output). Waiting on Jeff's approval.",
           "date": "Dec 30",
-          "status": "planned",
+          "status": "draft",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ Tito AI 2026: ano ang natutunan namin (real only)",
-            "Media Noche menu sa ₱1,500",
-            "Ano ang matututunan mo sa January class (waitlist)"
-          ]
+          "boost": null
         },
         {
           "day": "THU",
-          "title": "★ 5 prompt para sa Bagong Taon + PACK (+2 options)",
-          "tag": "🖼 Slides · option ★ · 7 AM",
-          "note": "Topic options (pick one; ★ = recommended): ★ 1) 🖼 Slides: 5 prompt para sa Bagong Taon + PACK · 2) 🖼 Slides: Media Noche shopping list · 3) 🖼 Slides: Happy New Year mula kay Tito AI. Not made yet. Full list: content/strategy/2026-12-13-to-31-topic-options.md. CTA: comment PACK.",
+          "title": "5 prompt para sa Bagong Taon (slides)",
+          "tag": "Carousel 6 slides · New Year · 7 AM",
+          "note": "content/2026-W53/04-thu-new-year-prompts-slides/. Built by Claude Code Dec 17 (real free Gemini output). Waiting on Jeff's approval.",
           "date": "Dec 31",
-          "status": "planned",
+          "status": "draft",
           "url": null,
-          "boost": null,
-          "options": [
-            "★ 5 prompt para sa Bagong Taon + PACK",
-            "Media Noche shopping list",
-            "Happy New Year mula kay Tito AI"
-          ]
+          "boost": null
         }
       ]
     }

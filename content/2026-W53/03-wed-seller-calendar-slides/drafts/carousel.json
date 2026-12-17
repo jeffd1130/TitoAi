@@ -1,0 +1,64 @@
+{
+  "title": "W53 Wed · 2027 sales calendar ng online seller, 1 prompt (slides)",
+  "series": "W53 · Wednesday Dec 30, 7:00 AM PHT · online sellers",
+  "captions": "content/2026-W53/03-wed-seller-calendar-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "PARA SA ONLINE SELLERS",
+      "headline": "2027 sales calendar",
+      "highlight": "12 buwan, 1 prompt",
+      "body": "Enero: \"Bagong Taon, Bagong Baon\" breakfast bundle.",
+      "label": "Totoong Gemini output (libre) · sample na tindahan",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO · PALITAN ANG PRODUKTO",
+      "headline": "Ang prompt",
+      "prompt": "Online seller ako ng [produkto] sa [Facebook page / Shopee].\n\nGumawa ka ng 2027 sales calendar: isang row bawat buwan, Enero hanggang Disyembre. Columns: Buwan | Okasyon o payday na puwedeng i-promote | Simpleng promo idea.\n\nGamitin lang ang kilalang okasyon sa Pilipinas at ang 15th/30th na sweldo. Huwag maglagay ng presyo o eksaktong petsa na hindi ka sigurado. Taglish, maikli.",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS · ENERO–HUNYO",
+      "headline": "Unang kalahati",
+      "list": [
+        "Ene–Peb: \"Bagong Taon, Bagong Baon\" bundle · Couple's silog pack",
+        "Mar–Abr: Pre-order bago mag-Semana Santa · \"Roadtrip & Picnic\" pack",
+        "May–Hun: \"Treat ni Mama\" bundle · \"Baon Pack\" pang-eskwela"
+      ],
+      "label": "Totoong Gemini output (libre) · tocino at longganisa",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS · HULYO–DISYEMBRE",
+      "headline": "Ikalawang kalahati",
+      "list": [
+        "Hul–Ago: \"Rainy Day Comfort\" stock-up · \"Pinoy Almusal Classics\"",
+        "Set–Okt: \"Ber Months Kickoff\" sampler · family packs pang-Undas",
+        "Nob–Dis: \"11.11 Almusal Flash Sale\" · \"Holiday Gift Pack\""
+      ],
+      "label": "Totoong Gemini output (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Payday ang laging okasyon",
+      "body": "Bawat buwan may 15th at 30th. Doon ilagay ang promo, hindi lang sa malalaking okasyon. I-check pa rin ang petsa ng holiday bago mag-post.",
+      "chibi": "teach"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save para sa buong 2027",
+      "highlight": "May 10 prompts pa sa pack",
+      "body": "Libreng prompt pack para sa trabaho, negosyo at bahay. Pagka-submit ng form, lalabas agad ang download link.",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio"
+    }
+  ]
+}

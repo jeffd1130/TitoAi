@@ -1,0 +1,65 @@
+{
+  "title": "W53 Tue · New Year raffle scam: 4 na senyales (slides)",
+  "series": "W53 · Tuesday Dec 29, 7:00 AM PHT · everyone (sellers, VAs, families)",
+  "captions": "content/2026-W53/02-tue-raffle-scam-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "NEW YEAR RAFFLE?",
+      "headline": "Nanalo ka raw ng ₱25,000",
+      "highlight": "Scam 'yan. 4 na senyales",
+      "body": "\"Magbayad lang ng ₱299 processing fee sa GCash para ma-release ang premyo.\"",
+      "label": "Sample na scam text (kathang-isip)",
+      "chibi": "none",
+      "cta": "Comment PACK o i-tap ang link sa bio 👇"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY ITO",
+      "headline": "I-check kay AI",
+      "prompt": "Nakatanggap ako ng text na ito: \"[i-paste ang buong text]\"\n\nScam ba ito? Ilista ang red flags sa simpleng Taglish (maikli bawat isa), tapos sabihin kung ano ang dapat kong gawin. Huwag mag-imbento ng detalye na wala sa text.",
+      "label": "Subukan sa libreng Gemini, ChatGPT o Claude",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS",
+      "headline": "4 na red flags",
+      "list": [
+        "May \"processing fee\": walang totoong raffle na sisingil para ma-release ang premyo.",
+        "Shortened link imbes na opisyal na website.",
+        "Pinagmamadali ka: \"bago mag-Dec 31\".",
+        "Generic: walang pangalan mo o detalye ng entry mo."
+      ],
+      "label": "Totoong Gemini output (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG SIKRETO",
+      "headline": "Premyo na may bayad? Scam",
+      "body": "Kapag kailangan mong magbayad para makuha ang premyo, scam 'yan, kahit kilala ang pangalan ng shop sa text.",
+      "chibi": "teach"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANO ANG GAGAWIN",
+      "headline": "Bago mag-reply",
+      "list": [
+        "Huwag i-click ang link.",
+        "Huwag magpadala ng pera sa GCash o kahit saan.",
+        "I-block ang number at i-report bilang spam.",
+        "Duda pa rin? I-check sa official page o app ng shop."
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-share sa pamilya",
+      "highlight": "Bago sila mag-click",
+      "body": "Libreng prompt pack para sa trabaho, negosyo at bahay. Pagka-submit ng form, lalabas agad ang download link.",
+      "chibi": "wave",
+      "cta": "Comment PACK o i-tap ang link sa bio"
+    }
+  ]
+}
