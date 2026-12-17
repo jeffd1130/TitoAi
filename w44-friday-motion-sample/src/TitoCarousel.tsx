@@ -25,6 +25,7 @@ type Slide = {
   label?: string;
   image?: string; // real screenshot in public/, shown in a framed card
   imageLabel?: string; // small tag on the screenshot, e.g. "Totoong Gemini output"
+  festive?: boolean; // Christmas: string of lights along the top + parol stars top-right (never over the chibi)
 };
 export type CarouselSpec = {title?: string; slides: Slide[]};
 
@@ -44,16 +45,39 @@ const THEMES = {
 // Shrink long headlines so they never overflow.
 const headlineSize = (s = '') => (s.length > 60 ? 84 : s.length > 40 ? 100 : s.length > 24 ? 116 : 136);
 
+
+// Christmas decor: a string of lights across the top edge and three parol stars in the top-right corner.
+const star = (cx: number, cy: number, r: number) => Array.from({length: 10}).map((_, i) => {
+  const a = -Math.PI / 2 + (i * Math.PI) / 5; const rr = i % 2 === 0 ? r : r * 0.45;
+  return `${(cx + rr * Math.cos(a)).toFixed(1)},${(cy + rr * Math.sin(a)).toFixed(1)}`;
+}).join(' ');
+const Festive = () => {
+  const bulbs = Array.from({length: 15});
+  const colors = [marigold, coral, teal, '#FFFFFF'];
+  const wireY = (x: number) => 26 + 22 * Math.sin((x / 1080) * Math.PI * 4);
+  return <svg width={1080} height={300} style={{position: 'absolute', left: 0, top: 0}}>
+    <path d={Array.from({length: 109}).map((_, i) => `${i === 0 ? 'M' : 'L'}${i * 10},${wireY(i * 10).toFixed(1)}`).join(' ')} stroke="#3B4256" strokeWidth={3} fill="none" />
+    {bulbs.map((_, i) => { const x = 36 + i * 72; const y = wireY(x) + 14; const c = colors[i % colors.length];
+      return <g key={i}><circle cx={x} cy={y} r={20} fill={c} opacity={0.25} /><ellipse cx={x} cy={y} rx={9} ry={13} fill={c} /></g>; })}
+    {[[990, 120, 52, marigold], [890, 190, 30, coral], [1010, 235, 24, teal]].map(([x, y, r, c], i) => <g key={i}>
+      <line x1={x as number} y1={0} x2={x as number} y2={(y as number) - (r as number)} stroke="#3B4256" strokeWidth={2} />
+      <polygon points={star(x as number, y as number, r as number)} fill={c as string} />
+      <polygon points={star(x as number, y as number, (r as number) * 0.5)} fill="#FFF8E7" opacity={0.55} />
+    </g>)}
+  </svg>;
+};
+
 const SlideView = ({slide, index, total}: {slide: Slide; index: number; total: number}) => {
   const t = THEMES[slide.bg || 'cream'] || THEMES.cream;
   const chibi = slide.chibi && slide.chibi !== 'none' ? slide.chibi : null;
-  const textRight = chibi ? 330 : 80;
+  const textRight = chibi ? 330 : slide.festive ? 240 : 80;
   return <AbsoluteFill style={{backgroundColor: t.bg, color: t.text, fontFamily: font, overflow: 'hidden'}}>
     {/* soft accent shapes */}
     <div style={{position: 'absolute', width: 620, height: 620, borderRadius: '50%', right: -170, bottom: 120, backgroundColor: slide.bg === 'marigold' ? '#FFF8E755' : '#FFB80033'}} />
     <div style={{position: 'absolute', width: 260, height: 260, borderRadius: '50%', left: -90, top: -90, backgroundColor: slide.bg === 'navy' ? '#0D6B6355' : '#0D6B6322'}} />
 
-    <div style={{position: 'absolute', left: 80, right: textRight, top: 88, display: 'flex', flexDirection: 'column', gap: 26}}>
+    {slide.festive ? <Festive /> : null}
+    <div style={{position: 'absolute', left: 80, right: textRight, top: slide.festive ? 110 : 88, display: 'flex', flexDirection: 'column', gap: 26}}>
       {slide.kicker ? <div style={{alignSelf: 'flex-start', border: `3px solid ${t.accent}`, color: t.accent, borderRadius: 999, padding: '8px 20px', font: `900 26px ${font}`, letterSpacing: 2}}>{slide.kicker}</div> : null}
       {slide.headline ? <div style={{font: `400 ${headlineSize(slide.headline)}px/0.95 ${display}`, letterSpacing: 1, textTransform: 'uppercase'}}>
         {slide.headline}

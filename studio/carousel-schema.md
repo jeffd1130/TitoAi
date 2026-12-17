@@ -39,6 +39,7 @@ Save it as `content/<YYYY-W##>/<slot>/drafts/carousel.json`. Write the captions 
 - `chibi`: `wave`, `teach`, `surprised`, `wave-screen` or `none`. Vary the pose per slide.
 - `image`: a real screenshot in `w44-friday-motion-sample/public/` (e.g. `thu/proof-q2.png`), shown in a framed card. Real output only.
 - `imageLabel`: a small tag on the screenshot, e.g. "Totoong Gemini output" or "Sample na lesson".
+- `festive`: `true` adds Christmas decor (a string of lights on top, parol stars top-right). For holiday posts only; it never covers the chibi.
 - `label`: a small tag such as "Fictional practice example" or "Illustration". It's required whenever a scenario is fictional.
 
 ## Rules
