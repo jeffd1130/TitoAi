@@ -1,0 +1,33 @@
+{
+  "pulled": "2026-12-19",
+  "pulled_by": "Claude Code, Sat Dec 19 ~12:55 AM PHT (TikTok Studio analytics + content list, Meta Business Suite published posts + Ad Center + home, IG profile; page text). Dec 18 reel ~6 h in.",
+  "followers": {"facebook_page": 67, "facebook_page_dec17": 33, "instagram": 98, "instagram_dec17": 96},
+  "tiktok_account_7d": {"window": "Last 7 days (TikTok Studio)", "video_views": 2200, "video_views_change": "+42.4%", "profile_views": 3, "profile_views_change": "-70%", "likes": 17, "comments": 1, "shares": 0, "traffic": {"for_you": "89.1%", "search": "10.1%", "profile": "0.6%", "following": "0.1%"}, "search_queries": ["linya game christmas instruction", "ai Tito", "tito ai and pamangkin", "class teacher remarks for report card", "game for christmas party"]},
+  "tiktok_posts": [
+    {"post": "W51 Fri seller reel (Sagot sa customer)", "date": "2026-12-18", "views": 9, "likes": 0, "comments": 1, "note": "~6 h in; seed posted 12:45 AM"},
+    {"post": "W51 Thu DLL slides", "date": "2026-12-17", "views": 193, "likes": 11},
+    {"post": "W51 Wed DLL reel", "date": "2026-12-16", "views": 180, "comments": 1},
+    {"post": "W51 Wed JRU slides", "date": "2026-12-16", "views": 154, "likes": 2, "comments": 1},
+    {"post": "Kwento EP2 (Sagot sa HM po)", "date": "2026-12-15", "views": 332, "likes": 2, "comments": 1},
+    {"post": "W51 Tue scam slides", "date": "2026-12-15", "views": 239},
+    {"post": "W51 Mon payroll scam reel", "date": "2026-12-14", "views": 90, "likes": 1},
+    {"post": "Sun grocery slides", "date": "2026-12-13", "views": 139},
+    {"post": "Sat Party Games slides", "date": "2026-12-12", "views": 263, "likes": 7, "comments": 1},
+    {"post": "Fri EP7 Christmas party reel", "date": "2026-12-11", "views": 183, "comments": 1},
+    {"post": "Thu Guro remarks slides", "date": "2026-12-10", "views": 146, "likes": 2},
+    {"post": "Kwento EP1 (Mia)", "date": "2026-12-09", "views": 176, "likes": 3, "comments": 1}
+  ],
+  "meta_posts": [
+    {"post": "W51 Fri seller reel", "date": "2026-12-18", "platform": "facebook", "views": 31, "viewers": 25, "interactions": 1, "comments": 1},
+    {"post": "W51 Fri seller reel", "date": "2026-12-18", "platform": "instagram", "views": 6, "reach": 2, "interactions": 1, "comments": 1},
+    {"post": "W51 Thu DLL slides", "date": "2026-12-17", "platform": "facebook", "views": 73, "viewers": 20, "interactions": 3, "comments": 1, "shares": 2},
+    {"post": "W51 Thu DLL slides", "date": "2026-12-17", "platform": "instagram", "views": 18, "reach": 9, "interactions": 1},
+    {"post": "W51 Wed DLL reel", "date": "2026-12-16", "platform": "facebook", "views": 217, "viewers": 188, "interactions": 3, "shares": 2},
+    {"post": "W51 Wed JRU slides", "date": "2026-12-16", "platform": "facebook", "views": 62, "viewers": 22, "interactions": 6, "shares": 5},
+    {"post": "Kwento EP2", "date": "2026-12-15", "platform": "facebook", "views": 217, "viewers": 200, "interactions": 5, "shares": 4},
+    {"post": "Kwento EP2", "date": "2026-12-15", "platform": "instagram", "views": 121, "reach": 109, "interactions": 3},
+    {"post": "Kwento EP1 (boosted)", "date": "2026-12-09", "platform": "facebook", "views": 1117, "viewers": 832, "interactions": 70, "reactions": 47, "note": "most from the boost"}
+  ],
+  "boost_ep1": {"started": "2026-12-16", "status": "Active", "daily": 64.37, "spent": 108.73, "views": 832, "viewers": 636, "post_engagements": 397, "page_visits": null},
+  "pack": {"signups": "not checked", "pack_comments": 0}
+}
