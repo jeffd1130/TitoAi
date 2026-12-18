@@ -322,5 +322,18 @@
       "fb_page_followers": 33,
       "ig_followers": 96
     }
+  },
+  "website": {
+    "site": "https://tito-ai-ph.web.app/",
+    "source": "Google Search Console",
+    "as_of": "2026-12-18 11:45",
+    "window": "since Dec 16 (property added)",
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": "0%",
+    "avg_position": null,
+    "indexing": "Processing (Google says check again in a day or so)",
+    "sitemap": "/sitemap.xml submitted Dec 17: 'Couldn't fetch' (now serves 200 application/xml, redeployed Dec 18 11:41 AM; Google retries on its own)",
+    "console": "https://search.google.com/search-console?resource_id=https://tito-ai-ph.web.app/"
   }
 }

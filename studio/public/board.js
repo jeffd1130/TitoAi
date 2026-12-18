@@ -241,6 +241,7 @@
         <div class="kpi-row">${tile('Views', fb.views, fb.views_change)}${tile('Viewers', fb.viewers, fb.viewers_change)}${tile('Interactions', fb.interactions, fb.interactions_change)}${nf.facebook ? tile('New followers', nf.facebook.follows, nf.facebook.change, nf.window) : tile('New followers', fb.follows, fb.follows_change, win(fb.window))}${tile('Total followers', f && f.facebook ? f.facebook.total : undefined)}</div>
         <div class="ins-note">Green/red % = change vs the previous period of the same length (TikTok, IG, FB: the 28 days before). Small numbers swing big: 1 → 5 follows = +400%. IG new followers start Nov 18: Meta hides IG follows under 100 followers and we have no Nov 1 count.</div>
         <div class="ins-biz">${f && f.all ? `All followers <b>${n(f.all.total)}</b> (${ch(f.all)}) · ` : ''}Leads <b>${n(biz.leads)}</b> · Waitlist <b>${n(biz.waitlist)}</b> · Seats sold <b>${n(biz.class_seats_sold)}</b></div>
+        ${m.website ? `<h4>Website <small>Google Search · ${esc(m.website.window || '')}</small></h4><div class="kpi-row">${tile('Clicks', m.website.clicks)}${tile('Impressions', m.website.impressions)}${tile('CTR', m.website.ctr)}</div><div class="ins-note">${esc(m.website.indexing || '')}${m.website.console ? ` · <a href="${esc(m.website.console)}" target="_blank" rel="noopener">Search Console</a>` : ''}</div>` : ''}
       </div>
       <div class="fg-scroll ins-col ins-posts">
         <h4>Per post <small>newest first</small></h4>
