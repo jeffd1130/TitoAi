@@ -1,5 +1,7 @@
 # LinkedIn · Tito AI lane · Dec 22 – Jan 5
 
+**Status:** all 3 approved by Jeff, Dec 18, 2026. Jeff posts them himself on the dates below.
+
 **Post from:** Jeff's personal profile (no company page).
 **Audience:** Class B/A on LinkedIn: managers, team leads, business owners, people who hire VAs.
 **Language:** English captions. The slides are Taglish; say so in the post.
