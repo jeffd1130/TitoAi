@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0F1E">
+<meta name="robots" content="noindex">
+<title>Tindahan ni Tito</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  :root{--navy:#0A0F1E;--gold:#F59E0B;--teal:#0D9488;--cream:#FFF8EC;--coral:#E8604C;--ink:#1d2433;--mute:#6b7280;--line:#eadfcb}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.4 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+  header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:10px}
+  header h1{font-size:19px;margin:0;letter-spacing:.3px}
+  header .sub{font-size:12px;opacity:.7}
+  header .today{margin-left:auto;text-align:right;font-size:12px;opacity:.85}
+  header .today b{display:block;font-size:17px;color:var(--gold)}
+  main{padding:14px 14px 96px;max-width:640px;margin:0 auto}
+  nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:5}
+  nav button{flex:1;border:0;background:none;padding:9px 0 8px;font-size:12px;color:var(--mute);display:flex;flex-direction:column;align-items:center;gap:2px}
+  nav button span{font-size:21px}
+  nav button.on{color:var(--teal);font-weight:600}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+  .row{display:flex;align-items:center;gap:10px}
+  .grow{flex:1;min-width:0}
+  .name{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .meta{font-size:13px;color:var(--mute)}
+  .pill{font-size:12px;padding:2px 8px;border-radius:99px;background:#eef6f5;color:var(--teal);white-space:nowrap}
+  .pill.low{background:#fdecea;color:var(--coral)}
+  .money{font-weight:700;white-space:nowrap}
+  .neg{color:var(--coral)}
+  h2{font-size:15px;margin:18px 2px 8px;color:var(--navy);text-transform:uppercase;letter-spacing:.6px}
+  input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  label{display:block;font-size:13px;color:var(--mute);margin:10px 0 4px}
+  .btn{border:0;border-radius:12px;padding:12px 14px;font:inherit;font-weight:600;background:var(--teal);color:#fff;width:100%}
+  .btn.gold{background:var(--gold);color:var(--navy)}
+  .btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
+  .btn.coral{background:var(--coral)}
+  .btn.sm{width:auto;padding:8px 12px;font-size:14px}
+  .btns{display:flex;gap:8px;margin-top:12px}
+  .btns .btn{flex:1}
+  .search{margin-bottom:10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+  .tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:left;font:inherit;color:inherit}
+  .tile .name{white-space:normal;line-height:1.25}
+  .tile.out{opacity:.45}
+  .empty{text-align:center;color:var(--mute);padding:28px 10px}
+  .fab{position:fixed;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));width:56px;height:56px;border-radius:50%;border:0;background:var(--gold);color:var(--navy);font-size:30px;box-shadow:0 6px 16px rgba(0,0,0,.18);z-index:4}
+  .sheet-bg{position:fixed;inset:0;background:rgba(10,15,30,.45);display:none;z-index:10;align-items:flex-end;justify-content:center}
+  .sheet-bg.show{display:flex}
+  .sheet{background:var(--cream);width:100%;max-width:640px;border-radius:18px 18px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom));max-height:88vh;overflow:auto}
+  .sheet h3{margin:0 0 6px;font-size:18px}
+  .stepper{display:flex;align-items:center;justify-content:center;gap:18px;margin:14px 0}
+  .stepper button{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:26px}
+  .stepper b{font-size:30px;min-width:50px;text-align:center}
+  .total{text-align:center;font-size:15px;color:var(--mute)}
+  .total b{display:block;font-size:26px;color:var(--navy)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+  .stat b{display:block;font-size:21px;color:var(--navy)}
+  .stat span{font-size:12px;color:var(--mute)}
+  .toast{position:fixed;left:50%;bottom:calc(140px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 16px;border-radius:99px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20;white-space:nowrap}
+  .toast.show{opacity:1}
+  .hist{font-size:14px;border-top:1px dashed var(--line);padding:8px 0}
+  .note{font-size:12px;color:var(--mute);margin-top:10px}
+  pre{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Tindahan ni Tito</h1>
+    <div class="sub">Paninda · Benta · Utang</div>
+  </div>
+  <div class="today">Benta ngayon<b id="hdrToday">₱0</b></div>
+</header>
+
+<main id="view"></main>
+<button class="fab" id="fab" aria-label="Dagdag">+</button>
+
+<nav>
+  <button data-tab="benta" class="on"><span>🛒</span>Benta</button>
+  <button data-tab="paninda"><span>📦</span>Paninda</button>
+  <button data-tab="utang"><span>📒</span>Utang</button>
+  <button data-tab="ulat"><span>📊</span>Ulat</button>
+</nav>
+
+<div class="sheet-bg" id="sheetBg"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ---------- data (stays on this phone: localStorage) ---------- */
+const KEY = 'tindahan-v1';
+const blank = {items: [], sales: [], customers: [], ledger: []};
+let db = load();
+function load(){ try { return Object.assign({}, blank, JSON.parse(localStorage.getItem(KEY)) || {}); } catch(e){ return {...blank}; } }
+function save(){ localStorage.setItem(KEY, JSON.stringify(db)); renderHeader(); }
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,6);
+const peso = n => '₱' + (Math.round(n*100)/100).toLocaleString('en-PH', {minimumFractionDigits: 0, maximumFractionDigits: 2});
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dayKey = t => new Date(t).toLocaleDateString('en-CA');
+const today = () => dayKey(Date.now());
+const fmtTime = t => new Date(t).toLocaleString('en-PH', {month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
+const item = id => db.items.find(i => i.id === id);
+const cust = id => db.customers.find(c => c.id === id);
+const balance = cid => db.ledger.filter(l => l.custId === cid).reduce((s,l) => s + (l.type === 'utang' ? l.amount : -l.amount), 0);
+const isLow = i => i.stock <= (i.low ?? 3);
+
+/* ---------- ui helpers ---------- */
+const $ = s => document.querySelector(s);
+let tab = 'benta', query = '';
+function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 1800); }
+function openSheet(html){ $('#sheet').innerHTML = html; $('#sheetBg').classList.add('show'); }
+function closeSheet(){ $('#sheetBg').classList.remove('show'); }
+$('#sheetBg').addEventListener('click', e => { if (e.target.id === 'sheetBg') closeSheet(); });
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => { tab = b.dataset.tab; query = ''; document.querySelectorAll('nav button').forEach(x => x.classList.toggle('on', x === b)); render(); window.scrollTo(0,0); });
+
+function renderHeader(){
+  const t = db.sales.filter(s => dayKey(s.at) === today()).reduce((s,x) => s + x.qty*x.price, 0);
+  $('#hdrToday').textContent = peso(t);
+}
+
+function render(){
+  renderHeader();
+  const fab = $('#fab');
+  fab.style.display = (tab === 'paninda' || tab === 'utang') ? 'block' : 'none';
+  fab.onclick = tab === 'paninda' ? () => itemForm() : () => custForm();
+  ({benta: viewBenta, paninda: viewPaninda, utang: viewUtang, ulat: viewUlat})[tab]();
+}
+
+function searchBox(ph){
+  return `<input class="search" id="q" placeholder="${ph}" value="${esc(query)}" autocomplete="off">`;
+}
+function bindSearch(){
+  const q = $('#q'); if (!q) return;
+  q.oninput = () => { query = q.value; const pos = q.selectionStart; render(); const n = $('#q'); n.focus(); n.setSelectionRange(pos,pos); };
+}
+const match = s => s.toLowerCase().includes(query.trim().toLowerCase());
+
+/* ---------- BENTA (sell) ---------- */
+function viewBenta(){
+  if (!db.items.length){
+    $('#view').innerHTML = `<div class="empty">Wala pang paninda.<br><br>
+      <button class="btn gold sm" onclick="seedDemo()">Subukan gamit ang sample na paninda</button><br><br>
+      <button class="btn ghost sm" onclick="document.querySelector('[data-tab=paninda]').click()">Ako na ang maglalagay</button></div>`;
+    return;
+  }
+  const list = db.items.filter(i => match(i.name)).sort((a,b) => (b.sold||0) - (a.sold||0) || a.name.localeCompare(b.name));
+  $('#view').innerHTML = searchBox('Hanapin ang paninda…') +
+    `<div class="grid">${list.map(i => `
+      <button class="tile ${i.stock <= 0 ? 'out' : ''}" onclick="sellSheet('${i.id}')">
+        <div class="name">${esc(i.name)}</div>
+        <div class="money" style="margin:4px 0">${peso(i.price)}</div>
+        <span class="pill ${isLow(i) ? 'low' : ''}">${i.stock <= 0 ? 'Ubos na' : i.stock + ' natitira'}</span>
+      </button>`).join('')}</div>` +
+    (list.length ? '' : `<div class="empty">Walang "${esc(query)}".</div>`);
+  bindSearch();
+}
+
+let sellQty = 1;
+function sellSheet(id){
+  const i = item(id); sellQty = 1;
+  if (i.stock <= 0 && !confirm(`Ubos na ang ${i.name} sa listahan. Ibenta pa rin?`)) return;
+  const draw = () => openSheet(`
+    <h3>${esc(i.name)}</h3><div class="meta">${peso(i.price)} bawat isa · ${i.stock} natitira</div>
+    <div class="stepper"><button onclick="sellQty=Math.max(1,sellQty-1);sellSheet.draw()">−</button><b>${sellQty}</b><button onclick="sellQty++;sellSheet.draw()">+</button></div>
+    <div class="total">Kabuuan<b>${peso(i.price*sellQty)}</b></div>
+    <div class="btns"><button class="btn" onclick="doSell('${id}')">💵 Bayad cash</button><button class="btn gold" onclick="utangPick('${id}')">📒 Ilista sa utang</button></div>
+    <div class="btns"><button class="btn ghost" onclick="closeSheet()">Kanselahin</button></div>`);
+  sellSheet.draw = draw; draw();
+}
+function doSell(id, custId){
+  const i = item(id);
+  i.stock -= sellQty; i.sold = (i.sold||0) + sellQty;
+  const sale = {id: uid(), itemId: id, name: i.name, qty: sellQty, price: i.price, cost: i.cost||0, at: Date.now()};
+  if (custId){
+    sale.custId = custId;
+    db.ledger.push({id: uid(), custId, type: 'utang', amount: i.price*sellQty, note: `${sellQty} × ${i.name}`, at: Date.now()});
+  }
+  db.sales.push(sale); save(); closeSheet(); render();
+  toast(custId ? `Nailista kay ${cust(custId).name}: ${peso(i.price*sellQty)}` : `Benta: ${peso(i.price*sellQty)}`);
+}
+function utangPick(id){
+  const cs = [...db.customers].sort((a,b) => a.name.localeCompare(b.name));
+  openSheet(`<h3>Kanino ililista?</h3>
+    ${cs.map(c => `<div class="card row" onclick="doSell('${id}','${c.id}')"><div class="grow name">${esc(c.name)}</div><div class="money ${balance(c.id) > 0 ? 'neg' : ''}">${peso(balance(c.id))}</div></div>`).join('') || '<div class="meta">Wala pang suki sa listahan.</div>'}
+    <label>Bagong suki</label><input id="newCust" placeholder="Pangalan (hal. Aling Nena)">
+    <div class="btns"><button class="btn gold" onclick="const n=document.getElementById('newCust').value.trim(); if(!n) return; const c={id:uid(),name:n}; db.customers.push(c); doSell('${id}', c.id)">Idagdag at ilista</button></div>
+    <div class="btns"><button class="btn ghost" onclick="sellSheet('${id}')">Bumalik</button></div>`);
+}
+
+/* ---------- PANINDA (inventory) ---------- */
+function viewPaninda(){
+  const list = db.items.filter(i => match(i.name)).sort((a,b) => (isLow(b) - isLow(a)) || a.name.localeCompare(b.name));
+  const low = db.items.filter(isLow).length;
+  $('#view').innerHTML = searchBox('Hanapin…') +
+    (low ? `<div class="card" style="border-color:#f5c2bb"><b class="neg">${low} paninda ang paubos na.</b> <span class="meta">Nasa itaas sila.</span></div>` : '') +
+    list.map(i => `<div class="card row" onclick="itemForm('${i.id}')">
+      <div class="grow"><div class="name">${esc(i.name)}</div><div class="meta">${peso(i.price)}${i.cost ? ' · puhunan ' + peso(i.cost) : ''}</div></div>
+      <span class="pill ${isLow(i) ? 'low' : ''}">${i.stock} stock</span></div>`).join('') +
+    (db.items.length ? '' : `<div class="empty">Pindutin ang <b>+</b> para maglagay ng paninda.</div>`);
+  bindSearch();
+}
+function itemForm(id){
+  const i = id ? item(id) : {name:'', price:'', cost:'', stock:'', low:3};
+  openSheet(`<h3>${id ? 'I-edit ang paninda' : 'Bagong paninda'}</h3>
+    <label>Pangalan</label><input id="fName" value="${esc(i.name)}" placeholder="hal. Lucky Me Pancit Canton">
+    <div class="row"><div class="grow"><label>Presyo (benta)</label><input id="fPrice" type="number" inputmode="decimal" value="${i.price}"></div>
+    <div class="grow"><label>Puhunan (optional)</label><input id="fCost" type="number" inputmode="decimal" value="${i.cost}"></div></div>
+    <div class="row"><div class="grow"><label>Stock ngayon</label><input id="fStock" type="number" inputmode="numeric" value="${i.stock}"></div>
+    <div class="grow"><label>Paalala kapag ≤</label><input id="fLow" type="number" inputmode="numeric" value="${i.low ?? 3}"></div></div>
+    ${id ? `<label>Dumating na paninda (dagdag stock)</label><div class="row"><input id="fAdd" type="number" inputmode="numeric" placeholder="hal. 24"><button class="btn sm" onclick="addStock('${id}')">Idagdag</button></div>` : ''}
+    <div class="btns"><button class="btn" onclick="saveItem('${id||''}')">I-save</button></div>
+    <div class="btns">${id ? `<button class="btn ghost" onclick="delItem('${id}')">Burahin</button>` : ''}<button class="btn ghost" onclick="closeSheet()">Kanselahin</button></div>`);
+  if (!id) setTimeout(() => $('#fName').focus(), 50);
+}
+function saveItem(id){
+  const name = $('#fName').value.trim(), price = parseFloat($('#fPrice').value);
+  if (!name || !(price >= 0)) { toast('Ilagay ang pangalan at presyo'); return; }
+  const data = {name, price, cost: parseFloat($('#fCost').value) || 0, stock: parseInt($('#fStock').value) || 0, low: parseInt($('#fLow').value) || 0};
+  if (id) Object.assign(item(id), data); else db.items.push({id: uid(), sold: 0, ...data});
+  save(); closeSheet(); render(); toast('Na-save');
+}
+function addStock(id){
+  const n = parseInt($('#fAdd').value); if (!n) return;
+  item(id).stock += n; save(); toast(`+${n} stock`); itemForm(id); render();
+}
+function delItem(id){
+  if (!confirm('Burahin ang paninda na ito? Mananatili ang lumang benta sa ulat.')) return;
+  db.items = db.items.filter(i => i.id !== id); save(); closeSheet(); render();
+}
+
+/* ---------- UTANG (credit list) ---------- */
+function viewUtang(){
+  const cs = db.customers.filter(c => match(c.name)).map(c => ({...c, bal: balance(c.id)})).sort((a,b) => b.bal - a.bal);
+  const total = db.customers.reduce((s,c) => s + balance(c.id), 0);
+  $('#view').innerHTML = `<div class="stat" style="margin-bottom:10px"><span>Kabuuang utang ng mga suki</span><b class="${total > 0 ? 'neg' : ''}">${peso(total)}</b></div>` +
+    searchBox('Hanapin ang suki…') +
+    cs.map(c => `<div class="card row" onclick="custSheet('${c.id}')"><div class="grow"><div class="name">${esc(c.name)}</div>
+      <div class="meta">${lastLedger(c.id)}</div></div><div class="money ${c.bal > 0 ? 'neg' : ''}">${peso(c.bal)}</div></div>`).join('') +
+    (db.customers.length ? '' : `<div class="empty">Wala pang suki. Pindutin ang <b>+</b> o ilista ang utang mula sa Benta.</div>`);
+  bindSearch();
+}
+function lastLedger(cid){ const l = db.ledger.filter(x => x.custId === cid).at(-1); return l ? (l.type === 'utang' ? 'Huling utang ' : 'Huling bayad ') + fmtTime(l.at) : 'Walang record'; }
+function custForm(id){
+  const c = id ? cust(id) : {name:'', phone:''};
+  openSheet(`<h3>${id ? 'I-edit ang suki' : 'Bagong suki'}</h3>
+    <label>Pangalan</label><input id="cName" value="${esc(c.name)}" placeholder="hal. Aling Nena">
+    <label>Cellphone (optional)</label><input id="cPhone" type="tel" value="${esc(c.phone||'')}">
+    <div class="btns"><button class="btn" onclick="saveCust('${id||''}')">I-save</button></div>
+    <div class="btns"><button class="btn ghost" onclick="${id ? `custSheet('${id}')` : 'closeSheet()'}">Kanselahin</button></div>`);
+  setTimeout(() => $('#cName').focus(), 50);
+}
+function saveCust(id){
+  const name = $('#cName').value.trim(); if (!name) return;
+  if (id) Object.assign(cust(id), {name, phone: $('#cPhone').value.trim()});
+  else db.customers.push({id: uid(), name, phone: $('#cPhone').value.trim()});
+  save(); closeSheet(); render(); toast('Na-save');
+}
+function custSheet(id){
+  const c = cust(id), bal = balance(id);
+  const rows = db.ledger.filter(l => l.custId === id).slice().reverse();
+  openSheet(`<h3>${esc(c.name)}</h3><div class="meta">${c.phone ? esc(c.phone) + ' · ' : ''}<a href="#" onclick="custForm('${id}');return false">I-edit</a></div>
+    <div class="total" style="margin:12px 0">Utang ngayon<b class="${bal > 0 ? 'neg' : ''}">${peso(bal)}</b></div>
+    <label>Halaga</label><input id="lAmt" type="number" inputmode="decimal" placeholder="₱">
+    <label>Tala (optional)</label><input id="lNote" placeholder="hal. 2 kilong bigas">
+    <div class="btns"><button class="btn" onclick="ledger('${id}','bayad')">✅ Nagbayad</button><button class="btn gold" onclick="ledger('${id}','utang')">📒 Dagdag utang</button></div>
+    ${bal > 0 ? `<div class="btns"><button class="btn ghost" onclick="copyReminder('${id}')">📋 Kopyahin ang paalala</button></div>` : ''}
+    <h2>Kasaysayan</h2>
+    ${rows.map(l => `<div class="hist row"><div class="grow">${l.type === 'utang' ? '📒' : '✅'} ${esc(l.note || (l.type === 'utang' ? 'Utang' : 'Bayad'))}<div class="meta">${fmtTime(l.at)}</div></div>
+      <div class="money ${l.type === 'utang' ? 'neg' : ''}">${l.type === 'utang' ? '+' : '−'}${peso(l.amount)}</div></div>`).join('') || '<div class="meta">Wala pa.</div>'}
+    <div class="btns"><button class="btn ghost" onclick="delCust('${id}')">Burahin ang suki</button><button class="btn ghost" onclick="closeSheet()">Isara</button></div>`);
+}
+function ledger(id, type){
+  const amt = parseFloat($('#lAmt').value); if (!(amt > 0)) { toast('Ilagay ang halaga'); return; }
+  db.ledger.push({id: uid(), custId: id, type, amount: amt, note: $('#lNote').value.trim(), at: Date.now()});
+  save(); custSheet(id); render(); toast(type === 'bayad' ? `Bayad ${peso(amt)} ✅` : `Utang +${peso(amt)}`);
+}
+function copyReminder(id){
+  const c = cust(id);
+  const msg = `Hi ${c.name}! Paalala lang po, ang balanse n'yo sa tindahan ay ${peso(balance(id))}. Salamat po! 🙏`;
+  copy(msg);
+}
+function delCust(id){
+  if (balance(id) > 0 && !confirm(`May utang pa si ${cust(id).name} na ${peso(balance(id))}. Burahin pa rin?`)) return;
+  if (!confirm('Sigurado? Mabubura rin ang kasaysayan ng utang niya.')) return;
+  db.customers = db.customers.filter(c => c.id !== id); db.ledger = db.ledger.filter(l => l.custId !== id);
+  save(); closeSheet(); render();
+}
+
+/* ---------- ULAT (reports) ---------- */
+function viewUlat(){
+  const td = db.sales.filter(s => dayKey(s.at) === today());
+  const wk = db.sales.filter(s => Date.now() - s.at < 7*864e5);
+  const sum = a => a.reduce((s,x) => s + x.qty*x.price, 0);
+  const profit = a => a.filter(x => x.cost).reduce((s,x) => s + x.qty*(x.price - x.cost), 0);
+  const cashToday = sum(td.filter(s => !s.custId));
+  const paidToday = db.ledger.filter(l => l.type === 'bayad' && dayKey(l.at) === today()).reduce((s,l) => s + l.amount, 0);
+  const top = Object.values(wk.reduce((m,s) => { (m[s.name] ||= {name: s.name, qty: 0}).qty += s.qty; return m; }, {})).sort((a,b) => b.qty - a.qty).slice(0,5);
+  const low = db.items.filter(isLow);
+  $('#view').innerHTML = `
+    <div class="stats">
+      <div class="stat"><span>Benta ngayon</span><b>${peso(sum(td))}</b></div>
+      <div class="stat"><span>Cash na dapat nasa kaha</span><b>${peso(cashToday + paidToday)}</b></div>
+      <div class="stat"><span>Benta (7 araw)</span><b>${peso(sum(wk))}</b></div>
+      <div class="stat"><span>Tubo (7 araw, may puhunan)</span><b>${peso(profit(wk))}</b></div>
+    </div>
+    <h2>Pinakamabenta (7 araw)</h2>
+    ${top.map((t,n) => `<div class="card row"><div class="grow name">${n+1}. ${esc(t.name)}</div><div class="money">${t.qty} nabenta</div></div>`).join('') || '<div class="meta">Wala pang benta.</div>'}
+    <h2>Bibilhin (paubos na)</h2>
+    ${low.map(i => `<div class="card row"><div class="grow name">${esc(i.name)}</div><span class="pill low">${i.stock} natitira</span></div>`).join('') || '<div class="meta">Walang paubos. 👍</div>'}
+    <div class="btns">${low.length ? '<button class="btn" onclick="copyRestock()">📋 Kopyahin ang listahan</button>' : ''}<button class="btn gold" onclick="aiPrompt()">🤖 Tanong kay AI</button></div>
+    <h2>Backup</h2>
+    <div class="card"><div class="meta">Nasa phone na ito lang ang data mo. Mag-backup paminsan-minsan.</div>
+      <div class="btns"><button class="btn ghost" onclick="exportData()">⬇️ I-save ang backup</button><button class="btn ghost" onclick="document.getElementById('imp').click()">⬆️ I-restore</button></div>
+      <input type="file" id="imp" accept="application/json" style="display:none" onchange="importData(this.files[0])">
+    </div>
+    <div class="note">Prototype ng Tito AI · v0.1</div>`;
+}
+function copyRestock(){
+  const low = db.items.filter(isLow);
+  copy('Bibilhin:\n' + low.map(i => `- ${i.name} (${i.stock} natitira)`).join('\n'));
+}
+function aiPrompt(){
+  const wk = db.sales.filter(s => Date.now() - s.at < 7*864e5);
+  const by = Object.values(wk.reduce((m,s) => { (m[s.name] ||= {name: s.name, qty: 0}).qty += s.qty; return m; }, {}));
+  const lines = db.items.map(i => `- ${i.name}: presyo ${peso(i.price)}${i.cost ? ', puhunan ' + peso(i.cost) : ''}, stock ${i.stock}, nabenta sa 7 araw: ${(by.find(b => b.name === i.name) || {qty: 0}).qty}`).join('\n');
+  const p = `Ikaw ay tumutulong sa may-ari ng maliit na tindahan (sari-sari store) sa Pilipinas. Ito ang paninda ko at benta sa nakaraang 7 araw:\n\n${lines}\n\nSabihin mo sa simpleng Taglish:\n1. Ano ang dapat kong bilhin ngayong linggo at ilan (para hindi maubusan pero hindi rin sobra)?\n2. Alin ang mabagal mabenta at ano ang puwede kong gawin?\n3. May presyo bang puwede kong ayusin para tumubo nang kaunti pa?\nMaikli lang, naka-listahan.`;
+  openSheet(`<h3>Tanong kay AI</h3><div class="meta">Kopyahin at i-paste sa libreng ChatGPT, Gemini o Claude.</div><pre>${esc(p)}</pre>
+    <div class="btns"><button class="btn gold" onclick='copy(${JSON.stringify(p)})'>📋 Kopyahin</button><button class="btn ghost" onclick="closeSheet()">Isara</button></div>`);
+}
+function copy(text){
+  (navigator.clipboard?.writeText(text) || Promise.reject()).then(() => toast('Nakopya na ✅')).catch(() => { prompt('Kopyahin:', text); });
+}
+function exportData(){
+  const blob = new Blob([JSON.stringify(db, null, 1)], {type: 'application/json'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `tindahan-backup-${today()}.json`; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+function importData(f){
+  if (!f) return;
+  f.text().then(t => { const d = JSON.parse(t); if (!Array.isArray(d.items)) throw 0;
+    if (!confirm('Papalitan nito ang data sa phone na ito. Ituloy?')) return;
+    db = Object.assign({}, blank, d); save(); render(); toast('Na-restore ✅'); }).catch(() => toast('Hindi mabasa ang file'));
+}
+
+/* ---------- sample data for first try ---------- */
+function seedDemo(){
+  const s = [['Lucky Me Pancit Canton',18,14,24],['Kopiko 3-in-1',12,9,30],['Coke Mismo',25,20,12],['Sardinas (Ligo)',28,23,10],['Bigas (1 kilo)',52,45,20],['Itlog',9,7.5,30],['Safeguard',35,29,6],['Yelo',5,2,40]];
+  db.items = s.map(([name,price,cost,stock]) => ({id: uid(), name, price, cost, stock, low: 5, sold: 0}));
+  save(); render(); toast('Sample na paninda — puwede mong i-edit o burahin');
+}
+
+render();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
