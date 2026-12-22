@@ -1,7 +1,7 @@
 {
   "name": "Tindahan ni Tito",
   "short_name": "Tindahan",
-  "description": "Paninda, benta at utang para sa maliit na tindahan. Gumagana kahit offline.",
+  "description": "Stock, sales and customer credit for small stores. Works offline.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
