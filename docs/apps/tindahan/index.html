@@ -69,6 +69,11 @@
   .x{border:0;background:#f3e9e7;color:#b42318;border-radius:8px;padding:6px 10px;font-size:13px;margin-left:8px}
   .hist{font-size:14px;border-top:1px dashed var(--line);padding:8px 0}
   .note{font-size:12px;color:var(--mute);margin-top:10px}
+  .thumb{width:46px;height:46px;border-radius:10px;object-fit:cover;background:#f4ead6;flex:none;display:flex;align-items:center;justify-content:center;font-size:20px}
+  .tile img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;margin-bottom:8px;display:block}
+  .photo{display:flex;align-items:center;gap:12px;margin-top:10px}
+  .photo .thumb{width:76px;height:76px;font-size:30px}
+  a.btn{display:block;text-align:center;text-decoration:none}
   pre{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px}
 </style>
 </head>
@@ -112,6 +117,54 @@ const cust = id => db.customers.find(c => c.id === id);
 const balance = cid => db.ledger.filter(l => l.custId === cid).reduce((s,l) => s + (l.type === 'utang' ? l.amount : -l.amount), 0);
 const isLow = i => i.stock <= (i.low ?? 3);
 
+/* ---------- photos (IndexedDB on this phone; localStorage is too small) ---------- */
+const photos = new Map();   // item id -> {blob, url}
+let photoDb = null;
+const photoReady = new Promise(done => {
+  try {
+    const rq = indexedDB.open('tindahan-photos', 1);
+    rq.onupgradeneeded = () => rq.result.createObjectStore('photos');
+    rq.onerror = () => done();
+    rq.onsuccess = () => {
+      photoDb = rq.result;
+      const c = photoDb.transaction('photos').objectStore('photos').openCursor();
+      c.onsuccess = () => { const k = c.result; if (!k) return done(); photos.set(k.key, {blob: k.value, url: URL.createObjectURL(k.value)}); k.continue(); };
+      c.onerror = () => done();
+    };
+  } catch(e){ done(); }
+});
+function photoWrite(fn){
+  return new Promise((ok, no) => {
+    if (!photoDb) return no(new Error('no photo storage'));
+    const tx = photoDb.transaction('photos', 'readwrite'); fn(tx.objectStore('photos'));
+    tx.oncomplete = () => ok(); tx.onerror = tx.onabort = () => no(tx.error);
+  });
+}
+function forget(id){ const p = photos.get(id); if (p) URL.revokeObjectURL(p.url); photos.delete(id); }
+async function setPhoto(id, blob){
+  await photoWrite(s => blob ? s.put(blob, id) : s.delete(id));
+  forget(id); if (blob) photos.set(id, {blob, url: URL.createObjectURL(blob)});
+}
+async function replacePhotos(entries){
+  await photoWrite(s => { s.clear(); entries.forEach(([id, b]) => s.put(b, id)); });
+  [...photos.keys()].forEach(forget); entries.forEach(([id, b]) => photos.set(id, {blob: b, url: URL.createObjectURL(b)}));
+}
+const thumb = id => photos.has(id) ? `<img class="thumb" src="${photos.get(id).url}" alt="">` : `<div class="thumb">📦</div>`;
+function shrink(file){   // square, 480 px, about 30 KB
+  return new Promise((ok, no) => {
+    const url = URL.createObjectURL(file), im = new Image();
+    im.onerror = () => { URL.revokeObjectURL(url); no(new Error('not an image')); };
+    im.onload = () => {
+      const n = Math.min(im.naturalWidth, im.naturalHeight), c = document.createElement('canvas'); c.width = c.height = 480;
+      const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, 480, 480);
+      x.drawImage(im, (im.naturalWidth - n)/2, (im.naturalHeight - n)/2, n, n, 0, 0, 480, 480); URL.revokeObjectURL(url);
+      c.toBlob(b => b ? ok(b) : no(new Error('no blob')), 'image/jpeg', .78);
+    };
+    im.src = url;
+  });
+}
+const toDataUrl = b => new Promise((ok, no) => { const f = new FileReader(); f.onload = () => ok(f.result); f.onerror = no; f.readAsDataURL(b); });
+
 /* ---------- ui helpers ---------- */
 const $ = s => document.querySelector(s);
 let tab = 'benta', query = '';
@@ -152,13 +205,15 @@ function viewBenta(){
   if (!db.items.length){
     $('#view').innerHTML = `<div class="empty">No items yet.<br><br>
       <button class="btn gold sm" onclick="seedDemo()">Try with sample items</button><br><br>
-      <button class="btn ghost sm" onclick="document.querySelector('[data-tab=paninda]').click()">I'll add my own</button></div>`;
+      <button class="btn ghost sm" onclick="document.querySelector('[data-tab=paninda]').click()">I'll add my own</button><br><br>
+      <button class="btn ghost sm" onclick="sheetUpload()">📄 Upload an Excel list</button></div>`;
     return;
   }
   const list = db.items.filter(i => match(i.name)).sort((a,b) => (b.sold||0) - (a.sold||0) || a.name.localeCompare(b.name));
   $('#view').innerHTML = searchBox('Search items…') +
     `<div class="grid">${list.map(i => `
       <button class="tile ${i.stock <= 0 ? 'out' : ''}" onclick="sellSheet('${i.id}')">
+        ${photos.has(i.id) ? `<img src="${photos.get(i.id).url}" alt="">` : ''}
         <div class="name">${esc(i.name)}</div>
         <div class="money" style="margin:4px 0">${peso(i.price)}</div>
         <span class="pill ${isLow(i) ? 'low' : ''}">${i.stock <= 0 ? 'Out of stock' : i.stock + ' left'}</span>
@@ -225,7 +280,7 @@ function delLedger(lid){
 function resetAll(){
   if (!confirm('Delete ALL items, sales and credit on this phone? Save a backup first if you need one.')) return;
   if (!confirm('Are you sure? This can\'t be undone without a backup.')) return;
-  db = blank(); save(); tab = 'benta';
+  db = blank(); save(); replacePhotos([]).then(render).catch(() => {}); tab = 'benta';
   document.querySelectorAll('nav button').forEach(x => x.classList.toggle('on', x.dataset.tab === 'benta'));
   render(); toast('All data deleted');
 }
@@ -234,18 +289,24 @@ function resetAll(){
 function viewPaninda(){
   const list = db.items.filter(i => match(i.name)).sort((a,b) => (isLow(b) - isLow(a)) || a.name.localeCompare(b.name));
   const low = db.items.filter(isLow).length;
-  $('#view').innerHTML = searchBox('Search…') +
+  $('#view').innerHTML = `<button class="btn ghost" style="margin-bottom:10px" onclick="sheetUpload()">📄 Upload Excel list</button>` + searchBox('Search…') +
     (low ? `<div class="card" style="border-color:#f5c2bb"><b class="neg">${low} item(s) running low.</b> <span class="meta">They're at the top.</span></div>` : '') +
     list.map(i => `<div class="card row" onclick="itemForm('${i.id}')">
-      <div class="grow"><div class="name">${esc(i.name)}</div><div class="meta">${peso(i.price)}${i.cost ? ' · cost ' + peso(i.cost) : ''}</div></div>
+      ${thumb(i.id)}<div class="grow"><div class="name">${esc(i.name)}</div><div class="meta">${peso(i.price)}${i.cost ? ' · cost ' + peso(i.cost) : ''}</div></div>
       <span class="pill ${isLow(i) ? 'low' : ''}">${i.stock} stock</span></div>`).join('') +
     (db.items.length ? '' : `<div class="empty">Tap <b>+</b> to add an item.</div>`);
   bindSearch();
 }
+let newPhoto;   // undefined = unchanged, null = remove, Blob = new
 function itemForm(id){
+  newPhoto = undefined;
   const i = id ? item(id) : {name:'', price:'', cost:'', stock:'', low:3};
   openSheet(`<h3>${id ? 'Edit item' : 'New item'}</h3>
     <label>Name</label><input id="fName" value="${esc(i.name)}" placeholder="e.g. Lucky Me Pancit Canton">
+    <div class="photo"><div id="fPic">${id ? thumb(id) : '<div class="thumb">📦</div>'}</div>
+      <div class="grow"><button class="btn ghost sm" onclick="document.getElementById('fFile').click()">📷 Photo</button>
+      <button class="x" id="fNoPic" style="${id && photos.has(id) ? '' : 'display:none'}" onclick="clearPic()">Remove</button></div>
+      <input type="file" id="fFile" accept="image/*" style="display:none" onchange="pickPic(this)"></div>
     <div class="row"><div class="grow"><label>Selling price</label><input id="fPrice" type="number" inputmode="decimal" value="${i.price}"></div>
     <div class="grow"><label>Cost (optional)</label><input id="fCost" type="number" inputmode="decimal" value="${i.cost}"></div></div>
     <div class="row"><div class="grow"><label>Stock now</label><input id="fStock" type="number" inputmode="numeric" value="${i.stock}"></div>
@@ -255,12 +316,21 @@ function itemForm(id){
     <div class="btns">${id ? `<button class="btn ghost" onclick="delItem('${id}')">Delete</button>` : ''}<button class="btn ghost" onclick="closeSheet()">Cancel</button></div>`);
   if (!id) setTimeout(() => $('#fName').focus(), 50);
 }
-function saveItem(id){
+async function pickPic(inp){
+  const f = inp.files[0]; inp.value = ''; if (!f) return;
+  try { newPhoto = await shrink(f); } catch(e){ toast('Can\'t read that photo'); return; }
+  const im = document.createElement('img'); im.className = 'thumb'; im.src = URL.createObjectURL(newPhoto);
+  $('#fPic').replaceChildren(im); $('#fNoPic').style.display = '';
+}
+function clearPic(){ newPhoto = null; $('#fPic').innerHTML = '<div class="thumb">📦</div>'; $('#fNoPic').style.display = 'none'; }
+async function saveItem(id){
   const name = $('#fName').value.trim(), price = parseFloat($('#fPrice').value);
   if (!name || !(price >= 0)) { toast('Enter a name and price'); return; }
   const data = {name, price, cost: parseFloat($('#fCost').value) || 0, stock: parseInt($('#fStock').value) || 0, low: parseInt($('#fLow').value) || 0};
-  if (id) Object.assign(item(id), data); else db.items.push({id: uid(), sold: 0, ...data});
+  const pic = newPhoto, key = id || uid(); newPhoto = undefined;
+  if (id) Object.assign(item(id), data); else db.items.push({id: key, sold: 0, ...data});
   save(); closeSheet(); render(); toast('Saved');
+  if (pic !== undefined) try { await setPhoto(key, pic); render(); } catch(e){ toast('Item saved, but the photo wasn\'t'); }
 }
 function addStock(id){
   const n = parseInt($('#fAdd').value); if (!n) return;
@@ -268,7 +338,134 @@ function addStock(id){
 }
 function delItem(id){
   if (!confirm('Delete this item? Past sales stay in your reports.')) return;
-  db.items = db.items.filter(i => i.id !== id); save(); closeSheet(); render();
+  db.items = db.items.filter(i => i.id !== id); save(); closeSheet(); render(); setPhoto(id, null).then(render).catch(() => {});
+}
+
+/* ---------- Excel / CSV upload (read on the phone, nothing is sent) ---------- */
+const COLS = {
+  name: ['name','item','items','itemname','product','products','productname','paninda','description'],
+  price: ['price','sellingprice','srp','retailprice','unitprice','presyo'],
+  cost: ['cost','costprice','unitcost','puhunan','capital'],
+  stock: ['stock','stocks','stocknow','stockonhand','onhand','qty','quantity','inventory','bilang'],
+  low: ['warnmeat','warnat','lowstock','reorderlevel','reorderpoint','minimum','minstock']
+};
+const norm = s => String(s ?? '').toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z]/g, '');
+const num = v => { const s = String(v ?? '').replace(/php|₱|,|\s/gi, ''); return /^\d*\.?\d+(e[+-]?\d+)?$|^\d+\.$/i.test(s) ? +s : NaN; };
+const isBlank = v => String(v ?? '').trim() === '';
+
+async function readXlsx(buf){
+  const v = new DataView(buf), u8 = new Uint8Array(buf), dec = new TextDecoder(); let e = buf.byteLength - 22;
+  while (e >= 0 && v.getUint32(e, true) !== 0x06054b50) e--;
+  if (e < 0) throw new Error('not xlsx');
+  const files = {}; let p = v.getUint32(e + 16, true);
+  for (let n = v.getUint16(e + 10, true); n > 0; n--){
+    const nl = v.getUint16(p + 28, true);
+    files[dec.decode(u8.subarray(p + 46, p + 46 + nl))] = {m: v.getUint16(p + 10, true), size: v.getUint32(p + 20, true), at: v.getUint32(p + 42, true)};
+    p += 46 + nl + v.getUint16(p + 30, true) + v.getUint16(p + 32, true);
+  }
+  const xml = async name => {
+    const f = files[name]; if (!f) return null;
+    const s = f.at + 30 + v.getUint16(f.at + 26, true) + v.getUint16(f.at + 28, true);
+    let b = new Blob([u8.subarray(s, s + f.size)]);
+    if (f.m === 8) b = await new Response(b.stream().pipeThrough(new DecompressionStream('deflate-raw'))).blob();
+    return new DOMParser().parseFromString(await b.text(), 'application/xml');
+  };
+  const tags = (n, t) => [...n.getElementsByTagNameNS('*', t)];
+  const text = n => tags(n, 't').filter(t => t.parentNode.localName !== 'rPh').map(t => t.textContent).join('');
+  let path = Object.keys(files).filter(n => /^xl\/worksheets\/[^/]+\.xml$/.test(n)).sort()[0];
+  const wb = await xml('xl/workbook.xml'), rels = await xml('xl/_rels/workbook.xml.rels');
+  if (wb && rels){
+    const sh = tags(wb, 'sheet').find(s => !/hidden/i.test(s.getAttribute('state') || ''));
+    const rid = sh && [...sh.attributes].find(a => a.localName === 'id' && a.name !== 'id')?.value;
+    const rel = tags(rels, 'Relationship').find(x => x.getAttribute('Id') === rid)?.getAttribute('Target');
+    const full = rel && (rel[0] === '/' ? rel.slice(1) : 'xl/' + rel); if (full && files[full]) path = full;
+  }
+  const sst = await xml('xl/sharedStrings.xml'), strings = sst ? tags(sst, 'si').map(text) : [], sheet = await xml(path);
+  if (!sheet) throw new Error('no sheet');
+  return tags(sheet, 'row').map(row => {
+    const out = []; let next = 0;
+    tags(row, 'c').forEach(c => {
+      const L = (c.getAttribute('r') || '').match(/^[A-Z]+/)?.[0];
+      const col = L ? [...L].reduce((n, ch) => n*26 + ch.charCodeAt(0) - 64, 0) - 1 : next; next = col + 1;
+      const t = c.getAttribute('t'), val = tags(c, 'v')[0]?.textContent ?? '';
+      out[col] = t === 's' ? strings[+val] ?? '' : t === 'inlineStr' ? text(c) : t === 'e' ? '' : val;
+    });
+    return out;
+  });
+}
+function readCsv(s){
+  s = s.replace(/^\uFEFF/, ''); const first = s.split(/\r?\n/, 1)[0];
+  const d = [',', ';', '\t'].sort((a, b) => first.split(b).length - first.split(a).length)[0];
+  const rows = [[]]; let cell = '', q = false;
+  for (let i = 0; i < s.length; i++){
+    const c = s[i];
+    if (q){ if (c === '"' && s[i+1] === '"'){ cell += '"'; i++; } else if (c === '"') q = false; else cell += c; }
+    else if (c === '"' && !cell) q = true;
+    else if (c === d){ rows.at(-1).push(cell); cell = ''; }
+    else if (c === '\n'){ rows.at(-1).push(cell.replace(/\r$/, '')); cell = ''; rows.push([]); }
+    else cell += c;
+  }
+  rows.at(-1).push(cell.replace(/\r$/, '')); return rows;
+}
+function planImport(rows){
+  let h = -1, map = {};
+  for (let r = 0; r < Math.min(rows.length, 15) && h < 0; r++){
+    const m = {}; Array.from(rows[r]).forEach((c, k) => { const n = norm(c); for (const f in COLS) if (m[f] === undefined && COLS[f].includes(n)) { m[f] = k; break; } });
+    if (m.name !== undefined && m.price !== undefined) { h = r; map = m; }
+  }
+  if (h < 0) return null;
+  const plan = {add: [], update: [], skipped: []}, seen = new Set();
+  rows.slice(h + 1).forEach((row, k) => {
+    if (Array.from(row).every(isBlank)) return;
+    const get = f => map[f] === undefined ? '' : row[map[f]], name = String(get('name') ?? '').trim(), key = name.toLowerCase();
+    const old = db.items.find(i => i.name.trim().toLowerCase() === key), bad = why => plan.skipped.push(`${name || 'Row ' + (h + k + 2)}: ${why}`);
+    if (!name) return bad('no name');
+    if (seen.has(key)) return bad('listed twice, used the first one');
+    const d = {name: old ? old.name : name};
+    for (const f of ['price','cost','stock','low']){
+      if (isBlank(get(f))) continue;
+      const n = num(get(f)); if (!Number.isFinite(n)) return bad(`"${String(get(f)).slice(0, 20)}" isn't a valid ${f}`);
+      if ((f === 'stock' || f === 'low') && !Number.isInteger(n)) return bad(`${f} must be a whole number`);
+      d[f] = n;
+    }
+    if (!old && d.price === undefined) return bad('no price');
+    seen.add(key); old ? plan.update.push([old.id, d]) : plan.add.push(d);
+  });
+  return plan;
+}
+function sheetUpload(){
+  openSheet(`<h3>Upload Excel list</h3><div class="meta">Use an .xlsx or .csv file with these columns: <b>Name</b> and <b>Selling price</b>. Optional: <b>Cost</b>, <b>Stock</b>, <b>Warn me at</b>. The file is read on your phone and isn't sent anywhere.</div>
+    <div class="btns"><button class="btn" onclick="document.getElementById('xFile').click()">📄 Choose file</button></div>
+    <div class="btns"><a class="btn ghost" href="tindahan-template.xlsx" download>⬇️ Get the template</a></div>
+    <div class="btns"><button class="btn ghost" onclick="closeSheet()">Cancel</button></div>
+    <input type="file" id="xFile" accept=".xlsx,.csv,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" style="display:none" onchange="sheetPick(this)">`);
+}
+let importPlan = null;
+async function sheetPick(inp){
+  const f = inp.files[0]; inp.value = ''; if (!f) return;
+  if (/\.xls$/i.test(f.name)) return toast('Save it as .xlsx first');
+  if (f.size > 5e6) return toast('File is too big (5 MB max)');
+  let rows;
+  try { rows = /\.csv$/i.test(f.name) || f.type === 'text/csv' ? readCsv(await f.text()) : await readXlsx(await f.arrayBuffer()); }
+  catch(e){ return toast('DecompressionStream' in window ? 'Can\'t read that file' : 'Save it as .csv for this phone'); }
+  importPlan = planImport(rows);
+  if (!importPlan) return toast('Needs Name and Selling price columns');
+  const {add, update, skipped} = importPlan, n = add.length + update.length;
+  openSheet(`<h3>Check before adding</h3>
+    <div class="stats"><div class="stat"><span>New items</span><b>${add.length}</b></div><div class="stat"><span>Items to update</span><b>${update.length}</b></div></div>
+    ${update.length ? '<div class="note">For items you already have, the price, cost and stock are replaced by the numbers in the file. Blank cells change nothing.</div>' : ''}
+    ${[...add, ...update.map(u => u[1])].slice(0, 5).map(d => `<div class="hist row"><div class="grow name">${esc(d.name)}</div><div class="meta">${d.price !== undefined ? peso(d.price) : ''}${d.stock !== undefined ? ' · ' + d.stock + ' stock' : ''}</div></div>`).join('')}
+    ${n > 5 ? `<div class="meta">…and ${n - 5} more</div>` : ''}
+    ${skipped.length ? `<h2>Skipped (${skipped.length})</h2>${skipped.slice(0, 10).map(s => `<div class="meta">• ${esc(s)}</div>`).join('')}${skipped.length > 10 ? `<div class="meta">…and ${skipped.length - 10} more</div>` : ''}` : ''}
+    <div class="btns">${n ? `<button class="btn" onclick="applyImport()">Add to my stock</button>` : ''}<button class="btn ghost" onclick="closeSheet()">Cancel</button></div>`);
+}
+function applyImport(){
+  if (!importPlan) return;
+  const before = JSON.stringify(db.items), {add, update} = importPlan; importPlan = null;
+  update.forEach(([id, d]) => { const i = item(id); if (i) Object.assign(i, d); });
+  add.forEach(d => db.items.push({id: uid(), sold: 0, cost: 0, stock: 0, low: 3, ...d}));
+  save(); closeSheet(); render();
+  toast(`${add.length} added, ${update.length} updated`, () => { db.items = JSON.parse(before); save(); render(); toast('Upload undone ↩️'); });
 }
 
 /* ---------- UTANG (credit list) ---------- */
@@ -356,14 +553,14 @@ function viewUlat(){
     ${low.map(i => `<div class="card row"><div class="grow name">${esc(i.name)}</div><span class="pill low">${i.stock} left</span></div>`).join('') || '<div class="meta">Nothing running low. 👍</div>'}
     <div class="btns">${low.length ? '<button class="btn" onclick="copyRestock()">📋 Copy list</button>' : ''}<button class="btn gold" onclick="aiPrompt()">🤖 Ask AI</button></div>
     <h2>Backup</h2>
-    <div class="card"><div class="meta">Your data is only on this phone. Save a backup once a week.</div>
+    <div class="card"><div class="meta">Your data and photos are only on this phone. Save a backup once a week.</div>
       <div class="btns"><button class="btn ghost" onclick="exportData()">⬇️ Save backup</button><button class="btn ghost" onclick="document.getElementById('imp').click()">⬆️ Restore</button></div>
       <input type="file" id="imp" accept="application/json" style="display:none" onchange="importData(this.files[0])">
     </div>
     <h2>Start over</h2>
     <div class="card"><div class="meta">Deletes all items, sales and credit (e.g. after trying the sample items).</div>
       <div class="btns"><button class="btn ghost" style="color:#b42318" onclick="resetAll()">🗑️ Delete all data</button></div></div>
-    <div class="note">A Tito AI prototype · v0.3</div>`;
+    <div class="note">A Tito AI prototype · v0.4</div>`;
 }
 function copyRestock(){
   const low = db.items.filter(isLow);
@@ -380,16 +577,23 @@ function aiPrompt(){
 function copy(text){
   (navigator.clipboard?.writeText(text) || Promise.reject()).then(() => toast('Copied ✅')).catch(() => { prompt('Copy:', text); });
 }
-function exportData(){
-  const blob = new Blob([JSON.stringify(db, null, 1)], {type: 'application/json'});
+async function exportData(){
+  await photoReady; const pics = {};
+  for (const [id, p] of photos) if (item(id)) pics[id] = await toDataUrl(p.blob);
+  const blob = new Blob([JSON.stringify({...db, photos: pics}, null, 1)], {type: 'application/json'});
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `tindahan-backup-${today()}.json`; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
-function importData(f){
+async function importData(f){
   if (!f) return;
-  f.text().then(t => { const d = JSON.parse(t); if (!Array.isArray(d.items)) throw 0;
-    if (!confirm('This will replace the data on this phone. Continue?')) return;
-    db = Object.assign(blank(), d); save(); render(); toast('Restored ✅'); }).catch(() => toast('Can\'t read that file'));
+  let d, pics = null;
+  try {
+    d = JSON.parse(await f.text()); if (!Array.isArray(d.items)) throw 0;
+    if (d.photos){ pics = []; for (const [id, u] of Object.entries(d.photos)) if (/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(u)) pics.push([id, await (await fetch(u)).blob()]); }
+  } catch(e){ return toast('Can\'t read that file'); }
+  if (!confirm('This will replace the data on this phone. Continue?')) return;
+  delete d.photos; db = Object.assign(blank(), d); save(); render(); toast('Restored ✅');
+  try { await replacePhotos(pics || [...photos].filter(([id]) => item(id)).map(([id, p]) => [id, p.blob])); render(); } catch(e){ toast('Restored, but without photos'); }
 }
 
 /* ---------- sample data for first try ---------- */
@@ -400,6 +604,8 @@ function seedDemo(){
 }
 
 render();
+photoReady.then(() => { if (photos.size && !$('#sheetBg').classList.contains('show')) render(); });
+navigator.storage?.persist?.().catch(() => {});
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>
