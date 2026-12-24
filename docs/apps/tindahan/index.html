@@ -150,15 +150,17 @@ async function replacePhotos(entries){
   [...photos.keys()].forEach(forget); entries.forEach(([id, b]) => photos.set(id, {blob: b, url: URL.createObjectURL(b)}));
 }
 const thumb = id => photos.has(id) ? `<img class="thumb" src="${photos.get(id).url}" alt="">` : `<div class="thumb">📦</div>`;
-function shrink(file){   // square, 480 px, about 30 KB
+function shrink(file, whole){   // items: square 480 px; receipts: whole picture, up to 1000 px
   return new Promise((ok, no) => {
     const url = URL.createObjectURL(file), im = new Image();
     im.onerror = () => { URL.revokeObjectURL(url); no(new Error('not an image')); };
     im.onload = () => {
-      const n = Math.min(im.naturalWidth, im.naturalHeight), c = document.createElement('canvas'); c.width = c.height = 480;
-      const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, 480, 480);
-      x.drawImage(im, (im.naturalWidth - n)/2, (im.naturalHeight - n)/2, n, n, 0, 0, 480, 480); URL.revokeObjectURL(url);
-      c.toBlob(b => b ? ok(b) : no(new Error('no blob')), 'image/jpeg', .78);
+      const W = im.naturalWidth, H = im.naturalHeight, n = Math.min(W, H), c = document.createElement('canvas'), k = Math.min(1, 1000/Math.max(W, H));
+      c.width = whole ? Math.max(1, Math.round(W*k)) : 480; c.height = whole ? Math.max(1, Math.round(H*k)) : 480;
+      const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height);
+      if (whole) x.drawImage(im, 0, 0, c.width, c.height); else x.drawImage(im, (W - n)/2, (H - n)/2, n, n, 0, 0, 480, 480);
+      URL.revokeObjectURL(url);
+      c.toBlob(b => b ? ok(b) : no(new Error('no blob')), 'image/jpeg', whole ? .65 : .78);
     };
     im.src = url;
   });
@@ -230,20 +232,77 @@ function sellSheet(id){
     <h3>${esc(i.name)}</h3><div class="meta">${peso(i.price)} each · ${i.stock} left</div>
     <div class="stepper"><button onclick="sellQty=Math.max(1,sellQty-1);sellSheet.draw()">−</button><b>${sellQty}</b><button onclick="sellQty++;sellSheet.draw()">+</button></div>
     <div class="total">Total<b>${peso(i.price*sellQty)}</b></div>
-    <div class="btns"><button class="btn" onclick="doSell('${id}')">💵 Paid cash</button><button class="btn gold" onclick="utangPick('${id}')">📒 Put on credit</button></div>
-    <div class="btns"><button class="btn ghost" onclick="closeSheet()">Cancel</button></div>`);
+    <div class="btns"><button class="btn" onclick="doSell('${id}')">💵 Paid cash</button><button class="btn" onclick="payOnline('${id}')">📱 Paid online</button></div>
+    <div class="btns"><button class="btn gold" onclick="utangPick('${id}')">📒 Put on credit</button><button class="btn ghost" onclick="closeSheet()">Cancel</button></div>`);
   sellSheet.draw = draw; draw();
 }
-function doSell(id, custId){
+function doSell(id, custId, online){
   const i = item(id);
   i.stock -= sellQty; i.sold = (i.sold||0) + sellQty;
-  const sale = {id: uid(), itemId: id, name: i.name, qty: sellQty, price: i.price, cost: i.cost||0, at: Date.now()};
+  const sale = {id: uid(), itemId: id, name: i.name, qty: sellQty, price: i.price, cost: i.cost||0, at: Date.now(), ...online};
   if (custId){
     sale.custId = custId; sale.ledgerId = uid();
     db.ledger.push({id: sale.ledgerId, saleId: sale.id, custId, type: 'utang', amount: i.price*sellQty, note: `${sellQty} × ${i.name}`, at: sale.at});
   }
   db.sales.push(sale); save(); closeSheet(); render();
-  toast(custId ? `On credit for ${cust(custId).name}: ${peso(i.price*sellQty)}` : `Sold: ${peso(i.price*sellQty)}`, () => voidSale(sale.id, true));
+  toast(custId ? `On credit for ${cust(custId).name}: ${peso(i.price*sellQty)}` : `Sold: ${peso(i.price*sellQty)}${online ? ' · ' + online.method : ''}`, () => voidSale(sale.id, true));
+  return sale.id;
+}
+
+/* ---------- online payments (GCash etc.): recorded by the owner, not verified by the app ---------- */
+let payJob = null, payPic = null;
+function payOnline(id){ const i = item(id); payForm({amount: i.price*sellQty, label: `${sellQty} × ${i.name}`, back: () => sellSheet.draw(), done: o => doSell(id, null, o)}); }
+function payCredit(id){
+  const amt = parseFloat($('#lAmt').value), note = $('#lNote').value.trim(); if (!(amt > 0)) { toast('Enter an amount'); return; }
+  payForm({amount: amt, label: `Credit payment from ${cust(id).name}`, back: () => custSheet(id), done: o => addLedger(id, 'bayad', amt, note, o)});
+}
+function payForm(job){
+  payJob = job; payPic = null;
+  openSheet(`<h3>Online payment</h3><div class="meta">${esc(job.label)}</div>
+    <div class="total">Total<b>${peso(job.amount)}</b></div>
+    <label>Paid with</label><select id="pMethod">${['GCash','Maya','Bank transfer','Other'].map(m => `<option>${m}</option>`).join('')}</select>
+    <label>Reference number (optional)</label><input id="pRef" maxlength="40" autocomplete="off" placeholder="From the receipt">
+    <div class="photo"><div id="pPic"><div class="thumb">🧾</div></div>
+      <div class="grow"><button class="btn ghost sm" onclick="document.getElementById('pFile').click()">📷 Receipt photo</button>
+      <button class="x" id="pNoPic" style="display:none" onclick="payPic=null;document.getElementById('pPic').innerHTML='<div class=thumb>🧾</div>';this.style.display='none'">Remove</button></div>
+      <input type="file" id="pFile" accept="image/*" style="display:none" onchange="pickReceipt(this)"></div>
+    <div class="note">Check that the money arrived in your own GCash or bank app first. A customer's screenshot can be fake, and this app can't verify it.</div>
+    <div class="btns"><button class="btn" onclick="savePay()">Money received, save</button></div>
+    <div class="btns"><button class="btn ghost" onclick="payJob.back()">Back</button></div>`);
+}
+async function pickReceipt(inp){
+  const f = inp.files[0], job = payJob; inp.value = ''; if (!f) return;
+  let b; try { b = await shrink(f, true); } catch(e){ toast('Can\'t read that photo'); return; }
+  if (payJob !== job || !$('#pPic')) return;
+  payPic = b; const im = document.createElement('img'); im.className = 'thumb'; im.src = URL.createObjectURL(b);
+  $('#pPic').replaceChildren(im); $('#pNoPic').style.display = '';
+}
+async function savePay(){
+  if (!payJob) return;
+  const job = payJob, pic = payPic, ref = $('#pRef').value.trim(); payJob = payPic = null;
+  const key = job.done({pay: 'online', method: $('#pMethod').value, ...(ref && {ref})});
+  if (pic) try {
+    await setPhoto(key, pic);
+    if (!db.sales.some(s => s.id === key) && !db.ledger.some(l => l.id === key)) await setPhoto(key, null);   // undone while saving
+    if (tab === 'ulat') render();
+  } catch(e){ toast('Payment saved, but the photo wasn\'t'); }
+}
+const dropPhoto = id => { if (photos.has(id)) setPhoto(id, null).catch(() => {}); };
+const onlinePays = () => [
+  ...db.sales.filter(s => s.pay === 'online').map(s => ({...s, amount: s.qty*s.price, label: `${s.qty} × ${s.name}`})),
+  ...db.ledger.filter(l => l.type === 'bayad' && l.pay === 'online').map(l => ({...l, label: `Credit payment: ${cust(l.custId)?.name || 'customer'}`}))
+].sort((a,b) => b.at - a.at);
+function onlineSheet(){
+  const all = onlinePays();
+  openSheet(`<h3>Online payments</h3><div class="meta">Compare these with your GCash, Maya or bank history. Tap 🧾 to see the receipt.</div>
+    ${all.slice(0, 100).map(p => `<div class="hist row"><div class="grow">${esc(p.label)}<div class="meta">${fmtTime(p.at)} · ${esc(p.method)}${p.ref ? ' · Ref ' + esc(p.ref) : ''}</div></div>
+      <div class="money">${peso(p.amount)}</div>${photos.has(p.id) ? `<button class="x" onclick="receipt('${p.id}')" aria-label="See receipt">🧾</button>` : ''}</div>`).join('') || '<div class="meta">No online payments yet.</div>'}
+    ${all.length > 100 ? '<div class="meta">Showing the latest 100.</div>' : ''}
+    <div class="btns"><button class="btn ghost" onclick="closeSheet()">Close</button></div>`);
+}
+function receipt(id){
+  if (!photos.has(id)) return;
+  openSheet(`<h3>Receipt</h3><img src="${photos.get(id).url}" alt="Payment receipt" style="width:100%;border-radius:10px"><div class="btns"><button class="btn ghost" onclick="onlineSheet()">Back</button></div>`);
 }
 function utangPick(id){
   const cs = [...db.customers].sort((a,b) => a.name.localeCompare(b.name));
@@ -265,7 +324,7 @@ function voidSale(id, silent){
   if (!silent && !confirm(`Undo this sale: ${s.qty} × ${s.name} (${peso(s.qty*s.price)})?${s.custId ? ' It will also be removed from ' + (cust(s.custId)?.name || 'the customer') + "'s credit." : ''} Stock will be added back.`)) return;
   const i = item(s.itemId); if (i){ i.stock += s.qty; i.sold = Math.max(0, (i.sold||0) - s.qty); }
   const l = saleLedger(s); if (l) db.ledger = db.ledger.filter(x => x !== l);
-  db.sales = db.sales.filter(x => x !== s);
+  db.sales = db.sales.filter(x => x !== s); dropPhoto(s.id);
   save(); render(); if ($('#sheetBg').classList.contains('show') && s.custId && cust(s.custId)) custSheet(s.custId);
   toast('Sale undone ↩️');
 }
@@ -275,7 +334,7 @@ function delLedger(lid){
     db.sales.find(x => x.custId === l.custId && l.type === 'utang' && l.note === `${x.qty} × ${x.name}` && Math.abs(l.at - x.at) < 2000);
   if (s) return voidSale(s.id);
   if (!confirm(`Delete this ${l.type === 'utang' ? 'credit' : 'payment'} of ${peso(l.amount)}?`)) return;
-  db.ledger = db.ledger.filter(x => x !== l); save(); render(); custSheet(l.custId); toast('Deleted ↩️');
+  db.ledger = db.ledger.filter(x => x !== l); dropPhoto(l.id); save(); render(); custSheet(l.custId); toast('Deleted ↩️');
 }
 function resetAll(){
   if (!confirm('Delete ALL items, sales and credit on this phone? Save a backup first if you need one.')) return;
@@ -502,17 +561,22 @@ function custSheet(id){
     <div class="total" style="margin:12px 0">Balance owed<b class="${bal > 0 ? 'neg' : ''}">${peso(bal)}</b></div>
     <label>Amount</label><input id="lAmt" type="number" inputmode="decimal" placeholder="₱">
     <label>Note (optional)</label><input id="lNote" placeholder="e.g. 2 kilos of rice">
-    <div class="btns"><button class="btn" onclick="ledger('${id}','bayad')">✅ Paid</button><button class="btn gold" onclick="ledger('${id}','utang')">📒 Add credit</button></div>
+    <div class="btns"><button class="btn" onclick="ledger('${id}','bayad')">💵 Paid cash</button><button class="btn" onclick="payCredit('${id}')">📱 Paid online</button></div>
+    <div class="btns"><button class="btn gold" onclick="ledger('${id}','utang')">📒 Add credit</button></div>
     ${bal > 0 ? `<div class="btns"><button class="btn ghost" onclick="copyReminder('${id}')">📋 Copy reminder</button></div>` : ''}
     <h2>History</h2>
-    ${rows.map(l => `<div class="hist row"><div class="grow">${l.type === 'utang' ? '📒' : '✅'} ${esc(l.note || (l.type === 'utang' ? 'Credit' : 'Payment'))}<div class="meta">${fmtTime(l.at)}</div></div>
+    ${rows.map(l => `<div class="hist row"><div class="grow">${l.type === 'utang' ? '📒' : '✅'} ${esc(l.note || (l.type === 'utang' ? 'Credit' : 'Payment'))}<div class="meta">${fmtTime(l.at)}${l.pay === 'online' ? ' · ' + esc(l.method) : ''}</div></div>
       <div class="money ${l.type === 'utang' ? 'neg' : ''}">${l.type === 'utang' ? '+' : '−'}${peso(l.amount)}</div><button class="x" onclick="delLedger('${l.id}')" aria-label="Delete">✕</button></div>`).join('') || '<div class="meta">Nothing yet.</div>'}
     <div class="btns"><button class="btn ghost" onclick="delCust('${id}')">Delete customer</button><button class="btn ghost" onclick="closeSheet()">Close</button></div>`);
 }
 function ledger(id, type){
   const amt = parseFloat($('#lAmt').value); if (!(amt > 0)) { toast('Enter an amount'); return; }
-  db.ledger.push({id: uid(), custId: id, type, amount: amt, note: $('#lNote').value.trim(), at: Date.now()});
-  save(); custSheet(id); render(); toast(type === 'bayad' ? `Payment ${peso(amt)} ✅` : `Credit +${peso(amt)}`);
+  addLedger(id, type, amt, $('#lNote').value.trim());
+}
+function addLedger(id, type, amt, note, online){
+  const l = {id: uid(), custId: id, type, amount: amt, note, at: Date.now(), ...online};
+  db.ledger.push(l); save(); custSheet(id); render(); toast(type === 'bayad' ? `Payment ${peso(amt)} ✅` : `Credit +${peso(amt)}`);
+  return l.id;
 }
 function copyReminder(id){
   const c = cust(id);
@@ -522,6 +586,7 @@ function copyReminder(id){
 function delCust(id){
   if (balance(id) > 0 && !confirm(`${cust(id).name} still owes ${peso(balance(id))}. Delete anyway?`)) return;
   if (!confirm('Are you sure? Their credit history will be deleted too.')) return;
+  db.ledger.filter(l => l.custId === id).forEach(l => dropPhoto(l.id));
   db.customers = db.customers.filter(c => c.id !== id); db.ledger = db.ledger.filter(l => l.custId !== id);
   save(); closeSheet(); render();
 }
@@ -532,20 +597,23 @@ function viewUlat(){
   const wk = db.sales.filter(s => Date.now() - s.at < 7*864e5);
   const sum = a => a.reduce((s,x) => s + x.qty*x.price, 0);
   const profit = a => a.filter(x => x.cost).reduce((s,x) => s + x.qty*(x.price - x.cost), 0);
-  const cashToday = sum(td.filter(s => !s.custId));
-  const paidToday = db.ledger.filter(l => l.type === 'bayad' && dayKey(l.at) === today()).reduce((s,l) => s + l.amount, 0);
+  const cashToday = sum(td.filter(s => !s.custId && s.pay !== 'online'));
+  const paidToday = db.ledger.filter(l => l.type === 'bayad' && l.pay !== 'online' && dayKey(l.at) === today()).reduce((s,l) => s + l.amount, 0);
+  const onlineToday = onlinePays().filter(p => dayKey(p.at) === today()).reduce((s,p) => s + p.amount, 0);
   const top = Object.values(wk.reduce((m,s) => { (m[s.name] ||= {name: s.name, qty: 0}).qty += s.qty; return m; }, {})).sort((a,b) => b.qty - a.qty).slice(0,5);
   const low = db.items.filter(isLow);
   $('#view').innerHTML = `
     <div class="stats">
       <div class="stat"><span>Sales today</span><b>${peso(sum(td))}</b></div>
       <div class="stat"><span>Cash that should be in the drawer</span><b>${peso(cashToday + paidToday)}</b></div>
+      <div class="stat" onclick="onlineSheet()"><span>Online payments today</span><b>${peso(onlineToday)}</b></div>
       <div class="stat"><span>Sales (7 days)</span><b>${peso(sum(wk))}</b></div>
       <div class="stat"><span>Profit (7 days, items with cost)</span><b>${peso(profit(wk))}</b></div>
     </div>
+    <div class="btns"><button class="btn" onclick="reportSheet()">📄 PDF report</button><button class="btn ghost" onclick="onlineSheet()">📱 Online payments</button></div>
     <h2>Recent sales</h2>
     <div class="meta" style="margin-bottom:6px">Tapped the wrong thing? Tap ↩️ to undo a sale. Stock is added back, and it's removed from credit if it was on credit.</div>
-    ${db.sales.slice(-15).reverse().map(s => `<div class="card row"><div class="grow"><div class="name">${s.qty} × ${esc(s.name)}</div><div class="meta">${fmtTime(s.at)}${s.custId ? ' · credit: ' + esc(cust(s.custId)?.name || 'customer') : ' · cash'}</div></div>
+    ${db.sales.slice(-15).reverse().map(s => `<div class="card row"><div class="grow"><div class="name">${s.qty} × ${esc(s.name)}</div><div class="meta">${fmtTime(s.at)}${s.custId ? ' · credit: ' + esc(cust(s.custId)?.name || 'customer') : s.pay === 'online' ? ' · ' + esc(s.method) : ' · cash'}</div></div>
       <div class="money">${peso(s.qty*s.price)}</div><button class="x" onclick="voidSale('${s.id}')" aria-label="Undo">↩️</button></div>`).join('') || '<div class="meta">No sales yet.</div>'}
     <h2>Best sellers (7 days)</h2>
     ${top.map((t,n) => `<div class="card row"><div class="grow name">${n+1}. ${esc(t.name)}</div><div class="money">${t.qty} sold</div></div>`).join('') || '<div class="meta">No sales yet.</div>'}
@@ -553,14 +621,83 @@ function viewUlat(){
     ${low.map(i => `<div class="card row"><div class="grow name">${esc(i.name)}</div><span class="pill low">${i.stock} left</span></div>`).join('') || '<div class="meta">Nothing running low. 👍</div>'}
     <div class="btns">${low.length ? '<button class="btn" onclick="copyRestock()">📋 Copy list</button>' : ''}<button class="btn gold" onclick="aiPrompt()">🤖 Ask AI</button></div>
     <h2>Backup</h2>
-    <div class="card"><div class="meta">Your data and photos are only on this phone. Save a backup once a week.</div>
+    <div class="card"><div class="meta">Your data and photos are only on this phone. Save a backup once a week. It includes item photos and receipt photos from the last 30 days.</div>
       <div class="btns"><button class="btn ghost" onclick="exportData()">⬇️ Save backup</button><button class="btn ghost" onclick="document.getElementById('imp').click()">⬆️ Restore</button></div>
       <input type="file" id="imp" accept="application/json" style="display:none" onchange="importData(this.files[0])">
     </div>
     <h2>Start over</h2>
     <div class="card"><div class="meta">Deletes all items, sales and credit (e.g. after trying the sample items).</div>
       <div class="btns"><button class="btn ghost" style="color:#b42318" onclick="resetAll()">🗑️ Delete all data</button></div></div>
-    <div class="note">A Tito AI prototype · v0.4</div>`;
+    <div class="note">A Tito AI prototype · v0.5</div>`;
+}
+/* ---------- PDF report (made on the phone; the owner chooses who gets it) ---------- */
+const PERIODS = {today: 'Today', week: 'Last 7 days', month: 'This month', last: 'Last month'};
+function periodRange(p){
+  const n = new Date(), y = n.getFullYear(), m = n.getMonth(), d = n.getDate(), tm = new Date(y, m, d + 1);
+  return p === 'week' ? [new Date(y, m, d - 6), tm] : p === 'month' ? [new Date(y, m, 1), tm] : p === 'last' ? [new Date(y, m - 1, 1), new Date(y, m, 1)] : [new Date(y, m, d), tm];
+}
+function reportData(p){
+  const [from, to] = periodRange(p), inR = x => x.at >= +from && x.at < +to, add = (a, f) => a.reduce((s,x) => s + f(x), 0), amt = s => s.qty*s.price;
+  const sales = db.sales.filter(inR), paid = db.ledger.filter(l => l.type === 'bayad' && inR(l)), online = onlinePays().filter(inR), methods = {}, items = {};
+  online.forEach(o => methods[o.method] = (methods[o.method] || 0) + o.amount);
+  sales.forEach(s => { const i = items[s.name] ||= {name: s.name, qty: 0, amount: 0}; i.qty += s.qty; i.amount += amt(s); });
+  return {from, last: new Date(to - 1), count: sales.length, sales: add(sales, amt),
+    cash: add(sales.filter(s => !s.custId && s.pay !== 'online'), amt) + add(paid.filter(l => l.pay !== 'online'), l => l.amount),
+    online, onlineTotal: add(online, o => o.amount), methods, credit: add(sales.filter(s => s.custId), amt),
+    owed: db.customers.reduce((s,c) => s + balance(c.id), 0), profit: add(sales.filter(s => s.cost), s => s.qty*(s.price - s.cost)),
+    items: Object.values(items).sort((a,b) => b.amount - a.amount), low: db.items.filter(isLow)};
+}
+function makePdf(p, store){
+  const d = reportData(p), W = 595, H = 842, L = 48, R = W - 48, pages = [], cx = document.createElement('canvas').getContext('2d'); let ops, y;
+  const clean = s => String(s).replace(/₱/g, 'PHP ').replace(/[–—]/g, '-').replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/×/g, 'x').replace(/[^\x20-\x7e\xa1-\xff]/g, '').trim();
+  const width = (s, z, b) => { cx.font = `${b ? 'bold ' : ''}${z}px Helvetica, Arial, sans-serif`; return cx.measureText(s).width; };
+  const text = (s, x, z, b, col = '0.11 0.14 0.2', right, max) => {
+    s = clean(s); if (max && width(s, z, b) > max){ while (s && width(s + '...', z, b) > max) s = s.slice(0, -1); s += '...'; }
+    if (right) x -= width(s, z, b);
+    ops.push(`BT /F${b ? 2 : 1} ${z} Tf ${col} rg ${x.toFixed(1)} ${y.toFixed(1)} Td (${s.replace(/[\\()]/g, '\\$&')}) Tj ET`);
+  };
+  const page = () => { ops = []; pages.push(ops); y = H - 56; };
+  const room = h => { if (y - h < 56) page(); };
+  const grey = '0.4 0.43 0.5', money = n => 'PHP ' + Number(n).toLocaleString('en-PH', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+  const line = () => ops.push(`0.88 0.88 0.88 RG 0.6 w ${L} ${(y - 6).toFixed(1)} m ${R} ${(y - 6).toFixed(1)} l S`);
+  const head = s => { room(60); y -= 20; text(s, L, 13, true, '0.05 0.46 0.42'); y -= 20; };
+  const row = (a, b, bold) => { room(20); text(a, L, 10.5, bold, undefined, false, 350); text(b, R, 10.5, bold, undefined, true); line(); y -= 20; };
+  const day = x => x.toLocaleDateString('en-PH', {month: 'short', day: 'numeric', year: 'numeric'});
+  page();
+  text(store || 'My store', L, 20, true, undefined, false, R - L); y -= 20;
+  text(`Sales report: ${PERIODS[p]} (${day(d.from)}${day(d.from) === day(d.last) ? '' : ' to ' + day(d.last)})`, L, 11, false, grey); y -= 10;
+  head('Summary');
+  row(`Total sales (${d.count} ${d.count === 1 ? 'entry' : 'entries'})`, money(d.sales), true);
+  row('Cash received', money(d.cash)); row('Online payments received', money(d.onlineTotal));
+  Object.entries(d.methods).forEach(([m, a]) => row(`   - ${m}`, money(a)));
+  row('Sold on credit', money(d.credit)); row('Estimated profit (items with a cost)', money(d.profit)); row('Total credit owed by customers now', money(d.owed));
+  head('Items sold'); d.items.length ? d.items.forEach(i => row(`${i.name}  x ${i.qty}`, money(i.amount))) : row('No sales in this period', '');
+  if (d.online.length){ head('Online payments'); d.online.forEach(o => row(`${fmtTime(o.at)}  ${o.method}${o.ref ? '  Ref ' + o.ref : ''}`, money(o.amount))); }
+  if (d.low.length){ head('To buy (running low now)'); d.low.forEach(i => row(i.name, `${i.stock} left`)); }
+  room(40); y -= 14; text('Received amounts include customers paying old credit. Payments are entered by the store and not verified.', L, 8.5, false, grey);
+  pages.forEach((o, n) => { ops = o; y = 30; text(`Made with Tindahan ni Tito on ${day(new Date())}`, L, 8.5, false, grey); text(`Page ${n + 1} of ${pages.length}`, R, 8.5, false, grey, true); });
+  const objs = ['<< /Type /Catalog /Pages 2 0 R >>', `<< /Type /Pages /Count ${pages.length} /Kids [${pages.map((_, i) => `${5 + i*2} 0 R`).join(' ')}] >>`,
+    ...['Helvetica', 'Helvetica-Bold'].map(f => `<< /Type /Font /Subtype /Type1 /BaseFont /${f} /Encoding /WinAnsiEncoding >>`)];
+  pages.forEach((o, i) => { const s = o.join('\n'); objs.push(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${W} ${H}] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ${6 + i*2} 0 R >>`, `<< /Length ${s.length} >>\nstream\n${s}\nendstream`); });
+  let out = '%PDF-1.4\n'; const at = objs.map((o, i) => { const n = out.length; out += `${i + 1} 0 obj\n${o}\nendobj\n`; return n; }), x = out.length;
+  out += `xref\n0 ${objs.length + 1}\n0000000000 65535 f \n${at.map(n => String(n).padStart(10, '0') + ' 00000 n \n').join('')}trailer\n<< /Size ${objs.length + 1} /Root 1 0 R >>\nstartxref\n${x}\n%%EOF`;
+  return new File([Uint8Array.from(out, c => c.charCodeAt(0))], `sales-report-${p}-${today()}.pdf`, {type: 'application/pdf'});
+}
+function reportSheet(){
+  openSheet(`<h3>PDF report</h3><div class="meta">Sales, cash, online payments, credit total, items sold and what to buy. Customer names and receipt photos aren't included.</div>
+    <label>Period</label><select id="rPeriod">${Object.entries(PERIODS).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select>
+    <label>Store name (optional)</label><input id="rStore" maxlength="60" value="${esc(db.store || '')}" placeholder="e.g. Nena's Store">
+    <div class="btns"><button class="btn" onclick="sendReport(true)">📤 Send PDF</button><button class="btn ghost" onclick="sendReport(false)">⬇️ Save PDF</button></div>
+    <div class="btns"><button class="btn ghost" onclick="closeSheet()">Close</button></div>`);
+}
+async function sendReport(share){
+  db.store = $('#rStore').value.trim(); save();
+  let f; try { f = makePdf($('#rPeriod').value, db.store); } catch(e){ return toast('Couldn\'t make the report'); }
+  if (share && navigator.canShare?.({files: [f]})){
+    try { await navigator.share({files: [f], title: 'Sales report'}); return; } catch(e){ if (e.name === 'AbortError') return; }
+  }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000); toast(share ? 'Saved. Attach it to your message.' : 'PDF saved');
 }
 function copyRestock(){
   const low = db.items.filter(isLow);
@@ -578,8 +715,8 @@ function copy(text){
   (navigator.clipboard?.writeText(text) || Promise.reject()).then(() => toast('Copied ✅')).catch(() => { prompt('Copy:', text); });
 }
 async function exportData(){
-  await photoReady; const pics = {};
-  for (const [id, p] of photos) if (item(id)) pics[id] = await toDataUrl(p.blob);
+  await photoReady; const pics = {}, recent = new Set(onlinePays().filter(p => Date.now() - p.at < 30*864e5).map(p => p.id));
+  for (const [id, p] of photos) if (item(id) || recent.has(id)) pics[id] = await toDataUrl(p.blob);
   const blob = new Blob([JSON.stringify({...db, photos: pics}, null, 1)], {type: 'application/json'});
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `tindahan-backup-${today()}.json`; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
@@ -593,7 +730,7 @@ async function importData(f){
   } catch(e){ return toast('Can\'t read that file'); }
   if (!confirm('This will replace the data on this phone. Continue?')) return;
   delete d.photos; db = Object.assign(blank(), d); save(); render(); toast('Restored ✅');
-  try { await replacePhotos(pics || [...photos].filter(([id]) => item(id)).map(([id, p]) => [id, p.blob])); render(); } catch(e){ toast('Restored, but without photos'); }
+  try { await replacePhotos(pics || [...photos].filter(([id]) => item(id) || onlinePays().some(p => p.id === id)).map(([id, p]) => [id, p.blob])); render(); } catch(e){ toast('Restored, but without photos'); }
 }
 
 /* ---------- sample data for first try ---------- */
