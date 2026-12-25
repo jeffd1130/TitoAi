@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "handle": "@tito.aiph",
   "base": "https://jeffd1130.github.io/TitoAi/",
   "weeks": [
@@ -1414,7 +1414,7 @@
           "day": "TUE",
           "title": "Christmas letter kay Nanay sa 1 prompt (slides)",
           "tag": "🖼 Slides · 7 AM",
-          "note": "Approved Dec 15. FB + IG scheduled by Claude Code for 7:00 AM (silent). TikTok: Jeff posts from the app with a sound (web uploader takes video only). Add music to IG in the app after it goes live. Dec 22: FB + IG live 7 AM (instagram.com/p/DhOm6pHpNC2). TikTok scheduled Dec 24, 12 PM.",
+          "note": "Approved Dec 15. FB + IG scheduled by Claude Code for 7:00 AM (silent). TikTok: Jeff posts from the app with a sound (web uploader takes video only). Add music to IG in the app after it goes live. Dec 22: FB + IG live 7 AM (instagram.com/p/DhOm6pHpNC2). TikTok live Dec 24, 12 PM.",
           "date": "Dec 22",
           "status": "posted",
           "url": "https://www.facebook.com/61590386102399/posts/122158717839346203",
@@ -1434,20 +1434,30 @@
           "day": "THU",
           "title": "Toka-toka sa Noche Buena, 1 prompt (slides + Christmas greeting)",
           "tag": "🖼 Slides · 7 AM",
-          "note": "Built Dec 17 at Jeff's request: family task list by age from real free Gemini, last slide = Tito's Christmas greeting (\"Regalo ni Tito: itong prompt\"). Different from the Mon Dec 21 budget plan. Files: content/2026-W52/04-thu-toka-slides/. Approved Dec 17. Scheduled 7:00 AM: FB+IG via Business Suite (customized captions, no bit.ly on FB), TikTok via TikTok Studio with sound \"Christmas - Axby\".",
+          "note": "Built Dec 17 at Jeff's request: family task list by age from real free Gemini, last slide = Tito's Christmas greeting (\"Regalo ni Tito: itong prompt\"). Different from the Mon Dec 21 budget plan. Files: content/2026-W52/04-thu-toka-slides/. Approved Dec 17. Scheduled 7:00 AM: FB+IG via Business Suite (customized captions, no bit.ly on FB), TikTok via TikTok Studio with sound \"Christmas - Axby\". Live Dec 24, 7 AM on TikTok, FB, IG.",
           "date": "Dec 24",
-          "status": "scheduled",
-          "url": null,
+          "status": "posted",
+          "url": "https://www.tiktok.com/@tito.aiph/photo/7720302665271430420",
+          "boost": null
+        },
+        {
+          "day": "FRI",
+          "title": "Merry Christmas mula sa pamilya ni Tito (greeting)",
+          "tag": "🎬 Video 10 s · Christmas greeting · 12 AM",
+          "note": "Animated family greeting and thank-you to followers. TikTok with sound and AI label; FB and IG silent. Live Dec 25, 12 AM on all 3.",
+          "date": "Dec 25",
+          "status": "posted",
+          "url": "https://www.tiktok.com/@tito.aiph/video/7722890034055105800",
           "boost": null
         },
         {
           "day": "FRI",
           "title": "Plano sa tirang handa: pabalot, ubusin, i-ref (slides + Christmas greeting)",
           "tag": "🖼 Slides · 10 AM",
-          "note": "Built Dec 17 at Jeff's request (keep Dec 26 recipes): pabalot + ref plan from real free Gemini, last slide = Tito's Merry Christmas greeting. Files: content/2026-W52/05-fri-pabalot-slides/. Reels still on hold. Approved Dec 17. Scheduled 10:00 AM: FB+IG via Business Suite (customized captions, no bit.ly on FB), TikTok via TikTok Studio with sound \"We Wish You a Merry Christmas (cover) - neozilla\".",
+          "note": "Built Dec 17 at Jeff's request (keep Dec 26 recipes): pabalot + ref plan from real free Gemini, last slide = Tito's Merry Christmas greeting. Files: content/2026-W52/05-fri-pabalot-slides/. Reels still on hold. Approved Dec 17. Scheduled 10:00 AM: FB+IG via Business Suite (customized captions, no bit.ly on FB), TikTok via TikTok Studio with sound \"We Wish You a Merry Christmas (cover) - neozilla\". Live Dec 25, 10 AM on TikTok, FB, IG.",
           "date": "Dec 25",
-          "status": "scheduled",
-          "url": null,
+          "status": "posted",
+          "url": "https://www.tiktok.com/@tito.aiph/photo/7720303091912133909",
           "boost": null
         },
         {
