@@ -1,0 +1,63 @@
+{
+  "title": "W01 Mon · Tell me about yourself: sagot sa interview, 1 prompt (slides)",
+  "series": "W01 · Monday Jan 4, 7:00 AM PHT · Trabaho 2027",
+  "captions": "content/2027-W01/01-mon-interview-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "TRABAHO 2027 · #1",
+      "headline": "Tell me about yourself",
+      "highlight": "Sagot sa interview, 1 prompt",
+      "body": "\"I have three years of experience in BPO customer service...\"\n\nPero may isang linya sa prompt na madalas makalimutan. Slide 2.",
+      "label": "Totoong Gemini output (libre) · sample na applicant",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY · PALITAN NG SA IYO",
+      "headline": "Ang prompt",
+      "prompt": "May interview ako bukas bilang [posisyon].\nExperience ko: [ilista ang totoo].\n\nGumawa ng sagot sa \"Tell me about yourself\" sa simpleng English: mga 45 segundo kapag binasa, natural pakinggan.\n\nHuwag magdagdag ng karanasan na hindi ko binanggit.",
+      "label": "Huling linya ang pinakaimportante",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS",
+      "headline": "3 bahagi ng sagot",
+      "list": [
+        "Nasaan ka: \"three years of experience in BPO customer service\"",
+        "Patunay: \"training five new agents\"",
+        "Saan papunta: \"into a virtual assistant role\""
+      ],
+      "label": "Totoong Gemini output (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ITO ANG HINDI PINAGHAHANDAAN",
+      "headline": "Ang susunod na tanong",
+      "body": "I-type: \"Ikaw naman ang interviewer. Ibigay ang 3 follow-up question na malamang itanong mo.\"\n\nTanong ni Gemini:\n\"What was the hardest\npart about teaching them?\"",
+      "chibi": "teach"
+    },
+    {
+      "bg": "cream",
+      "kicker": "BAGO ANG INTERVIEW",
+      "headline": "I-check muna",
+      "list": [
+        "Totoo ba lahat ng nakasulat?",
+        "Kaya mo bang magkwento tungkol sa bawat linya?",
+        "Basahin nang malakas, 3 beses.",
+        "Huwag kabisaduhin. Tandaan ang 3 bahagi."
+      ],
+      "chibi": "none"
+    },
+    {
+      "bg": "navy",
+      "headline": "May interview ka?",
+      "highlight": "I-save mo ito",
+      "body": "Sa Biyernes, may mawawalan ng trabaho sa compound ni Tito.\n\nI‑follow para malaman kung sino.",
+      "chibi": "wave",
+      "cta": "I-follow si Tito AI"
+    }
+  ]
+}

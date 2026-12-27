@@ -1,0 +1,64 @@
+{
+  "title": "W01 Wed · Matumal ang benta? 7-araw na plano, 1 prompt (slides)",
+  "series": "W01 · Wednesday Jan 6, 7:00 AM PHT · Benta 2027",
+  "captions": "content/2027-W01/02-wed-matumal-slides/drafts/captions.md",
+  "slides": [
+    {
+      "bg": "navy",
+      "kicker": "BENTA 2027 · #1",
+      "headline": "Matumal ang benta?",
+      "highlight": "7-araw na plano, 1 prompt",
+      "body": "40 pack na natira. Isang gawain lang bawat araw.\n\nPero ilagay muna ang isang numero, kung hindi, lugi ka. Slide 2.",
+      "label": "Totoong Gemini output (libre) · sample na tindahan",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "I-COPY · PALITAN NG SA IYO",
+      "headline": "Ang prompt",
+      "prompt": "Online seller ako ng [produkto]. Matumal ang benta. May [ilan] akong natira.\nPresyo: [₱]. Puhunan: [₱].\n\nGumawa ng 7-araw na plano para maubos ang stock: isang gawain lang bawat araw.\nWalang presyong mas mababa sa [₱ na pinakamababa mo].\nTaglish, maikli, naka-lista.",
+      "label": "Ang numero: ang pinakamababang presyo mo",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS · DAY 1-4",
+      "headline": "Unahin ang dating buyer",
+      "list": [
+        "Story, tapos message sa dating buyers",
+        "Mix & Match: 1 Sweet + 1 Spicy, ₱150",
+        "24-hour deal: 3 pack, ₱210",
+        "DM sa mga nag-react pero hindi bumili"
+      ],
+      "label": "Pinaikling Gemini output (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "cream",
+      "kicker": "ANG LUMABAS · DAY 5-7",
+      "headline": "Tapos ipakita ang produkto",
+      "list": [
+        "Day 5: video ng crunch test, Sweet vs. Spicy",
+        "Day 6: barkada box, 5 pack, ₱350",
+        "Day 7: \"Last few packs\" story"
+      ],
+      "label": "Pinaikling Gemini output (libre)",
+      "chibi": "none"
+    },
+    {
+      "bg": "marigold",
+      "kicker": "ANG HINDI SINASABI NI AI",
+      "headline": "Kuwentahin ang tubo",
+      "body": "Sample: ₱70 na presyo, ₱50 na puhunan = ₱20 na lang kada pack.\n\nWala pa rito ang packaging at delivery. Ikaw ang magpapasya kung hanggang saan ang baba.",
+      "chibi": "teach"
+    },
+    {
+      "bg": "navy",
+      "headline": "I-save para sa matumal na araw",
+      "highlight": "May Benta 2027 #2 pa",
+      "body": "Bagong tip para sa seller bawat linggo ngayong January.",
+      "chibi": "wave",
+      "cta": "I-follow si Tito AI"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Tito AI Kwento: "Sa Compound ni Tito" (series guide, DRAFT Dec 11, 2026)
 
+> **Dec 28, 2026:** from January the Kwento is one continuing story. See `season-1-mia.md` (draft, waiting for Jeff's approval); once approved it replaces the "each episode stands alone" rule and the episode format here. Characters, faces and the kids' rules below still apply.
+
 Status: draft guide. All character images approved by Jeff, Dec 11, 2026. Expansion starts in January **only if** EP2 (Dec 15) and EP3 (Dec 23) beat our regular reels on average watch time and saves.
 
 ## The idea in one line

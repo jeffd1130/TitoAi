@@ -84,7 +84,7 @@ const SlideView = ({slide, index, total}: {slide: Slide; index: number; total: n
         {slide.highlight ? <div style={{color: slide.bg === 'marigold' ? teal : slide.bg === 'navy' ? marigold : coral, marginTop: 6}}>{slide.highlight}</div> : null}
       </div> : null}
       <div style={{width: 120, height: 10, borderRadius: 10, backgroundColor: t.accent}} />
-      {slide.body ? <div style={{font: `600 40px/1.32 ${font}`}}>{slide.body}</div> : null}
+      {slide.body ? <div style={{font: `600 40px/1.32 ${font}`, whiteSpace: 'pre-line'}}>{slide.body}</div> : null}
       {slide.list ? <div style={{display: 'flex', flexDirection: 'column', gap: 22}}>
         {slide.list.slice(0, 4).map((item, i) => <div key={i} style={{display: 'flex', gap: 20, alignItems: 'flex-start'}}>
           <div style={{flex: 'none', width: 62, height: 62, borderRadius: '50%', backgroundColor: navy, color: cream, display: 'flex', alignItems: 'center', justifyContent: 'center', font: `900 32px ${font}`}}>{i + 1}</div>
