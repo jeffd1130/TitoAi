@@ -190,6 +190,11 @@ data = {
             {"label": "Facebook follows", "window": "28 days", "value": fb.get("follows")},
         ],
     },
+    # Phone board (Dec 28): the Studio board's Numbers and calendar. Business figures and internal notes stay in the Studio.
+    "numbers": {"date": ins.get("date"), "metrics": {k: m[k] for k in ("followers", "tiktok_account_28d", "tiktok_account_7d", "meta_facebook_28d", "meta_instagram_28d",
+        "new_followers", "tiktok_posts", "meta_posts_ig_fb_crossposted", "insights") if k in m}} if m else None,
+    "calendar": [{"date": e["date"], "title": e.get("title"), "tag": e.get("tag"), "status": e.get("status"), "postId": e.get("postId"),
+                  "posted": {k: (v or {}).get("link", "") for k, v in (e.get("posted") or {}).items()}} for e in sched if e.get("date")],
     "reports": [{"date": r["date"], "title": r["title"], "url": "reports/" + os.path.basename(r["file"])[:-3] + ".html"} for r in (ins.get("reports") or [])],
     "links": {"bot": "https://t.me/titoai_ph_bot", "hub": PAGES, "liveStudio": PAGES + "hub/", "liveMobile": PAGES + "hub/m.html",
               "studio": PAGES + "hub/" if PAGES_MODE else "https://claude.ai/artifact/3KfBLeRZ6PbRc4Tmd8Y5NF",

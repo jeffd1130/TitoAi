@@ -1,0 +1,530 @@
+{
+  "date": "2026-12-28",
+  "pulled": "2026-12-28",
+  "pulled_by": "Claude Code, Mon Dec 28 ~7:10-7:45 AM PHT (Business Suite insights and posts table; FB/IG/TikTok profiles; TikTok Studio; pack form; page text)",
+  "source": "Meta Business Suite + TikTok Studio + public profiles (Tito AI Chrome profile)",
+  "followers": {
+    "as_of": "2026-12-28",
+    "baseline_date": "2026-12-23",
+    "tiktok": {
+      "total": 1009,
+      "baseline": 1009,
+      "change": 0
+    },
+    "instagram": {
+      "total": 99,
+      "baseline": 98,
+      "change": 1
+    },
+    "facebook": {
+      "total": 180,
+      "baseline": 175,
+      "change": 5
+    },
+    "all": {
+      "total": 1288,
+      "baseline": 1282,
+      "change": 6
+    }
+  },
+  "tiktok_account_7d": {
+    "window": "Last 7 days (TikTok Studio)",
+    "video_views": 1700,
+    "video_views_display": "1.7K",
+    "video_views_change": "-31.7%",
+    "likes": 8,
+    "likes_change": "-57.9%",
+    "profile_views": 6,
+    "profile_views_change": "+100%",
+    "comments": 0,
+    "shares": 0,
+    "traffic": "For You 70.3%, Search 28.4%"
+  },
+  "meta_facebook_28d": {
+    "window": "Nov 29 - Dec 26",
+    "views": "7.2K",
+    "views_change": "+202.3%",
+    "viewers": 4060,
+    "viewers_change": "+104.4%",
+    "interactions": 455,
+    "interactions_change": "+1.2K%",
+    "visits": 686,
+    "visits_change": "+2.0K%",
+    "follows": 151,
+    "follows_change": "+3.7K%",
+    "unfollows": 2,
+    "net_follows": 149,
+    "views_3s": "1.4K",
+    "watch_time": "9h 10m",
+    "from_non_followers": "90.9%"
+  },
+  "meta_instagram_28d": {
+    "window": "Nov 29 - Dec 26",
+    "views": "1.9K",
+    "reach": 441,
+    "interactions": 87,
+    "visits": 20,
+    "note": "Change % not recorded (direction not readable from page text)"
+  },
+  "new_followers": {
+    "window": "Nov 29 - Dec 26",
+    "facebook": {
+      "follows": 151,
+      "change": "+3.7K%",
+      "window": "Nov 29–Dec 26"
+    }
+  },
+  "boost_ep1_fb": {
+    "status": "completed Dec 23 (6 days from Dec 16)",
+    "spent_php": 381.9,
+    "fb_follows": 67,
+    "cost_per_follow_php": 5.7,
+    "page_visits": 172,
+    "cost_per_page_visit_php": 2.22,
+    "views": 2168,
+    "viewers": 1526,
+    "link_clicks": 81,
+    "post_engagements": 1158
+  },
+  "tiktok_posts": [
+    {
+      "post": "Rate slides (EP4 companion)",
+      "date": "2026-12-28",
+      "views": 4,
+      "note": "minutes old at pull"
+    },
+    {
+      "post": "Kwento EP4 (rate mo)",
+      "date": "2026-12-27",
+      "views": 130,
+      "note": "not on IG yet"
+    },
+    {
+      "post": "3 ulam slides",
+      "date": "2026-12-26",
+      "views": 137
+    },
+    {
+      "post": "Tirang handa slides",
+      "date": "2026-12-25",
+      "views": 126
+    },
+    {
+      "post": "Christmas greeting",
+      "date": "2026-12-25",
+      "views": 86
+    },
+    {
+      "post": "Toka-toka slides",
+      "date": "2026-12-24",
+      "views": 86
+    },
+    {
+      "post": "Holiday notice slides",
+      "date": "2026-12-23",
+      "views": 90
+    },
+    {
+      "post": "Christmas letter slides",
+      "date": "2026-12-22",
+      "views": 194,
+      "note": "TikTok Dec 24"
+    },
+    {
+      "post": "Noche Buena slides",
+      "date": "2026-12-21",
+      "views": 213,
+      "note": "TikTok Dec 23"
+    },
+    {
+      "post": "Noche Buena reel (EP3)",
+      "date": "2026-12-20",
+      "views": 121
+    },
+    {
+      "post": "Seller slides (Sagot sa customer)",
+      "date": "2026-12-19",
+      "views": 191
+    },
+    {
+      "post": "Seller reel (Sagot sa customer)",
+      "date": "2026-12-18",
+      "views": 114
+    },
+    {
+      "post": "DLL slides",
+      "date": "2026-12-17",
+      "views": 198
+    },
+    {
+      "post": "DLL reel",
+      "date": "2026-12-16",
+      "views": 183
+    },
+    {
+      "post": "JRU slides",
+      "date": "2026-12-16",
+      "views": 155
+    },
+    {
+      "post": "Kwento EP2 (HM po)",
+      "date": "2026-12-15",
+      "views": 333
+    },
+    {
+      "post": "Scam slides (Hinay muna)",
+      "date": "2026-12-15",
+      "views": 240
+    },
+    {
+      "post": "Party Games slides",
+      "date": "2026-12-12",
+      "views": 594,
+      "note": "was 376 on Dec 23; found through search"
+    }
+  ],
+  "meta_posts_ig_fb_crossposted": [
+    {
+      "post": "Rate slides (EP4 companion)",
+      "date": "2026-12-28",
+      "platform": "facebook",
+      "views": 0,
+      "viewers": 0,
+      "interactions": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "post": "Kwento EP4 (rate mo)",
+      "date": "2026-12-27",
+      "platform": "facebook",
+      "views": 18,
+      "viewers": 17,
+      "interactions": 1,
+      "comments": 0,
+      "shares": 1,
+      "avg_play_s": 5
+    },
+    {
+      "post": "3 ulam slides",
+      "date": "2026-12-26",
+      "platform": "facebook",
+      "views": 16,
+      "viewers": 5,
+      "interactions": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "post": "3 ulam slides",
+      "date": "2026-12-26",
+      "platform": "instagram",
+      "reach": 7,
+      "views": 17,
+      "interactions": 1,
+      "comments": 0
+    },
+    {
+      "post": "Tirang handa slides",
+      "date": "2026-12-25",
+      "platform": "facebook",
+      "views": 27,
+      "viewers": 7,
+      "interactions": 2,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "post": "Tirang handa slides",
+      "date": "2026-12-25",
+      "platform": "instagram",
+      "reach": 6,
+      "views": 21,
+      "interactions": 1,
+      "comments": 1
+    },
+    {
+      "post": "Christmas greeting",
+      "date": "2026-12-25",
+      "platform": "facebook",
+      "views": 12,
+      "viewers": 9,
+      "interactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "avg_play_s": 3
+    },
+    {
+      "post": "Christmas greeting",
+      "date": "2026-12-25",
+      "platform": "instagram",
+      "reach": 12,
+      "views": 16,
+      "interactions": 1,
+      "comments": 0,
+      "avg_play_s": 6
+    },
+    {
+      "post": "Toka-toka slides",
+      "date": "2026-12-24",
+      "platform": "facebook",
+      "views": 15,
+      "viewers": 5,
+      "interactions": 2,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "post": "Toka-toka slides",
+      "date": "2026-12-24",
+      "platform": "instagram",
+      "reach": 7,
+      "views": 17,
+      "interactions": 1,
+      "comments": 1
+    },
+    {
+      "post": "Holiday notice slides",
+      "date": "2026-12-23",
+      "platform": "facebook",
+      "views": 33,
+      "viewers": 15,
+      "interactions": 3,
+      "comments": 1,
+      "shares": 2
+    },
+    {
+      "post": "Holiday notice slides",
+      "date": "2026-12-23",
+      "platform": "instagram",
+      "reach": 6,
+      "views": 18,
+      "interactions": 1,
+      "comments": 1
+    },
+    {
+      "post": "Christmas letter slides",
+      "date": "2026-12-22",
+      "platform": "facebook",
+      "views": 42,
+      "viewers": 17,
+      "interactions": 4,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "post": "Christmas letter slides",
+      "date": "2026-12-22",
+      "platform": "instagram",
+      "reach": 15,
+      "views": 31,
+      "interactions": 4,
+      "comments": 1
+    },
+    {
+      "post": "Noche Buena slides",
+      "date": "2026-12-21",
+      "platform": "facebook",
+      "views": 153,
+      "viewers": 57,
+      "interactions": 8,
+      "comments": 1,
+      "shares": 5
+    },
+    {
+      "post": "Noche Buena slides",
+      "date": "2026-12-21",
+      "platform": "instagram",
+      "reach": 10,
+      "views": 29,
+      "interactions": 2,
+      "comments": 1
+    },
+    {
+      "post": "Noche Buena reel (EP3)",
+      "date": "2026-12-20",
+      "platform": "facebook",
+      "views": 269,
+      "viewers": 232,
+      "interactions": 15,
+      "comments": 3,
+      "shares": 5,
+      "avg_play_s": 4
+    },
+    {
+      "post": "Noche Buena reel (EP3)",
+      "date": "2026-12-20",
+      "platform": "instagram",
+      "reach": 125,
+      "views": 139,
+      "interactions": 6,
+      "comments": 1,
+      "avg_play_s": 8
+    },
+    {
+      "post": "Seller slides (Sagot sa customer)",
+      "date": "2026-12-19",
+      "platform": "facebook",
+      "views": 83,
+      "viewers": 40,
+      "interactions": 4,
+      "comments": 1,
+      "shares": 2
+    },
+    {
+      "post": "Seller slides (Sagot sa customer)",
+      "date": "2026-12-19",
+      "platform": "instagram",
+      "reach": 14,
+      "views": 38,
+      "interactions": 3,
+      "comments": 1
+    },
+    {
+      "post": "Seller reel (Sagot sa customer)",
+      "date": "2026-12-18",
+      "platform": "facebook",
+      "views": 55,
+      "viewers": 44,
+      "interactions": 4,
+      "comments": 1,
+      "shares": 2,
+      "avg_play_s": 78
+    },
+    {
+      "post": "Seller reel (Sagot sa customer)",
+      "date": "2026-12-18",
+      "platform": "instagram",
+      "reach": 5,
+      "views": 10,
+      "interactions": 1,
+      "comments": 1,
+      "avg_play_s": 11
+    },
+    {
+      "post": "DLL slides",
+      "date": "2026-12-17",
+      "platform": "facebook",
+      "views": 102,
+      "viewers": 34,
+      "interactions": 4,
+      "comments": 1,
+      "shares": 2
+    },
+    {
+      "post": "DLL slides",
+      "date": "2026-12-17",
+      "platform": "instagram",
+      "reach": 10,
+      "views": 22,
+      "interactions": 1,
+      "comments": 1
+    },
+    {
+      "post": "DLL reel",
+      "date": "2026-12-16",
+      "platform": "facebook",
+      "views": 223,
+      "viewers": 193,
+      "interactions": 3,
+      "comments": 1,
+      "shares": 2,
+      "avg_play_s": 3
+    },
+    {
+      "post": "DLL reel",
+      "date": "2026-12-16",
+      "platform": "instagram",
+      "reach": 9,
+      "views": 12,
+      "interactions": 1,
+      "comments": 1,
+      "avg_play_s": 7
+    },
+    {
+      "post": "JRU slides",
+      "date": "2026-12-16",
+      "platform": "facebook",
+      "views": 75,
+      "viewers": 28,
+      "interactions": 6,
+      "comments": 1,
+      "shares": 5
+    },
+    {
+      "post": "JRU slides",
+      "date": "2026-12-16",
+      "platform": "instagram",
+      "reach": 16,
+      "views": 48,
+      "interactions": 4,
+      "comments": 1
+    },
+    {
+      "post": "Kwento EP2 (HM po)",
+      "date": "2026-12-15",
+      "platform": "facebook",
+      "views": 223,
+      "viewers": 204,
+      "interactions": 5,
+      "comments": 1,
+      "shares": 4,
+      "avg_play_s": 4
+    },
+    {
+      "post": "Kwento EP2 (HM po)",
+      "date": "2026-12-15",
+      "platform": "instagram",
+      "reach": 110,
+      "views": 122,
+      "interactions": 3,
+      "comments": 1,
+      "avg_play_s": 7
+    },
+    {
+      "post": "Scam slides (Hinay muna)",
+      "date": "2026-12-15",
+      "platform": "facebook",
+      "views": 36,
+      "viewers": 12,
+      "interactions": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "post": "Scam slides (Hinay muna)",
+      "date": "2026-12-15",
+      "platform": "instagram",
+      "reach": 10,
+      "views": 29,
+      "interactions": 1,
+      "comments": 0
+    }
+  ],
+  "business": {
+    "pack_form_responses": 1,
+    "note": "Pack form shows 1 response on Dec 28 (0 on Dec 15). Not checked whether it is a real person or a test."
+  },
+  "insights": {
+    "headline": "Growth paused over Christmas: +6 followers in 5 days (1,288 total). Facebook slowed as soon as the boost ended Dec 23.",
+    "working": [
+      "Search now brings 28% of TikTok views (10% on Dec 23), mostly Christmas party game searches.",
+      "Party Games slides grew from 376 to 594 TikTok views in 5 days, the best December post.",
+      "Every scheduled post went out on time Dec 24-28.",
+      "TikTok profile views doubled, but only to 6 in 7 days."
+    ],
+    "problems": [
+      "Facebook views fell from about 550 a day (Dec 20) to about 50 (Dec 23-26) with no boost running.",
+      "No comments from viewers on TikTok in 7 days.",
+      "IG slides reach only 6-15 people each.",
+      "Kwento EP4 is not on Instagram, and got 130 TikTok views against 333 for EP2.",
+      "Pack form: 1 response in total."
+    ],
+    "next": [
+      "Post Kwento EP4 on Instagram.",
+      "Post seed comments on the Dec 26, 27 and 28 posts.",
+      "Write January titles as search phrases (job hunt, rates, seller prompts).",
+      "Post less in January: 4 stronger posts a week."
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "handle": "@tito.aiph",
   "base": "https://jeffd1130.github.io/TitoAi/",
   "weeks": [
@@ -1464,20 +1464,20 @@
           "day": "SAT",
           "title": "3 ulam mula sa tirang handa (slides)",
           "tag": "🖼 Slides · 7 AM",
-          "note": "Approved Dec 15. FB + IG scheduled by Claude Code for 7:00 AM (silent). TikTok: Jeff posts from the app with a sound (web uploader takes video only). Add music to IG in the app after it goes live.",
+          "note": "Approved Dec 15. FB + IG scheduled by Claude Code for 7:00 AM (silent). TikTok: Jeff posts from the app with a sound (web uploader takes video only). Add music to IG in the app after it goes live. Live Dec 26, 7 AM on TikTok, FB, IG.",
           "date": "Dec 26",
-          "status": "scheduled",
-          "url": null,
+          "status": "posted",
+          "url": "https://www.tiktok.com/@tito.aiph/photo/7722268779106946310",
           "boost": null
         },
         {
           "day": "SUN",
           "title": "Tito AI Kwento EP4: Magkano ang rate mo? (reel)",
           "tag": "🎬 Reel · Kwento · VA · 12 PM",
-          "note": "Approved v1 Dec 15 (docs/media/kwento-ep4/kwento-ep4-draft-v1.mp4, captions content/series/tito-ai-kwento/ep04-captions.md). Moved up from Jan 6 by Jeff Dec 17, replacing 'Top 5 saved prompts' (no save data to back it). Scheduled by Claude Code Dec 17: TikTok (AI label on) + FB reel, 12:00 PM. IG: Jeff posts from the app with a trending sound.",
+          "note": "Approved v1 Dec 15 (docs/media/kwento-ep4/kwento-ep4-draft-v1.mp4, captions content/series/tito-ai-kwento/ep04-captions.md). Moved up from Jan 6 by Jeff Dec 17, replacing 'Top 5 saved prompts' (no save data to back it). Scheduled by Claude Code Dec 17: TikTok (AI label on) + FB reel, 12:00 PM. IG: Jeff posts from the app with a trending sound. Live Dec 27, 12 PM on TikTok and FB. Not on IG yet.",
           "date": "Dec 27",
-          "status": "scheduled",
-          "url": null,
+          "status": "posted",
+          "url": "https://www.tiktok.com/@tito.aiph/video/7720051973449469205",
           "boost": null
         }
       ]
@@ -1492,10 +1492,10 @@
           "day": "MON",
           "title": "Magkano rate mo? Sagot sa client, 1 prompt (slides)",
           "tag": "Carousel 6 slides · VA · EP4 companion · 7 AM",
-          "note": "content/2026-W53/01-mon-rate-slides/. Built by Claude Code Dec 17 (real free Gemini output). Approved Dec 17. Scheduled 7:00 AM: FB+IG via Business Suite, TikTok via TikTok Studio with sound \"PRODUCTIVE DAY\".",
+          "note": "content/2026-W53/01-mon-rate-slides/. Built by Claude Code Dec 17 (real free Gemini output). Approved Dec 17. Scheduled 7:00 AM: FB+IG via Business Suite, TikTok via TikTok Studio with sound \"PRODUCTIVE DAY\". Live Dec 28, 7 AM on TikTok, FB, IG.",
           "date": "Dec 28",
-          "status": "scheduled",
-          "url": null,
+          "status": "posted",
+          "url": "https://www.tiktok.com/@tito.aiph/photo/7720094347844259092",
           "boost": null
         },
         {

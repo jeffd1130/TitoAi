@@ -1,237 +1,211 @@
-<title>Tito AI Mobile Hub</title>
+<title>Tito AI Studio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
 <style>
-/* Phone hub (Dec 11, 2026): one column. Message Claude, then a calendar that holds posting plans, approvals and updates.
-   The laptop board's Updates panel, Flow clip inbox, approvals panel and workflow diagram are left out on purpose. */
-:root {
-  --bg: #FBF8F1; --surface: #FFFFFF; --ink: #0A0F1E; --muted: #5B6275; --line: #E6E1D6;
-  --gold: #B97706; --gold-soft: #FDF0D3; --teal: #0D9488; --teal-soft: #DDF3F0; --coral: #C2462B; --coral-soft: #FBE4DD;
-  --plum: #6D4AA8; --plum-soft: #EEE7F8; --hero: #0A0F1E; --hero-ink: #F7F3EA; --marigold: #F59E0B;
-  --display: "Bebas Neue", "Oswald", Impact, sans-serif; --body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-}
-@media (prefers-color-scheme: dark) { :root {
-  --bg: #0A0F1E; --surface: #121A2E; --ink: #F2EEE4; --muted: #9AA3B8; --line: #22304D;
-  --gold: #FBBF24; --gold-soft: #3A2C0B; --teal: #2DD4BF; --teal-soft: #0E2F2D; --coral: #F08A70; --coral-soft: #3A1D16;
-  --plum: #B79BEA; --plum-soft: #2A2142; --hero: #05080F; color-scheme: dark } }
-body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.5; }
-.col { max-width: 520px; margin: 0 auto; padding-left: max(14px, env(safe-area-inset-left, 0px)); padding-right: max(14px, env(safe-area-inset-right, 0px)); padding-block: 14px 40px; display: grid; gap: 20px; }
-.top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-.brand { font-family: var(--display); font-size: 30px; letter-spacing: .04em; line-height: 1; }
-.brand span { color: var(--marigold); }
-.stamp { font-size: 12px; color: var(--muted); text-align: right; }
-h2 { font-family: var(--display); font-weight: 400; font-size: 26px; letter-spacing: .03em; margin: 0; }
-.note { font-size: 13px; color: var(--muted); margin: 0; }
-.ask { background: var(--hero); color: var(--hero-ink); border-radius: 18px; padding: 16px; display: grid; gap: 10px; }
-.ask h2 { color: var(--marigold); }
-.ask .note { color: var(--hero-ink); opacity: .75; }
-.ask textarea { font: inherit; font-size: 16px; width: 100%; box-sizing: border-box; border: 0; border-radius: 12px; padding: 12px; background: #F7F3EA; color: #0A0F1E; resize: vertical; }
-.chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
-.chips button { font: inherit; font-size: 13px; white-space: nowrap; border: 1px solid rgba(247,243,234,.3); background: transparent; color: var(--hero-ink); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
-.go { display: block; text-align: center; text-decoration: none; font-weight: 700; font-size: 16px; border-radius: 12px; padding: 13px; background: var(--marigold); color: #0A0F1E; }
-.sum { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-.sum button { font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 6px; text-align: center; cursor: pointer; }
-.sum b { display: block; font-family: var(--display); font-size: 30px; line-height: 1; font-variant-numeric: tabular-nums; }
-.sum span { font-size: 12px; color: var(--muted); }
-.sum .hot { border-color: var(--coral); } .sum .hot b { color: var(--coral); }
-.calhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.calhead button { font: inherit; font-size: 20px; width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
-.cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
-.cal .dow { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: center; padding-bottom: 2px; }
-.day { font: inherit; color: inherit; min-height: 54px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); padding: 4px 2px; display: grid; align-content: start; justify-items: center; gap: 4px; cursor: pointer; }
-.day .n { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
-.day.out { opacity: .45; }
-.day.today { border: 2px solid var(--marigold); }
-.day[aria-pressed="true"] { background: var(--hero); color: var(--hero-ink); border-color: var(--hero); }
-.dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; max-width: 40px; }
-.dot { width: 8px; height: 8px; border-radius: 50%; }
-.d-approve { background: var(--coral); } .d-post { background: var(--marigold); } .d-posted { background: var(--teal); }
-.d-make { background: var(--plum); } .d-past { background: var(--muted); } .d-update { background: transparent; border: 1.5px solid var(--muted); width: 5px; height: 5px; }
-.legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--muted); }
-.legend span { display: inline-flex; align-items: center; gap: 5px; }
-.agenda { display: grid; gap: 8px; }
-.agenda h3 { font-family: var(--display); font-weight: 400; font-size: 22px; letter-spacing: .03em; margin: 4px 0 0; }
-.item { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-.item summary, .item .line { list-style: none; display: grid; grid-template-columns: 48px 1fr auto; gap: 10px; align-items: center; padding: 10px; cursor: pointer; }
-.item summary::-webkit-details-marker { display: none; }
-.item img, .item .ph { width: 48px; height: 48px; border-radius: 8px; object-fit: cover; background: var(--line); display: grid; place-items: center; font-size: 22px; }
-.item b { display: block; font-size: 15px; line-height: 1.3; overflow-wrap: anywhere; }
-.item em { font-style: normal; font-size: 13px; color: var(--muted); }
-.item .body { padding: 0 10px 12px; display: grid; gap: 10px; }
-.item > summary > div, .item .line > div { min-width: 0; }
-.item.small .line { grid-template-columns: 28px 1fr; padding: 8px 10px; }
-.item.small .ph { width: 28px; height: 28px; font-size: 15px; }
-.pill { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
-.p-approve { background: var(--coral-soft); color: var(--coral); } .p-post { background: var(--gold-soft); color: var(--gold); }
-.p-posted { background: var(--teal-soft); color: var(--teal); } .p-make { background: var(--plum-soft); color: var(--plum); } .p-past { background: var(--line); color: var(--muted); }
-.acts { display: flex; flex-wrap: wrap; gap: 8px; }
-.acts a { font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 10px; padding: 8px 12px; background: var(--hero); color: var(--hero-ink); }
-.acts a.dl { background: var(--teal); color: #fff; }
-.acts a.all { background: var(--marigold); color: #0A0F1E; }
-.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
-.tabs button { font: inherit; font-size: 13px; font-weight: 700; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
-.tabs button[aria-pressed="true"] { background: var(--marigold); border-color: var(--marigold); color: #0A0F1E; }
-.cap { background: var(--bg); border-radius: 10px; padding: 10px; display: grid; gap: 8px; }
-.cap pre { white-space: pre-wrap; font-family: var(--body); font-size: 14px; margin: 0; overflow-wrap: anywhere; max-height: 220px; overflow: auto; }
-.copy { font: inherit; font-weight: 700; font-size: 15px; border: 0; border-radius: 10px; padding: 10px; background: var(--marigold); color: #0A0F1E; cursor: pointer; }
-.plinks { display: flex; gap: 12px; flex-wrap: wrap; font-size: 14px; }
-.plinks a { color: var(--teal); font-weight: 700; }
-.quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-.quick a { text-align: center; text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 6px; font-size: 14px; font-weight: 700; color: var(--teal); }
-button:focus-visible, a:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+/* Phone version of the Studio board (Dec 28, 2026, Jeff: "make it more like the studio board").
+   Same three frames, colours and wording as studio/public/board.js + board.css: Numbers, Content calendar, Workflow.
+   No task list, chat or approvals here on purpose. Keep the two in step when the board changes. */
+:root { --navy: #060B16; --gold: #F59E0B; --line: #E6E6E6; --text: #1E1E1E; --muted: #6F6F6F; --canvas: #F5F5F5; --blue: #0B6FC2; }
+body { background: var(--canvas); color: var(--text); font: 15px/1.45 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.top { position: sticky; top: 0; z-index: 5; background: var(--navy); color: #E2E8F0; padding: 10px max(14px, env(safe-area-inset-right, 0px)) 10px max(14px, env(safe-area-inset-left, 0px)); }
+.top .in { max-width: 560px; margin: 0 auto; }
+.brandrow { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.brand { font-weight: 700; font-size: 16px; }
+.logo { font: 400 22px/1 "Bebas Neue", Impact, sans-serif; letter-spacing: 1px; }
+.logo b { color: var(--gold); font-weight: 400; }
+.stamp { font-size: 11.5px; line-height: 1.3; color: #94A3B8; text-align: right; }
+.tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; }
+.tab { background: none; border: 1px solid #334155; color: #CBD5E1; border-radius: 8px; min-height: 40px; padding: 0 4px; font-size: 14px; }
+.tab[aria-selected="true"] { background: var(--gold); border-color: var(--gold); color: #0A0F1E; font-weight: 700; }
+main { max-width: 560px; margin: 0 auto; padding: 14px max(12px, env(safe-area-inset-right, 0px)) 32px max(12px, env(safe-area-inset-left, 0px)); display: grid; gap: 12px; }
+.panel { display: grid; gap: 12px; min-width: 0; }
+.frame { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px; min-width: 0; }
+.fname { font-size: 13px; color: var(--muted); margin: 0; font-weight: 500; }
+h3 { margin: 0 0 10px; font-size: 15px; } h3 small { font-weight: 400; font-size: 13px; color: var(--muted); margin-left: 6px; }
+.stale { color: #C5221F; font-weight: 600; }
+.kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.kpi { border: 1px solid #EAEAEA; border-radius: 8px; padding: 8px 10px; min-width: 0; }
+.kpi span { display: block; font-size: 12.5px; color: var(--muted); }
+.kpi b { font-size: 21px; line-height: 1.2; margin-right: 6px; font-variant-numeric: tabular-nums; }
+.kpi em { font-style: normal; font-size: 12.5px; font-weight: 600; white-space: nowrap; } .down { color: #C5221F; } .up { color: #137333; }
+.kpi.wide { grid-column: 1 / -1; }
+.all { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.all b { font-size: 24px; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 13.5px; }
+th { text-align: right; font-size: 12px; font-weight: 600; color: var(--muted); padding: 4px 2px 6px; border-bottom: 1px solid #E6E6E6; }
+td { text-align: right; padding: 8px 2px; border-bottom: 1px solid #F0F0F0; font-variant-numeric: tabular-nums; vertical-align: top; }
+th:first-child, td:first-child { text-align: left; width: 52%; padding-right: 8px; overflow-wrap: anywhere; }
+td small { display: block; font-size: 12px; color: var(--muted); }
+tr:last-child td { border-bottom: 0; }
+.read { background: #FAFAF7; }
+.head { margin: 0 0 12px; font-weight: 600; }
+.blk { margin-top: 12px; } .blk span { display: block; font-size: 12px; font-weight: 700; letter-spacing: .04em; margin-bottom: 4px; }
+.good span { color: #137333; } .bad span { color: #C5221F; } .next span { color: #1A5FB4; }
+.blk ul { margin: 0; padding-left: 18px; display: grid; gap: 5px; font-size: 14px; }
+.calhead { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.calhead h3 { margin: 0; flex: 1; font-size: 17px; }
+.btn { min-width: 40px; min-height: 40px; border: 1px solid var(--line); border-radius: 8px; background: #fff; padding: 0 10px; font-size: 14px; }
+.grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1px; background: #E9E9E9; border: 1px solid #E9E9E9; border-radius: 6px; overflow: hidden; }
+.dow { background: #FAFAFA; text-align: center; font-size: 12px; font-weight: 600; color: var(--muted); line-height: 26px; }
+.day { border: 0; border-radius: 0; background: #fff; min-height: 62px; padding: 4px 3px; display: flex; flex-direction: column; align-items: stretch; gap: 3px; min-width: 0; }
+.day .dn { font-weight: 600; font-size: 13px; text-align: left; align-self: flex-start; }
+.day.out { background: #FAFAFA; } .day.out .dn { color: #9A9A9A; font-weight: 400; }
+.day.today .dn { background: #D13B0F; color: #fff; border-radius: 999px; padding: 0 6px; }
+.day[aria-pressed="true"] { box-shadow: inset 0 0 0 2px #0D99FF; }
+.bar { height: 9px; border-radius: 2px; border-left: 3px solid; }
+.st-posted { background: #DCFCE7; border-color: #16A34A; } .st-scheduled { background: #DBEAFE; border-color: #2563EB; } .st-ready { background: #CCFBF1; border-color: #0D9488; }
+.st-draft { background: #FEF3C7; border-color: #F59E0B; } .st-planned { background: #F1F5F9; border-color: #94A3B8; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 10px; font-size: 12.5px; color: #555; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; }
+.dayh { margin: 2px 0 0; font-size: 16px; }
+.post { background: #fff; border: 1px solid var(--line); border-left-width: 4px; border-radius: 8px; overflow: hidden; }
+.post.st-posted { background: #fff; border-left-color: #16A34A; } .post.st-scheduled { background: #fff; border-left-color: #2563EB; } .post.st-ready { background: #fff; border-left-color: #0D9488; }
+.post.st-draft { background: #fff; border-left-color: #F59E0B; } .post.st-planned { background: #fff; border-left-color: #94A3B8; }
+.post summary, .post .row { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 12px; padding: 10px; list-style: none; align-items: center; }
+.post .row.noimg, .post summary.noimg { grid-template-columns: minmax(0, 1fr); }
+.post summary { cursor: pointer; } .post summary::-webkit-details-marker { display: none; }
+.post img { width: 54px; height: 68px; object-fit: cover; object-position: top; border-radius: 4px; background: #0A0F1E; display: block; }
+.post b { display: block; line-height: 1.3; font-size: 15px; overflow-wrap: anywhere; } .post em { font-style: normal; font-size: 13px; color: var(--muted); }
+.lks { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 10px 10px; }
+.lk { display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 6px; background: #0A0F1E; color: #fff; text-decoration: none; font-size: 13.5px; font-weight: 600; }
+.lk.off { background: #E8EAED; color: #555; font-weight: 500; }
+.body { padding: 2px 10px 12px; display: grid; gap: 10px; }
+.acts, .caps { display: flex; flex-wrap: wrap; gap: 8px; }
+.act { display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 8px; border: 1px solid #C9D3E0; color: var(--blue); text-decoration: none; font-weight: 600; font-size: 14px; }
+.act.main { background: var(--blue); border-color: var(--blue); color: #fff; }
+.caps button { border: 1px solid var(--line); background: #fff; border-radius: 8px; min-height: 40px; padding: 0 10px; font-size: 13.5px; }
+.caps button[aria-pressed="true"] { background: #0A0F1E; color: #fff; border-color: #0A0F1E; }
+pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 14px; background: #F7F7F7; border-radius: 8px; padding: 10px; }
+.copy { border: 0; border-radius: 8px; min-height: 44px; background: var(--gold); color: #0A0F1E; font-weight: 700; }
+.muted { color: var(--muted); font-size: 13.5px; margin: 0; }
+.steps { display: grid; gap: 8px; }
+.step { display: grid; grid-template-columns: 34px minmax(0, 1fr); align-items: center; border: 1px solid #EAEAEA; border-radius: 8px; padding: 9px 10px; }
+.step i { font-style: normal; font-size: 20px; } .step b { display: block; } .step span { font-size: 13.5px; color: var(--muted); }
+footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; font-size: 14px; padding: 6px 0; }
+footer a { color: var(--blue); display: inline-flex; align-items: center; min-height: 40px; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid #0D99FF; outline-offset: 2px; }
 </style>
 
-<div class="col">
-  <div class="top"><div class="brand">TITO <span>AI</span></div><div class="stamp" id="stamp"></div></div>
-
-  <section class="ask" aria-labelledby="ask-h">
-    <h2 id="ask-h">Chat with Claude</h2>
-    <a class="go" href="https://claude.ai/code" target="_blank" rel="noopener">Open Claude Code</a>
-    <p class="note">Same chat as on the Mac (Claude app → <b>Code</b>). Works while the Mac is on.</p>
+<header class="top"><div class="in">
+  <div class="brandrow"><div class="brand"><span class="logo">TITO <b>AI</b></span> Studio</div><div class="stamp" id="stamp"></div></div>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="t-numbers" data-tab="numbers" aria-controls="p-numbers">Numbers</button>
+    <button class="tab" role="tab" id="t-calendar" data-tab="calendar" aria-controls="p-calendar">Calendar</button>
+    <button class="tab" role="tab" id="t-workflow" data-tab="workflow" aria-controls="p-workflow">Workflow</button>
+  </div>
+</div></header>
+<main>
+  <section class="panel" id="p-numbers" role="tabpanel" aria-labelledby="t-numbers"></section>
+  <section class="panel" id="p-calendar" role="tabpanel" aria-labelledby="t-calendar" hidden>
+    <div class="frame">
+      <div class="calhead"><h3 id="calTitle"></h3><button class="btn" id="prev" aria-label="Previous month">‹</button><button class="btn" id="today">Today</button><button class="btn" id="next" aria-label="Next month">›</button></div>
+      <div class="grid" id="grid"></div>
+      <div class="legend"><span><i style="background:#16A34A"></i>Posted</span><span><i style="background:#2563EB"></i>Scheduled</span><span><i style="background:#0D9488"></i>Ready</span><span><i style="background:#F59E0B"></i>Draft</span><span><i style="background:#94A3B8"></i>Planned</span></div>
+    </div>
+    <div class="panel" id="dayList" aria-live="polite"></div>
   </section>
-
-  <section style="display:grid;gap:10px">
-    <div class="sum" id="sum"></div>
-    <div class="calhead"><button type="button" id="prev" aria-label="Earlier weeks">‹</button><h2 id="range"></h2><button type="button" id="next" aria-label="Later weeks">›</button></div>
-    <div class="cal" id="cal"></div>
-    <div class="legend"><span><i class="dot d-approve"></i>Approve</span><span><i class="dot d-post"></i>To post</span><span><i class="dot d-posted"></i>Posted</span><span><i class="dot d-make"></i>To make</span><span><i class="dot d-past"></i>Past</span></div>
-  </section>
-
-  <section class="agenda" id="tasks"></section>
-  <section class="agenda" id="agenda" aria-live="polite"></section>
-  <section class="agenda" id="nodate"></section>
-
-  <section class="quick"><a id="q-tt" target="_blank" rel="noopener">TikTok</a><a id="q-ig" target="_blank" rel="noopener">Instagram</a><a id="q-fb" target="_blank" rel="noopener">Facebook</a></section>
-  <p class="note">Snapshot from Tito AI Studio. Approve and mark posted in the Studio on your Mac. Chrome may ask once to allow several downloads; tap Allow.</p>
-</div>
+  <section class="panel" id="p-workflow" role="tabpanel" aria-labelledby="t-workflow" hidden></section>
+  <footer id="foot"></footer>
+</main>
 
 <script>
 const D = /*__DATA__*/null;
 const $ = (s) => document.querySelector(s);
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
-const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const has = (v) => v !== undefined && v !== null && v !== '';
+const n = (v) => !has(v) ? '–' : typeof v === 'number' ? v.toLocaleString('en') : esc(v);
+const MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const PLAT = {tiktok: 'TikTok', instagram: 'Instagram', facebook: 'Facebook', seed: 'Seed comment'};
-// All dates are Manila dates (YYYY-MM-DD), handled as UTC to avoid the phone's own time zone.
-const manila = (ms) => new Date(ms + 8 * 3600e3).toISOString().slice(0, 10);
-const TODAY = manila(Date.now());
-const addDays = (iso, n) => new Date(Date.parse(iso + 'T00:00Z') + n * 864e5).toISOString().slice(0, 10);
-const dow = (iso) => new Date(iso + 'T00:00Z').getUTCDay();
-const monday = (iso) => addDays(iso, -((dow(iso) + 6) % 7));
-const nice = (iso) => { const [, m, d] = iso.split('-').map(Number); return `${DAYS[dow(iso)]}, ${MON[m - 1]} ${d}`; };
-const time = (slot) => { const [h, mi] = slot.split('T')[1].split(':').map(Number); return `${(h % 12) || 12}:${String(mi).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
-const at = (s) => Date.parse(s + ':00+08:00');
+// All dates are Manila dates, handled as UTC so the phone's own time zone never shifts them.
+const TODAY = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
+const utc = (iso) => new Date(iso + 'T00:00Z'), isoOf = (d) => d.toISOString().slice(0, 10);
+const short = (iso) => `${MON[+iso.slice(5, 7) - 1].slice(0, 3)} ${+iso.slice(8, 10)}`;
+const keep = {get: (k) => { try { return sessionStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch {} }};
 
-// Build calendar items: posts, things still to make, finished agent updates.
-const statusOf = (p) => Object.keys(p.posted || {}).length ? 'posted' : !p.approved ? 'approve' : at(p.slot) < Date.now() ? 'past' : 'post';
-const LABEL = {approve: 'Approve', post: 'To post', posted: 'Posted', make: 'To make', past: 'Past'};
-const items = {};
-const put = (date, it) => (items[date] = items[date] || []).push(it);
-D.posts.filter((p) => p.slot).forEach((p) => put(p.slot.slice(0, 10), {kind: 'post', st: statusOf(p), p, sort: p.slot}));
-(D.tasks?.toMake || []).forEach((m) => put(m.date, {kind: 'make', st: 'make', m, sort: m.date + 'T23'}));
-// Agent updates were removed from the calendar Dec 15 (agents off; Jeff gets updates in Claude Code).
-Object.values(items).forEach((l) => l.sort((a, b) => String(a.sort).localeCompare(String(b.sort))));
-const undated = D.posts.filter((p) => !p.slot && !Object.keys(p.posted || {}).length);
-
-let start = addDays(monday(TODAY), -7), sel = TODAY, capTab = {};
-const WEEKS = 5;
-
-function summary() {
-  const wk = addDays(TODAY, 7);
-  const approve = D.posts.filter((p) => !p.approved && !Object.keys(p.posted || {}).length).length;
-  const post = D.posts.filter((p) => p.slot && statusOf(p) === 'post' && p.slot.slice(0, 10) <= wk).length;
-  const make = (D.tasks?.toMake || []).filter((m) => m.date <= addDays(TODAY, 14)).length;
-  $('#sum').innerHTML = [['approve', approve, 'To approve'], ['post', post, 'To post · 7 days'], ['make', make, 'To make · 14 days']]
-    .map(([k, n, l]) => `<button type="button" data-jump="${k}" class="${k === 'approve' && n ? 'hot' : ''}"><b>${n}</b><span>${l}</span></button>`).join('');
+// ---------- Numbers (same tiles, table and insights as the Studio board) ----------
+function numbers() {
+  const I = D.numbers;
+  if (!I) return '<div class="frame muted">No numbers yet. Ask Claude Code for a stats pull.</div>';
+  const m = I.metrics, f = m.followers || {}, tt = m.tiktok_account_28d || m.tiktok_account_7d || {}, fb = m.meta_facebook_28d || {}, ig = m.meta_instagram_28d || {}, nf = m.new_followers || {};
+  const age = Math.floor((Date.parse(TODAY) - Date.parse(I.date)) / 864e5);
+  const since = (x) => x && has(x.change) ? (x.change > 0 ? '+' : '') + x.change : '';
+  const tile = (l, v, d) => has(v) ? `<div class="kpi"><span>${l}</span><b>${n(v)}</b>${has(d) && d !== '' ? `<em class="${/^[-−]/.test(String(d)) ? 'down' : /^\+?0%?$/.test(String(d)) ? '' : 'up'}">${esc(d)}</em>` : ''}</div>` : '';
+  const group = (name, win, tiles) => tiles.trim() ? `<div class="frame"><h3>${name} <small>${win}</small></h3><div class="kpis">${tiles}</div></div>` : '';
+  const key = (t) => String(t || '').replace(/\s*\([^)]*\)\s*$/, '').trim().toLowerCase(), by = {};
+  (m.meta_posts_ig_fb_crossposted || []).forEach((p) => { const a = by[key(p.post)] ||= {}; const k = p.platform === 'instagram' ? 'ig' : 'fb'; a[k] = (a[k] || 0) + (Number(p.views) || 0); });
+  const posts = (m.tiktok_posts || []).filter((p) => !p.pinned).slice(0, 10), ins = m.insights || {};
+  const list = (t, c, a) => a && a.length ? `<div class="blk ${c}"><span>${t}</span><ul>${a.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
+  const base = f.all && f.all.change !== undefined && f.baseline_date ? `since ${short(f.baseline_date)}` : '';
+  return `<p class="fname">As of ${short(I.date)}${age > 7 ? ` · <span class="stale">${age} days old</span>` : ''}</p>
+    ${f.all ? `<div class="frame all"><span>All followers</span><span><b>${n(f.all.total)}</b> <em class="muted" style="font-style:normal">${since(f.all)} ${base}</em></span></div>` : ''}
+    ${group('TikTok', m.tiktok_account_28d ? 'last 28 days' : 'last 7 days', tile('Followers', f.tiktok?.total, since(f.tiktok)) + tile('Views', tt.video_views_display || tt.video_views, tt.video_views_change) + tile('Likes', tt.likes, tt.likes_change) + tile('Profile views', tt.profile_views, tt.profile_views_change))}
+    ${group('Instagram', 'last 28 days', tile('Followers', f.instagram?.total, since(f.instagram)) + tile('Views', ig.views, ig.views_change) + tile('Reach', ig.reach, ig.reach_change) + tile('Interactions', ig.interactions, ig.interactions_change))}
+    ${group('Facebook', 'last 28 days', tile('Followers', f.facebook?.total, since(f.facebook)) + tile('Views', fb.views, fb.views_change) + tile('Viewers', fb.viewers, fb.viewers_change) + tile('Interactions', fb.interactions, fb.interactions_change) + tile('New followers', nf.facebook?.follows ?? fb.follows, nf.facebook?.change ?? fb.follows_change))}
+    <p class="muted">% = change from the period before. Follower change is ${base || 'since the last pull'}.</p>
+    ${posts.length ? `<div class="frame"><h3>Views per post <small>newest first</small></h3><table><thead><tr><th>Post</th><th>TikTok</th><th>FB</th><th>IG</th></tr></thead><tbody>${posts.map((p) => { const a = by[key(p.post)] || {}; return `<tr><td>${esc(p.post)}<small>${p.date ? short(p.date) : ''}${p.note ? ' · ' + esc(p.note) : ''}</small></td><td>${n(p.views)}</td><td>${n(a.fb)}</td><td>${n(a.ig)}</td></tr>`; }).join('')}</tbody></table></div>` : ''}
+    ${ins.headline ? `<div class="frame read"><h3>Insights</h3><p class="head">${esc(ins.headline)}</p>${list('Working', 'good', ins.working)}${list('Problems', 'bad', ins.problems)}${list('Do next', 'next', ins.next)}</div>` : ''}`;
 }
 
-function cal() {
-  const end = addDays(start, WEEKS * 7 - 1);
-  const [, sm, sd] = start.split('-').map(Number), [, em, ed] = end.split('-').map(Number);
-  $('#range').textContent = `${MON[sm - 1]} ${sd} – ${MON[em - 1]} ${ed}`;
-  let h = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d) => `<div class="dow">${d}</div>`).join('');
-  const thisMonth = +sel.split('-')[1];
-  for (let i = 0; i < WEEKS * 7; i++) {
-    const iso = addDays(start, i), l = items[iso] || [];
-    const dots = l.filter((x) => x.kind !== 'update').slice(0, 6).map((x) => `<i class="dot d-${x.st}"></i>`).join('') + (l.some((x) => x.kind === 'update') ? '<i class="dot d-update"></i>' : '');
-    h += `<button type="button" class="day ${iso === TODAY ? 'today' : ''} ${+iso.split('-')[1] !== thisMonth ? 'out' : ''}" data-day="${iso}" aria-pressed="${iso === sel}" aria-label="${nice(iso)}, ${l.length} items"><span class="n">${+iso.split('-')[2]}</span><span class="dots">${dots}</span></button>`;
+// ---------- Content calendar ----------
+const byDay = {}, postById = Object.fromEntries(D.posts.map((p) => [p.id, p])), capTab = {};
+(D.calendar || []).forEach((e) => (byDay[e.date] ||= []).push(e));
+let sel = keep.get('day') || TODAY, month = sel.slice(0, 7);
+function calendar() {
+  const [y, m] = month.split('-').map(Number), first = new Date(Date.UTC(y, m - 1, 1)), start = new Date(first); start.setUTCDate(1 - first.getUTCDay());
+  const cells = Math.ceil((first.getUTCDay() + new Date(Date.UTC(y, m, 0)).getUTCDate()) / 7) * 7;
+  $('#calTitle').textContent = `${MON[m - 1]} ${y}`;
+  let h = DAYS.map((d) => `<div class="dow">${d}</div>`).join('');
+  for (let i = 0; i < cells; i++) {
+    const d = new Date(start); d.setUTCDate(start.getUTCDate() + i); const k = isoOf(d), l = byDay[k] || [];
+    h += `<button class="day ${k.slice(0, 7) !== month ? 'out' : ''} ${k === TODAY ? 'today' : ''}" data-day="${k}" aria-pressed="${k === sel}" aria-label="${short(k)}, ${l.length} post${l.length === 1 ? '' : 's'}"><span class="dn">${d.getUTCDate()}</span>${l.slice(0, 3).map((e) => `<span class="bar st-${esc(e.status || 'planned')}"></span>`).join('')}</button>`;
   }
-  $('#cal').innerHTML = h;
+  $('#grid').innerHTML = h;
+  $('#dayList').innerHTML = `<h3 class="dayh">${sel === TODAY ? 'Today, ' : DAYS[utc(sel).getUTCDay()] + ', '}${short(sel)}</h3>` + ((byDay[sel] || []).map(card).join('') || '<p class="muted">Nothing on this day.</p>');
+}
+function card(e) {
+  const p = postById[e.postId], st = e.status || 'planned', done = Object.keys(e.posted || {});
+  const top = `${p?.thumb ? `<img src="${esc(p.thumb)}" alt="">` : ''}<div><b>${esc(e.title)}</b><em>${st[0].toUpperCase() + st.slice(1)}${e.tag ? ' · ' + esc(e.tag) : ''}</em></div>`, ni = p?.thumb ? '' : ' noimg';
+  const links = done.length ? `<div class="lks">${['tiktok', 'instagram', 'facebook'].map((k) => e.posted[k] === undefined ? `<span class="lk off">Not on ${PLAT[k]}</span>` : e.posted[k] ? `<a class="lk" href="${esc(e.posted[k])}" target="_blank" rel="noopener">${PLAT[k]}</a>` : `<span class="lk off">${PLAT[k]}, no link saved</span>`).join('')}</div>` : '';
+  if (!p) return `<div class="post st-${esc(st)}"><div class="row${ni}">${top}</div>${links}</div>`;
+  const caps = Object.keys(p.captions || {}), tab = capTab[p.id]?.tab || caps[0], dl = p.downloads || [], vid = p.type === 'video';
+  const name = (u, i) => `${p.id}-${vid ? 'video' : 'slide-' + (i + 1)}.${u.split('.').pop()}`;
+  return `<details class="post st-${esc(st)}" data-post="${esc(p.id)}" ${capTab[p.id]?.open ? 'open' : ''}><summary class="${ni}">${top}</summary><div class="body">
+    ${dl.length ? `<div class="acts">${dl.length > 1 ? `<button class="act main" data-all>Download all ${dl.length} slides</button>` : ''}${dl.map((u, i) => `<a class="act ${dl.length > 1 ? 'one' : 'main'}" href="${esc(u)}" download="${esc(name(u, i))}">${vid ? 'Download video' : 'Slide ' + (i + 1)}</a>`).join('')}</div>` : ''}
+    ${caps.length ? `<div class="caps">${caps.map((k) => `<button data-cap="${k}" aria-pressed="${k === tab}">${PLAT[k] || k}</button>`).join('')}</div><pre>${esc(p.captions[tab])}</pre><button class="copy" data-copy>Copy ${PLAT[tab] || tab}${tab === 'seed' ? '' : ' caption'}</button>` : '<p class="muted">No captions saved.</p>'}
+  </div></details>${links ? links.replace('class="lks"', 'class="lks" style="padding:0"') : ''}`;
 }
 
-function dl(p) {
-  const f = p.downloads || [];
-  if (!f.length) return p.type === 'video' ? '' : '<p class="note">Slides download here from the day before posting.</p>';
-  const name = (u, i) => `${p.id}-${p.type === 'video' ? 'video' : 'slide-' + (i + 1)}.${u.split('.').pop()}`;
-  return `<div class="acts">${f.map((u, i) => `<a class="dl" href="${esc(u)}" download="${esc(name(u, i))}">⬇ ${p.type === 'video' ? 'Download video' : 'Slide ' + (i + 1)}</a>`).join('')}
-    ${f.length > 1 ? `<a class="dl all" href="#" data-all="${esc(p.id)}">⬇ All ${f.length} slides</a>` : ''}</div>`;
-}
+// ---------- Workflow ----------
+const LANES = {plan: 'Plan and script', video: 'Video', carousel: 'Slides', finish: 'Check and approve'};
+const workflow = () => Object.entries(LANES).map(([k, t]) => { const l = (D.workflow || []).filter((x) => x.lane === k); return l.length ? `<div class="frame"><h3>${t}</h3><div class="steps">${l.map((x) => `<div class="step"><i>${x.emoji}</i><div><b>${esc(x.name)}</b><span>${esc(x.role)}</span></div></div>`).join('')}</div></div>` : ''; }).join('');
 
-function postCard(p, st) {
-  const keys = Object.keys(p.captions || {}); const tab = capTab[p.id] || keys[0];
-  const links = Object.entries(p.posted || {}).filter(([, l]) => l).map(([k, l]) => `<a href="${esc(/^https?:/.test(l) ? l : 'https://' + l)}" target="_blank" rel="noopener">${PLAT[k] || k}</a>`).join('');
-  return `<details class="item" data-post="${esc(p.id)}"><summary>${p.thumb ? `<img src="${p.thumb}" alt="">` : '<span class="ph">🗓️</span>'}
-      <div><b>${esc(p.title)}</b><em>${time(p.slot)} · ${p.type === 'video' ? 'Video' : (p.slides || '') + ' slides'}</em></div><span class="pill p-${st}">${LABEL[st]}</span></summary>
-    <div class="body">
-      ${st === 'approve' ? '<p class="note">Waiting on your approval in the Studio.</p>' : ''}
-      <div class="acts">${p.mediaUrl ? `<a href="${esc(p.mediaUrl)}" target="_blank" rel="noopener">Open ${p.type === 'video' ? 'video' : 'slides'}</a>` : ''}
-      </div>
-      ${dl(p)}
-      ${links ? `<div class="plinks">${links}</div>` : ''}
-      ${keys.length ? `<div class="tabs" role="group" aria-label="Caption">${keys.map((k) => `<button type="button" data-cap="${esc(p.id)}" data-tab="${k}" aria-pressed="${k === tab}">${PLAT[k] || k}</button>`).join('')}</div>
-        <div class="cap"><pre>${esc(p.captions[tab])}</pre><button class="copy" type="button" data-copy="${esc(p.id)}">Copy ${PLAT[tab] || tab} caption</button></div>` : '<p class="note">No captions yet.</p>'}
-    </div></details>`;
+function show(tab) {
+  if (!['numbers', 'calendar', 'workflow'].includes(tab)) tab = 'numbers';
+  document.querySelectorAll('.tab').forEach((b) => b.setAttribute('aria-selected', b.dataset.tab === tab));
+  ['numbers', 'calendar', 'workflow'].forEach((k) => { $('#p-' + k).hidden = k !== tab; });
+  keep.set('tab', tab);
 }
-
-function agenda() {
-  const l = items[sel] || [];
-  const when = sel === TODAY ? 'Today · ' + nice(sel) : nice(sel);
-  const rows = l.map((x) => x.kind === 'post' ? postCard(x.p, x.st)
-    : x.kind === 'make' ? `<div class="item"><div class="line"><span class="ph">🎬</span><div><b>${esc(x.m.title.replace(/\s*\(\+\d+ options\)$/, ''))}</b><em>Planned · Claude Code makes it</em></div><span class="pill p-make">To make</span></div></div>`
-    : `<div class="item small"><div class="line"><span class="ph">✅</span><div><b>${esc(x.r.who)} · ${esc(x.r.title)}</b><em>${new Date(x.r.at).toLocaleTimeString('en-US', {timeZone: 'Asia/Manila', hour: 'numeric', minute: '2-digit'})} · update</em></div></div></div>`).join('');
-  $('#agenda').innerHTML = `<h3>${when}</h3>` + (rows || '<p class="note">Nothing on this day.</p>');
-  $('#nodate').innerHTML = undated.length ? `<h3>No date yet</h3>` + undated.map((p) => `<div class="item"><div class="line">${p.thumb ? `<img src="${p.thumb}" alt="">` : '<span class="ph">📝</span>'}<div><b>${esc(p.title)}</b><em>${esc(p.series)}</em></div><span class="pill p-${p.approved ? 'post' : 'approve'}">${p.approved ? 'Approved' : 'Approve'}</span></div></div>`).join('') : '';
-}
-
-function tasksList() {
-  const L = D.tasks?.jeff || [];
-  const fmt = (d) => d.length > 10 ? `${nice(d.slice(0, 10))}, ${time(d)}` : nice(d);
-  $('#tasks').innerHTML = `<h3>Your tasks</h3>` + (L.map((t) => `<div class="item"><div class="line"><span class="ph">☐</span><div><b>${esc(t.title)}</b><em>${[t.due ? fmt(t.due) : '', t.note || ''].filter(Boolean).map(esc).join(' · ')}</em></div></div></div>`).join('') || '<p class="note">No tasks.</p>') + '<p class="note">Tick them off on the Studio board on your Mac.</p>';
-}
-
-function render(openId) {
-  cal(); agenda(); tasksList();
-  if (openId) { const d = document.querySelector(`[data-post="${CSS.escape(openId)}"]`); if (d) d.open = true; }
-}
-
-document.addEventListener('click', async (e) => {
-  const all = e.target.closest('[data-all]');
-  if (all) { e.preventDefault(); const links = [...all.parentElement.querySelectorAll('a.dl:not(.all)')];
-    links.forEach((a, i) => setTimeout(() => a.click(), i * 700)); return; }
-  const day = e.target.closest('[data-day]');
-  if (day) { sel = day.dataset.day; render(); return; }
-  if (e.target.closest('#prev')) { start = addDays(start, -14); render(); return; }
-  if (e.target.closest('#next')) { start = addDays(start, 14); render(); return; }
-  const j = e.target.closest('[data-jump]');
-  if (j) {   // jump to the first upcoming day with that kind of item
-    const k = j.dataset.jump, from = k === 'approve' ? '0000' : TODAY;
-    const hit = Object.keys(items).sort().find((d) => d >= from && items[d].some((x) => x.st === k));
-    if (hit) { sel = hit; start = addDays(monday(hit), -7); render(); $('#agenda').scrollIntoView({behavior: 'smooth'}); }
-    else if (k === 'approve' && undated.length) $('#nodate').scrollIntoView({behavior: 'smooth'});
-    return;
-  }
-  const t = e.target.closest('[data-cap]');
-  if (t) { capTab[t.dataset.cap] = t.dataset.tab; render(t.dataset.cap); return; }
-  const c = e.target.closest('[data-copy]');
-  if (c) {
-    const p = D.posts.find((x) => x.id === c.dataset.copy), tab = capTab[p.id] || Object.keys(p.captions)[0];
-    try { await navigator.clipboard.writeText(p.captions[tab]); c.textContent = 'Copied ✓'; }
-    catch { const r = document.createRange(); r.selectNodeContents(c.previousElementSibling); getSelection().removeAllRanges(); getSelection().addRange(r); c.textContent = 'Selected · tap Copy'; }
-    setTimeout(() => { c.textContent = `Copy ${PLAT[tab] || tab} caption`; }, 1800);
+document.addEventListener('click', async (ev) => {
+  const q = (s) => ev.target.closest(s);
+  let t;
+  if ((t = q('[data-tab]'))) { show(t.dataset.tab); scrollTo(0, 0); return; }
+  if ((t = q('[data-day]'))) { sel = t.dataset.day; month = sel.slice(0, 7); keep.set('day', sel); calendar(); return; }
+  if (q('#today')) { sel = TODAY; month = TODAY.slice(0, 7); keep.set('day', sel); calendar(); return; }
+  if ((t = q('#prev, #next'))) { const [y, m] = month.split('-').map(Number); month = isoOf(new Date(Date.UTC(y, m - 1 + (t.id === 'next' ? 1 : -1), 1))).slice(0, 7); calendar(); return; }
+  if ((t = q('[data-all]'))) { t.parentElement.querySelectorAll('a.one').forEach((a, i) => setTimeout(() => a.click(), i * 700)); return; }
+  const box = q('[data-post]'), id = box?.dataset.post;
+  if ((t = q('[data-cap]'))) { capTab[id] = {tab: t.dataset.cap, open: true}; calendar(); return; }
+  if ((t = q('[data-copy]'))) {
+    const label = t.textContent, text = box.querySelector('pre');
+    try { await navigator.clipboard.writeText(text.textContent); t.textContent = 'Copied'; }
+    catch { getSelection().selectAllChildren(text); t.textContent = 'Selected. Tap Copy.'; }
+    setTimeout(() => { t.textContent = label; }, 1800);
   }
 });
 
-$('#q-tt').href = D.links.tiktok; $('#q-ig').href = D.links.instagram; $('#q-fb').href = D.links.facebook;
-$('#stamp').innerHTML = (D.live ? 'Live · updated<br>' : 'Snapshot · ') + esc(D.generated);
-summary(); render();
+$('#stamp').innerHTML = 'Updated<br>' + esc(D.generated.replace(/, \d{4}/, '').replace(' PHT', ''));
+$('#p-numbers').innerHTML = numbers(); $('#p-workflow').innerHTML = workflow(); calendar(); show(keep.get('tab') || 'numbers');
+$('#foot').innerHTML = [['tiktok', 'TikTok'], ['instagram', 'Instagram'], ['facebook', 'Facebook']].map(([k, t]) => `<a href="${esc(D.links[k])}" target="_blank" rel="noopener">${t}</a>`).join('') + '<a href="https://claude.ai/code" target="_blank" rel="noopener">Claude Code</a>';
 </script>
