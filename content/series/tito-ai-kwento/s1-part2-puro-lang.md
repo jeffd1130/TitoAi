@@ -24,4 +24,4 @@ Magsasabi na ba si Mia ng totoo kay Nanay? Comment OO o HINDI.
 Ito ang tinype ni Mia: "Ilista ang mga ginawa ko sa trabaho bilang malinaw na experience para sa resume. Huwag magdagdag ng hindi ko ginawa: [ilista ang lahat, pati ang mga 'lang']." Ano ang "lang" mo sa trabaho? 👇
 
 ## Draft video (Dec 28)
-55 s, Remotion `KwentoS1P2`. Clips: handoff/flow/s1-lillieyard, s1-titoyard, s1-bench, s1-end. Lillie and Tito are filmed separately and cut as a conversation (Flow blocks the sleeve pull). Real Gemini output: content/2027-W01/04-sun-kwento-s1p2/raw/gemini-output.md. Waiting for Jeff's approval.
+55 s, Remotion `KwentoS1P2`. Clips: handoff/flow/s1-lillieyard, s1-titoyard, s1-bench2, s1-end. Lillie and Tito are filmed separately and cut as a conversation (Flow blocks the sleeve pull). Real Gemini output: content/2027-W01/04-sun-kwento-s1p2/raw/gemini-output.md. Waiting for Jeff's approval.

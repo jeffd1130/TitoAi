@@ -68,7 +68,7 @@ const Badge = ({part}: {part: number}) => {
 const Card = ({children, w = 900}: {children: React.ReactNode; w?: number}) =>
   <div style={{width: w, background: '#fff', borderRadius: 26, padding: '28px 34px', color: navy, boxShadow: '0 16px 50px #0008', boxSizing: 'border-box'}}>{children}</div>;
 
-const End = ({a, b, q, next}: {a: number; b: number; q: string; next: string}) => <>
+const End = ({a, b, q, next}: {a: number; b: number; q: string; next?: string}) => <>
   <Box a={a} b={b + 1} top={1130}>
     <Line size={80}>{q}</Line>
     <div style={{display: 'flex', gap: 20}}><Line bg={teal} size={84}>OO</Line><Line bg={coral} size={84}>HINDI</Line></div>
@@ -76,7 +76,7 @@ const End = ({a, b, q, next}: {a: number; b: number; q: string; next: string}) =
   <Box a={a + 1.3} b={b + 1} top={1390}>
     <Line bg={gold} c={navy} size={150}>I-FOLLOW</Line>
     <Line size={62}>PARA MALAMAN ANG SUSUNOD NA MANGYAYARI</Line>
-    <Small>{next}</Small>
+    {next ? <Small>{next}</Small> : null}
   </Box></>;
 
 const Shell = ({s, voice, cues, part, children}: {s: number; voice: string; cues: Cue[]; part: number; children: React.ReactNode}) => {
@@ -112,7 +112,7 @@ const P1: Cue[] = [
 export const KwentoS1P1: React.FC = () => <Shell s={S1P1_S} voice="kwento/s1p1-voice.wav" cues={P1} part={1}>
   <Clip src="s1-cry.mp4" a={0} b={3.6} from={0} to={3} />
   <Clip src="s1-slip.mp4" a={3.6} b={7.8} from={0} to={2.4} />
-  <Clip src="s1-slip.mp4" a={7.8} b={11} from={5.1} to={6.9} z={1.12} ox={25} />
+  <Clip src="s1-slip.mp4" a={7.8} b={11} from={5.5} to={6.9} z={1.6} ox={0} oy={25} />
   <Clip src="s1-cry.mp4" a={11} b={17.8} from={3.6} to={7.9} />
   <Clip src="s1-doorway.mp4" a={17.8} b={21.6} from={0.3} to={2.6} z={1.5} ox={92} oy={38} />
   <Clip src="s1-doorway.mp4" a={21.6} b={26} from={3.3} to={6} z={1.1} ox={50} oy={35} />
@@ -123,7 +123,7 @@ export const KwentoS1P1: React.FC = () => <Shell s={S1P1_S} voice="kwento/s1p1-v
   <Box a={4.2} b={7.8} top={1280}><Line bg="#FBCFE8" c={navy} size={84}>BAYAD SA SCHOOL: JAN 31</Line></Box>
   <Box a={9.2} b={11} top={1280}><Line bg={coral} size={104}>HINDI NIYA SINABI.</Line></Box>
   <Typing />
-  <End a={26} b={S1P1_S} q="SASABIHIN BA NI LILLIE?" next="Part 2 · Linggo, 12 NN" />
+  <End a={26} b={S1P1_S} q="SASABIHIN BA NI LILLIE?" />
 </Shell>;
 
 const PROMPT = 'Ilista ang mga ginawa ko sa trabaho bilang malinaw na experience para sa resume. Huwag magdagdag ng hindi ko ginawa: Tatlong taon akong virtual assistant. Sumasagot lang ng email araw-araw, nag-aayos lang ng calendar ng boss ko, nag-e-encode lang ng data sa Google Sheets.';
@@ -176,10 +176,15 @@ export const KwentoS1P2: React.FC = () => <Shell s={S1P2_S} voice="kwento/s1p2-v
   <Clip src="s1-lillieyard.mp4" a={0} b={4.1} from={0} to={2.45} z={1.3} ox={48} oy={45} />
   <Clip src="s1-titoyard.mp4" a={4.1} b={6.5} from={2.2} to={3.9} z={1.3} ox={45} oy={35} />
   <Clip src="s1-lillieyard.mp4" a={6.5} b={9.1} from={5.3} to={7.6} />
-  <Clip src="s1-bench.mp4" a={9.1} b={14.8} from={0} to={3.4} z={1.45} ox={62} oy={58} />
-  <Clip src="s1-bench.mp4" a={14.8} b={21.2} from={3.4} to={7.2} z={1.25} ox={62} oy={58} />
+  <Clip src="s1-bench2.mp4" a={9.1} b={14.8} from={0.6} to={4.1} z={1.45} ox={55} oy={62} />
+  <Clip src="s1-bench-titoa.mp4" a={14.8} b={17.2} from={0.05} to={1.1} />
+  <Clip src="s1-bench2.mp4" a={17.2} b={18.9} from={1.6} to={2.6} z={1.9} ox={52} oy={66} />
+  <Clip src="s1-bench-titob.mp4" a={18.9} b={21.2} from={0} to={0.9} />
   <Gemini />
-  <Clip src="s1-bench.mp4" a={30} b={38} from={4.4} to={7.9} z={1.5} ox={75} oy={58} />
+  <Clip src="s1-bench2.mp4" a={30} b={32.2} from={6.15} to={7} z={1.2} ox={70} oy={62} />
+  <Clip src="s1-bench-titob.mp4" a={32.2} b={34.2} from={0} to={0.85} />
+  <Clip src="s1-bench2.mp4" a={34.2} b={36.2} from={7} to={7.9} z={1.1} ox={75} oy={55} />
+  <Clip src="s1-bench-titoa.mp4" a={36.2} b={38} from={0.05} to={0.85} />
   <Later />
   <Clip src="s1-end.mp4" a={39.4} b={45.7} from={0} to={3} />
   <Clip src="s1-end.mp4" a={45.7} b={48.7} from={3} to={4.7} />
