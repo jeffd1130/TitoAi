@@ -15,7 +15,7 @@
     {
       "bg": "cream",
       "kicker": "I-COPY · PALITAN NG SA IYO",
-      "headline": "Ang prompt",
+      "headline": "Ang tinype ko",
       "prompt": "May interview ako bukas bilang [posisyon].\nExperience ko: [ilista ang totoo].\n\nGumawa ng sagot sa \"Tell me about yourself\" sa simpleng English: mga 45 segundo kapag binasa, natural pakinggan.\n\nHuwag magdagdag ng karanasan na hindi ko binanggit.",
       "label": "Huling linya ang pinakaimportante",
       "chibi": "none"
@@ -30,7 +30,8 @@
         "Saan papunta: \"into a virtual assistant role\""
       ],
       "label": "Totoong Gemini output (libre)",
-      "chibi": "none"
+      "chibi": "none",
+      "cta": "Hindi pa 'yan ang best part. Slide 4 →"
     },
     {
       "bg": "marigold",

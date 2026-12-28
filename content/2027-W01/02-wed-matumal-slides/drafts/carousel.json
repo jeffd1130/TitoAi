@@ -15,7 +15,7 @@
     {
       "bg": "cream",
       "kicker": "I-COPY · PALITAN NG SA IYO",
-      "headline": "Ang prompt",
+      "headline": "Ang tinype ko",
       "prompt": "Online seller ako ng [produkto]. Matumal ang benta. May [ilan] akong natira.\nPresyo: [₱]. Puhunan: [₱].\n\nGumawa ng 7-araw na plano para maubos ang stock: isang gawain lang bawat araw.\nWalang presyong mas mababa sa [₱ na pinakamababa mo].\nTaglish, maikli, naka-lista.",
       "label": "Ang numero: ang pinakamababang presyo mo",
       "chibi": "none"
@@ -43,7 +43,8 @@
         "Day 7: \"Last few packs\" story"
       ],
       "label": "Pinaikling Gemini output (libre)",
-      "chibi": "none"
+      "chibi": "none",
+      "cta": "Hindi pa tapos. Ang tubo: slide 5 →"
     },
     {
       "bg": "marigold",

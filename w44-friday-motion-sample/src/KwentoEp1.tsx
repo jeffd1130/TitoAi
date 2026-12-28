@@ -3,6 +3,7 @@ import {Audio, Video} from '@remotion/media';
 import {KwentoEp2} from './KwentoEp2';
 import {KwentoEp3, EP3_S} from './KwentoEp3';
 import {KwentoEp4, EP4_S} from './KwentoEp4';
+import {KwentoS1P1, KwentoS1P2, S1P1_S, S1P2_S} from './KwentoS1';
 import {AbsoluteFill, Composition, Img, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 
 // Tito AI Kwento EP1 "Make it more professional." (draft Dec 9, 2026).
@@ -139,5 +140,7 @@ export const KwentoCompositions = () => <>
   <Composition id="KwentoEp1" component={KwentoEp1} durationInFrames={f(S)} fps={FPS} width={1080} height={1920} />
   <Composition id="KwentoEp2" component={KwentoEp2} durationInFrames={Math.round(43.2 * FPS)} fps={FPS} width={1080} height={1920} />
   <Composition id="KwentoEp4" component={KwentoEp4} durationInFrames={Math.round(EP4_S * FPS)} fps={FPS} width={1080} height={1920} />
+  <Composition id="KwentoS1P1" component={KwentoS1P1} durationInFrames={Math.round(S1P1_S * FPS)} fps={FPS} width={1080} height={1920} />
+  <Composition id="KwentoS1P2" component={KwentoS1P2} durationInFrames={Math.round(S1P2_S * FPS)} fps={FPS} width={1080} height={1920} />
   <Composition id="KwentoEp3" component={KwentoEp3} durationInFrames={Math.round(EP3_S * FPS)} fps={FPS} width={1080} height={1920} />
 </>;
