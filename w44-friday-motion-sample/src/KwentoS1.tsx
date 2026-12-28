@@ -114,9 +114,9 @@ export const KwentoS1P1: React.FC = () => <Shell s={S1P1_S} voice="kwento/s1p1-v
   <Clip src="s1-slip.mp4" a={3.6} b={7.8} from={0} to={2.4} />
   <Clip src="s1-slip.mp4" a={7.8} b={11} from={5.1} to={6.9} z={1.12} ox={25} />
   <Clip src="s1-cry.mp4" a={11} b={17.8} from={3.6} to={7.9} />
-  <Still src="s1-lillie-still.jpg" a={17.8} b={21.6} z0={1.05} z1={1.25} ox={55} oy={35} />
-  <Clip src="s1-lillie.mp4" a={21.6} b={26} from={4.1} to={6.6} />
-  <Clip src="s1-lillie.mp4" a={26} b={S1P1_S} from={4.6} to={7.2} />
+  <Clip src="s1-doorway.mp4" a={17.8} b={21.6} from={0.3} to={2.6} z={1.5} ox={92} oy={38} />
+  <Clip src="s1-doorway.mp4" a={21.6} b={26} from={3.3} to={6} z={1.1} ox={50} oy={35} />
+  <Clip src="s1-doorway.mp4" a={26} b={S1P1_S} from={5.9} to={7.9} />
   <Box a={0} b={3.6} top={1030}><Line bg={coral} size={130}>NATANGGAL SI MIA 💔</Line>
     <Card w={860}><div style={{font: '700 30px Arial, sans-serif', color: '#64748B', marginBottom: 8}}>New email</div>
       <div style={{font: '700 48px/1.2 Arial, sans-serif'}}>“We're ending your contract today.”</div></Card></Box>
@@ -173,9 +173,9 @@ const P2: Cue[] = [
 ];
 
 export const KwentoS1P2: React.FC = () => <Shell s={S1P2_S} voice="kwento/s1p2-voice.wav" cues={P2} part={2}>
-  <Still src="s1-sleeve-still.jpg" a={0} b={4.1} z0={1.75} z1={1.95} ox={28} oy={50} />
-  <Still src="s1-sleeve-still.jpg" a={4.1} b={6.5} z0={1.9} z1={2.0} ox={62} oy={44} />
-  <Still src="s1-sleeve-still.jpg" a={6.5} b={9.1} z0={1.5} z1={1.3} ox={45} oy={48} />
+  <Clip src="s1-lillieyard.mp4" a={0} b={4.1} from={0} to={2.45} z={1.3} ox={48} oy={45} />
+  <Clip src="s1-titoyard.mp4" a={4.1} b={6.5} from={2.2} to={3.9} z={1.3} ox={45} oy={35} />
+  <Clip src="s1-lillieyard.mp4" a={6.5} b={9.1} from={5.3} to={7.6} />
   <Clip src="s1-bench.mp4" a={9.1} b={14.8} from={0} to={3.4} z={1.45} ox={62} oy={58} />
   <Clip src="s1-bench.mp4" a={14.8} b={21.2} from={3.4} to={7.2} z={1.25} ox={62} oy={58} />
   <Gemini />

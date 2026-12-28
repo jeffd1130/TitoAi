@@ -4,7 +4,7 @@ Sun Jan 10, 2027, 12:00 PM PHT · about 50 s · Lillie, Tito, Mia, Aling May.
 
 | Time | Picture | Voice | On screen |
 |---|---|---|---|
-| 0-6 s | Compound yard, dusk. Lillie pulls Tito's sleeve. | **Lillie:** "Tito, may sikreto si Ate." **Tito:** "Eh kung sikreto, bakit mo sinasabi?" **Lillie:** "Kasi umiiyak po siya." | Recap line: "Natanggal si Mia. Hindi alam ni Nanay." |
+| 0-6 s | Compound yard, dusk. Lillie looks up at Tito; he leans in to answer. | **Lillie:** "Tito, may sikreto si Ate." **Tito:** "Eh kung sikreto, bakit mo sinasabi?" **Lillie:** "Kasi umiiyak po siya." | Recap line: "Natanggal si Mia. Hindi alam ni Nanay." |
 | 6-14 s | Night. Mia under the mango tree, laptop closed. Tito sits beside her. | **Mia:** "Tatlong taon, Tito. Email lang. Calendar lang. Encode lang." **Tito:** "Tatlong taon 'yun, Mia. Hindi 'yun maliit." | "PURO 'LANG'" |
 | 14-19 s | Tito nods at the laptop. She opens it. | **Tito:** "Isulat mo lahat. Email lang, calendar lang, encode lang. Lahat." | |
 | 19-25 s | Real Gemini screen: her list goes in, a clear list of experience comes out. | (typing, no narration) | Tag: "Totoong Gemini output · kathang-isip na detalye" |
@@ -24,4 +24,4 @@ Magsasabi na ba si Mia ng totoo kay Nanay? Comment OO o HINDI.
 Ito ang tinype ni Mia: "Ilista ang mga ginawa ko sa trabaho bilang malinaw na experience para sa resume. Huwag magdagdag ng hindi ko ginawa: [ilista ang lahat, pati ang mga 'lang']." Ano ang "lang" mo sa trabaho? 👇
 
 ## Draft video (Dec 28)
-55 s, Remotion `KwentoS1P2`. Clips: handoff/flow/s1-bench, s1-end. The sleeve scene is a still with slow zoom (Flow blocked the clip twice). Real Gemini output: content/2027-W01/04-sun-kwento-s1p2/raw/gemini-output.md. Waiting for Jeff's approval.
+55 s, Remotion `KwentoS1P2`. Clips: handoff/flow/s1-lillieyard, s1-titoyard, s1-bench, s1-end. Lillie and Tito are filmed separately and cut as a conversation (Flow blocks the sleeve pull). Real Gemini output: content/2027-W01/04-sun-kwento-s1p2/raw/gemini-output.md. Waiting for Jeff's approval.

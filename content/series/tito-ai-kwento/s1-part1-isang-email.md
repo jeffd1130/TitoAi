@@ -23,4 +23,4 @@ Sasabihin ba ni Lillie? Comment OO o HINDI.
 Kung ikaw si Mia, sasabihin mo ba agad kay Nanay? OO o HINDI 👇 Part 2 sa Linggo, 12 NN.
 
 ## Draft video (Dec 28)
-32 s, Remotion `KwentoS1P1`. Clips: handoff/flow/s1-cry, s1-slip, s1-lillie. Tito's voice closes: "Sasabihin kaya ni Lillie? I-follow para malaman ang susunod na mangyayari." Waiting for Jeff's approval.
+32 s, Remotion `KwentoS1P1`. Clips: handoff/flow/s1-cry, s1-slip, s1-doorway (Lillie in the same open doorway as Nanay). Tito's voice closes: "Sasabihin kaya ni Lillie? I-follow para malaman ang susunod na mangyayari." Waiting for Jeff's approval.
