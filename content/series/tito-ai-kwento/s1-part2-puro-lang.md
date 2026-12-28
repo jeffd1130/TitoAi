@@ -15,13 +15,13 @@ Sun Jan 10, 2027, 12:00 PM PHT · about 50 s · Lillie, Tito, Mia, Aling May.
 Question: "Magsasabi na ba si Mia ng totoo? OO o HINDI."
 
 ## Caption (TikTok; IG and FB the same)
-"Email lang. Calendar lang." Tatlong taon palang trabaho 'yun. 🥹 I-follow para malaman ang susunod na mangyayari, Part 3 sa Linggo.
+"Email lang. Calendar lang." Tatlong taon palang trabaho 'yun. 🥹 I-follow para malaman ang susunod na mangyayari.
 Magsasabi na ba si Mia ng totoo kay Nanay? Comment OO o HINDI.
-(Kathang-isip na kwento at mga karakter. AI ang boses at larawan.)
-#TitoAIPH #MgaPamangkin #KwentongPinoy #VirtualAssistantPH #Panganay
+(AI voice ang gamit dito. Kathang-isip na kwento at mga karakter.)
+#TitoAIPH #MgaPamangkin #AIParaSaAtin #KwentongPinoy #VirtualAssistantPH
 
 ## Pinned comment
 Ito ang tinype ni Mia: "Ilista ang mga ginawa ko sa trabaho bilang malinaw na experience para sa resume. Huwag magdagdag ng hindi ko ginawa: [ilista ang lahat, pati ang mga 'lang']." Ano ang "lang" mo sa trabaho? 👇
 
 ## Draft video (Dec 28)
-55 s, Remotion `KwentoS1P2`. Clips: handoff/flow/s1-lillieyard, s1-titoyard, s1-bench2, s1-end. Lillie and Tito are filmed separately and cut as a conversation (Flow blocks the sleeve pull). Real Gemini output: content/2027-W01/04-sun-kwento-s1p2/raw/gemini-output.md. Waiting for Jeff's approval.
+55 s, Remotion `KwentoS1P2`. Clips: handoff/flow/s1-lillieyard, s1-titoyard, s1-bench2, s1-end. Lillie and Tito are filmed separately and cut as a conversation (Flow blocks the sleeve pull). Real Gemini output: content/2027-W01/04-sun-kwento-s1p2/raw/gemini-output.md. Approved by Jeff Dec 28, 2026.
