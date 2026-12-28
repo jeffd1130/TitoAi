@@ -9,7 +9,7 @@ Fri Jan 8, 2027, 7:00 PM PHT · about 35 s · Mia, Aling May, Lillie. Tito is no
 | 9-13 s | Mia smiles too fast. | **Mia:** "Opo, Nay. Ako na po ang bahala." | "HINDI NIYA SINABI." |
 | 13-22 s | Door closes. The smile drops. She types into Gemini, stops, deletes it letter by letter. | **Mia** (whisper): "Paano ko sasabihin kay Nanay..." | Text box: "Paano ko sasabihin sa nanay ko na wala na akong trabaho" → deleted |
 | 22-29 s | A small sound. Lillie is in the doorway, notebook in her arms. | **Lillie:** "Ate... wala ka nang work?" | |
-| 29-35 s | Close on Mia. She looks at the door, then at Lillie. Hold. | **Mia:** "Lillie... huwag na huwag mong sasabihin kay Nanay." | **I-FOLLOW para malaman ang susunod na mangyayari** · Part 2 · Linggo, 12 NN |
+| 29-35 s | Close on Mia. She looks at the door, then at Lillie. Hold. | **Mia:** "Lillie... huwag na huwag mong sasabihin kay Nanay." | **I-FOLLOW para malaman ang susunod na mangyayari** ·  |
 
 Question: "Sasabihin ba ni Lillie? OO o HINDI."
 
@@ -20,7 +20,7 @@ Sasabihin ba ni Lillie? Comment OO o HINDI.
 #TitoAIPH #MgaPamangkin #KwentongPinoy #VirtualAssistantPH #Panganay
 
 ## Pinned comment
-Kung ikaw si Mia, sasabihin mo ba agad kay Nanay? OO o HINDI 👇 Part 2 sa Linggo, 12 NN.
+Kung ikaw si Mia, sasabihin mo ba agad kay Nanay? OO o HINDI 👇
 
 ## Draft video (Dec 28)
 32 s, Remotion `KwentoS1P1`. Clips: handoff/flow/s1-cry, s1-slip, s1-doorway (Lillie in the same open doorway as Nanay). Tito's voice closes: "Sasabihin kaya ni Lillie? I-follow para malaman ang susunod na mangyayari." Waiting for Jeff's approval.
